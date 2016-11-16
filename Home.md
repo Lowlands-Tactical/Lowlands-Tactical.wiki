@@ -9,7 +9,7 @@ In deze handleiding vind je alles wat nodig is om mee te kunnen spelen met Lowla
 * [Installeren mods en ACRE2](Installatie-van-mods-en-ACRE2)
 * [Gebruik ACE3](gebruik_ace)
 * [Gebruik ACRE2 Radio](gebruik_radio)
-* [squad.xml: Logo op armpatch, voertuigen etc](squad.xml:-Logo-op-armpatch,-voertuigen-etc)
+* [squad.xml: Logo op armpatch, voertuigen etc](squad.xml)
 * [Verbinden met de Server](Verbinden-met-de-server)
 * ["Help! Ik kan niet inloggen op de server!"]("Help!-Ik-kan-niet-inloggen-op-de-server!")
 
