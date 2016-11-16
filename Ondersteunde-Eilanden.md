@@ -1,6 +1,6 @@
 De template kan gebruikt worden op verschillende eilanden in onze modset. Dit gaat heel eenvoudig door het einde van `.VR` te vervangen met een ander naam. Voor een overzicht zie het volgende tabel:
 
-| Island | rename |
+| Eiland | Hernoem |
 | --- | --- |
 | Altis | .Altis |
 | Stratis | .Stratis |
