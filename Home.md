@@ -5,7 +5,7 @@ _Alle informatie over alles in Lowlands Tactical!_
 # Handleiding voor spelers #
 In deze handleiding vind je alles wat nodig is om mee te kunnen spelen met Lowlands Tactical tijdens de vrijdag avond sessies.
 
-* [Handleiding van Lowlands Tactical](handleiding_lowtac)
+* [Handleiding: Lowlands Tactical](Handleiding:-Lowlands-Tactical)
 * [Installeren mods en ACRE2](Installatie-van-mods-en-ACRE2)
 * [Gebruik ACE3](gebruik_ace)
 * [Gebruik ACRE2 Radio](gebruik_radio)
