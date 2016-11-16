@@ -1,4 +1,4 @@
-**Welkom op de Lowlands Tactical wiki!**
+**Welkom in de Lowlands Tactical Documentatie Centrum!**
 
 _Alle informatie over alles in Lowlands Tactical!_
 
