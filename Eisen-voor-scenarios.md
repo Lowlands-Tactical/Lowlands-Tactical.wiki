@@ -12,3 +12,6 @@ Collectie uit verschillende discussies:
 - Gear wat iets mist of teveel heeft
 - AI niet overpowered zijn en de spelers het niet kunnen counteren of ontwijken.
 
+Forum referenties:
++ http://forums.lowtac.nl/showthread.php?tid=27
++ http://www.tangodown.nl/forum/thread-5867.html
