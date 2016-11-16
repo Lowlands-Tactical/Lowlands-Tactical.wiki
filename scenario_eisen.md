@@ -1,0 +1,15 @@
+Collectie uit verschillende discussies:
+
+1) Geen script errors of funky scripts die vreemd afvuren met localities
+2) Missies die niet afhankelijk zijn van Zeus om normaliter te functioneren
+3) Briefing in de scenario zit
+
+- Handmatig kitten, dit verlengt de tijd-tot-actie wat weer verveling en gekut in de hand werkt
+- Lange reis tijd, weer tijd-tot-actie wordt hiermee verlengt
+- Player controlled support assets die beter door ALiVE of waypoints afgehandeld kunnen worden. Want bij TDNL en LT hebben we nooit issues hiermee gehad… NOT
+- Te veel AI ( meer dan ~150 ) op 1 moment omdat anders de server gaat laggen
+- Funky triggers of scripts die een locality afvuren (vandaar testen met minsten twee spelers)
+- Te weinig AI waardoor mensen zich gaan ververvelen of het een korte missie wordt
+- Gear wat iets mist of teveel heeft
+- AI niet overpowered zijn en de spelers het niet kunnen counteren of ontwijken.
+
