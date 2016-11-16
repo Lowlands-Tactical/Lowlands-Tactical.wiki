@@ -13,7 +13,9 @@ De bestandsnamen bestaat uit de naam van de applicatie (ArmA 3) en de datum+tijd
 
 Een veel voorkomende issue is dat je een mod niet ingeladen hebt, die krijg je vaak te zien door de melding:
 ```Missing Module
-nld_main
-alive_main```
+
+    nld_main
+
+    alive_main```
 
 In dit geval moet je gewoon arma opnieuw opstarten met de missende mod erbij en dat zou dan goed moeten gaan.
