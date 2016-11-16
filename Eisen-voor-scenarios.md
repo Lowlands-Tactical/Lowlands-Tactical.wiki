@@ -1,9 +1,8 @@
 Collectie uit verschillende discussies:
 
-1) Geen script errors of funky scripts die vreemd afvuren met localities
-2) Missies die niet afhankelijk zijn van Zeus om normaliter te functioneren
-3) Briefing in de scenario zit
-
+- Geen script errors of funky scripts die vreemd afvuren met localities
+- Missies die niet afhankelijk zijn van Zeus om normaliter te functioneren
+- Briefing in de scenario zit
 - Handmatig kitten, dit verlengt de tijd-tot-actie wat weer verveling en gekut in de hand werkt
 - Lange reis tijd, weer tijd-tot-actie wordt hiermee verlengt
 - Player controlled support assets die beter door ALiVE of waypoints afgehandeld kunnen worden. Want bij TDNL en LT hebben we nooit issues hiermee gehad… NOT
