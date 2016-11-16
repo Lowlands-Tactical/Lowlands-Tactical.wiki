@@ -17,7 +17,7 @@ In deze handleiding vind je alles wat nodig is om mee te kunnen spelen met Lowla
 # Informatie voor missiemakers #
 Wil je een missie maken voor Lowlands Tactical? Lees dan het volgende!
 
-* [Gebruik template](gebruik_template)
+* [Gebruik template](Gebruik-missie-template)
 * [Scenario eisen](scenario_eisen)
 * [Ondersteunde eilanden](Ondersteunde-Eilanden)
 
