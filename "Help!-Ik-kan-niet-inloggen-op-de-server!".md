@@ -1,4 +1,4 @@
-Het komt voor dat het vrijdag nacht is, je mods zijn denk je allemaal geupdate, je hebt alle nodig mods ingeladen, je joined de server en je wordt er vanaf getrapt!
+Het komt voor dat het vrijdag avond is, je mods zijn denk je allemaal geupdate, je hebt alle nodig mods ingeladen, je joined de server en je wordt er vanaf getrapt!
 
 **Belangrijk!: zorg dat je arma niet opstart met de "--noLogs" parameter. Doe je dit wel, dan zal je belangrijke informatie misschien missen wat het mogelijk maakt om dit probleem te debuggen.**
 
@@ -12,8 +12,8 @@ Als je dit niet hebt en je wordt zonder reden van opgaaf weggetrapt, dan moet je
 De bestandsnamen bestaat uit de naam van de applicatie (ArmA 3) en de datum+tijd wanneer ArmA 3 is opgestart. Door dit bestand te openen en vaak helemaal naar beneden te scrollen wanneer het gebeurd is zie je wat er aan de hand is.
 
 Een veel voorkomende issue is dat je een mod niet ingeladen hebt, die krijg je vaak te zien door de melding:
-    Missing Module
+```    Missing Module
     nld_main
-    alive_main
+    alive_main```
 
 In dit geval moet je gewoon arma opnieuw opstarten met de missende mod erbij en dat zou dan goed moeten gaan.
