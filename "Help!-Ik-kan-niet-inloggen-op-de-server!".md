@@ -12,8 +12,8 @@ Als je dit niet hebt en je wordt zonder reden van opgaaf weggetrapt, dan moet je
 De bestandsnamen bestaat uit de naam van de applicatie (ArmA 3) en de datum+tijd wanneer ArmA 3 is opgestart. Door dit bestand te openen en vaak helemaal naar beneden te scrollen wanneer het gebeurd is zie je wat er aan de hand is.
 
 Een veel voorkomende issue is dat je een mod niet ingeladen hebt, die krijg je vaak te zien door de melding:
-```    Missing Module
-    nld_main
-    alive_main```
+```Missing Module
+nld_main
+alive_main```
 
 In dit geval moet je gewoon arma opnieuw opstarten met de missende mod erbij en dat zou dan goed moeten gaan.
