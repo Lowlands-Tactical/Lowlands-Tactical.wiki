@@ -1,3 +1,6 @@
+Het maken van scenario's is een kunst op zich en er gaan de eerste paar keren wat tijd zitten tussen het maken tot het spelen van een. En dit is iets waar tijd over heen gaat om voldoende kennis en ervaring op te doen om een scenario bijna perfect te maken. Deze pagina is voor de missie-makers met hints, tips en ten slotte eisen waar een scenario op beoordeeld zal worden.
+
+
 Collectie uit verschillende discussies:
 
 - Geen script errors of funky scripts die vreemd afvuren met localities
