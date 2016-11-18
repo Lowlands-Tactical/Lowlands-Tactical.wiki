@@ -9,6 +9,7 @@ We stellen redelijk hoge eisen aan onze scenario's. We verwachten dat de scenari
 # Eisen #
 Voordat een missie gespeeld kan worden moet deze door minstens 2 man waaronder een staflid getest worden op de dedicated server. Omdat ArmA bij jou thuis anders werkt dan de dedicated server dient dit getest te worden om te controleren of alles naar wens is en draait zoals het hoort te draaien.
 
+* [De ORBAT](https://en.wikipedia.org/wiki/Order_of_battle) in de template is de ORBAT, deze mag niet gewijzigd worden;
 * Er mogen geen script errors zijn;
 * Localities dienen gerespecteerd te worden in (custom) scripts;
 * Missies dienen niet van Zeus afhankelijk te zijn. We kunnen er niet vanuit gaan dat de missie maker er is als het (nog een keer) gespeeld wordt;
