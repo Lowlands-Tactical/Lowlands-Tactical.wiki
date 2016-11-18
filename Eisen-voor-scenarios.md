@@ -16,11 +16,11 @@ Voordat een missie gespeeld kan worden moet deze door minstens 2 man waaronder e
 * Bij aanvang moet er niet handmatig gekit worden. De tijd tussen start en actie wordt hiermee (vaak) onnodig opgerekt;
 * Hetzelfde gaat op voor een lange reistijd;
 * Alles wat je door ALiVE Combat Support doen, want de AI maakt aanzienlijk minder fouten (bijna geen) dan spelers;
-* Ten allertijde niet meer dan 160 units op de server;
-* Funky triggers of scripts die een locality afvuren zijn een NoGo. Vandaar testen met minsten twee spelers;
-* Te weinig AI waardoor mensen zich gaan ververvelen of het een te korte missie wordt
-* Gear mag niet iets missen of teveel hebben
-* AI niet overpowered zijn en de spelers het niet kunnen counteren of ontwijken.
+* Ten allertijde niet meer dan 160 units op de server (zie: `count allUnits`);
+* Triggers of scripts die een locality fout afvuren zijn een NoGo. Vandaar testen met minsten twee spelers triggers en scripts;
+* Te weinig AI waardoor spelers zich gaan vervelen of het een te korte missie wordt;
+* Gear mag niet iets missen of teveel hebben, je mag dit met Arsenal doen;
+* AI mag niet over-powered zijn en de spelers het niet kunnen counteren of ontwijken.
 
 Forum referenties:
 + http://forums.lowtac.nl/showthread.php?tid=27
