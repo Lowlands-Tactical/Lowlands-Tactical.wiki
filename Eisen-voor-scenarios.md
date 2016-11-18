@@ -1,19 +1,26 @@
 Het maken van scenario's is een kunst op zich en er gaan de eerste paar keren wat tijd zitten tussen het maken tot het spelen van een. En dit is iets waar tijd over heen gaat om voldoende kennis en ervaring op te doen om een scenario bijna perfect te maken. Deze pagina is voor de missie-makers met hints, tips en ten slotte eisen waar een scenario op beoordeeld zal worden.
 
+We stellen redelijk hoge eisen aan onze scenario's. We verwachten dat de scenario meerdere keren gespeeld gaat worden en dient gespeeld te kunnen worden zonder dat de missiemaker aanwezig is. Maar neem het volgende door en het komt allemaal goed! :)
 
-Collectie uit verschillende discussies:
+# Hints en Tips #
 
-- Geen script errors of funky scripts die vreemd afvuren met localities
-- Missies die niet afhankelijk zijn van Zeus om normaliter te functioneren
-- Briefing in de scenario zit
-- Handmatig kitten, dit verlengt de tijd-tot-actie wat weer verveling en gekut in de hand werkt
-- Lange reis tijd, weer tijd-tot-actie wordt hiermee verlengt
-- Player controlled support assets die beter door ALiVE of waypoints afgehandeld kunnen worden. Want bij TDNL en LT hebben we nooit issues hiermee gehad… NOT
-- Te veel AI ( meer dan ~150 ) op 1 moment omdat anders de server gaat laggen
-- Funky triggers of scripts die een locality afvuren (vandaar testen met minsten twee spelers)
-- Te weinig AI waardoor mensen zich gaan ververvelen of het een korte missie wordt
-- Gear wat iets mist of teveel heeft
-- AI niet overpowered zijn en de spelers het niet kunnen counteren of ontwijken.
+
+
+# Eisen #
+Voordat een missie gespeeld kan worden moet deze door minstens 2 man waaronder een staflid getest worden op de dedicated server. Omdat ArmA bij jou thuis anders werkt dan de dedicated server dient dit getest te worden om te controleren of alles naar wens is en draait zoals het hoort te draaien.
+
+* Er mogen geen script errors zijn;
+* Localities dienen gerespecteerd te worden in (custom) scripts;
+* Missies dienen niet van Zeus afhankelijk te zijn. We kunnen er niet vanuit gaan dat de missie maker er is als het (nog een keer) gespeeld wordt;
+* Er moet een volledige briefing in de scenario verwerkt zitten zodat ten alle tijden gelezen kan worden wat de bedoeling is;
+* Bij aanvang moet er niet handmatig gekit worden. De tijd tussen start en actie wordt hiermee (vaak) onnodig opgerekt;
+* Hetzelfde gaat op voor een lange reistijd;
+* Alles wat je door ALiVE Combat Support doen, want de AI maakt aanzienlijk minder fouten (bijna geen) dan spelers;
+* Ten allertijde niet meer dan 160 units op de server;
+* Funky triggers of scripts die een locality afvuren zijn een NoGo. Vandaar testen met minsten twee spelers;
+* Te weinig AI waardoor mensen zich gaan ververvelen of het een te korte missie wordt
+* Gear mag niet iets missen of teveel hebben
+* AI niet overpowered zijn en de spelers het niet kunnen counteren of ontwijken.
 
 Forum referenties:
 + http://forums.lowtac.nl/showthread.php?tid=27
