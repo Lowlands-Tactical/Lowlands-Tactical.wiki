@@ -1,2 +1,269 @@
-Referentie:
+# Wat is de missie template? #
+De missie template is een scenario die het minimale aan benodigdheden in de missie verwerkt heeft zodat dit als basis dient voor de scenarios die wij hier binnen LT spelen.
+
+# Waarom gebruiken we een missie template? #
+Een missie maken is zwaar, het kost tijd en veel van de handelingen doe je handmatig en is daarmee onderworpen aan menselijke fouten, iets wat het speelplezier op een vrijdag avond teniet kan doen. Om veel van deze problemen weg te nemen heb ik een template gemaakt die het maken van een missie makkelijker moet maken en veel van het moeilijke werk waar het vaak fout mee kan gaan uit handen neemt.
+
+# Voorbereiding #
+Voordat je begint, [lees deze zodat je weet waar je over na moet denken bij het maken van een scenario.](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Eisen-voor-scenarios).
+
+# Downloaden en plaatsen #
+Download de template van onze GitHub: [https://github.com/Lowlands-Tactical/LT_Template_3G.VR](https://github.com/Lowlands-Tactical/LT_Template_3G.VR)
+
+[Voor een directe link naar een alles omvattende ZIP-bestand klik hier!](https://github.com/Lowlands-Tactical/LT_Template_3G.VR/archive/master.zip)
+
+En plaats deze in je MPMissions of Missions mapje in je ArmA 3 profiel, dit profiel vind je meestal hier:
+* _C:\Users\INLOG-NAAM\Documents\Arma 3 - Other Profiles\SPELERNAAM\_
+
+Scenarios in MPMissions dien je bij te werken vanuit de Multiplayer Editor. Dit krijg je door de editor te openen en onder het menu "Play" de optie "Play in Multiplayer" te selecteren. Dit is een vereiste omdat de scripts in de template niet goed omgaan in single-player.
+
+Kopieer de zip en pak hem uit.
+![Uitpakken](http://i.imgur.com/GtBH7Ki.png)
+
+Selecteer de template en druk op CTRL+C.
+
+Kies een leuke naam voor je scenario:
+
+![uitpakken](http://i.imgur.com/QV8UfzN.png)
+
+De naam van dit mapje is opgedeeld uit twee delen:
+* Alles voor de punt
+* Alles na de punt
+
+
+Alles voor de punt is de titel van het scenario:
+* Dit moet beginnen met "LT_"
+* Spaties zijn verboden, dit moeten underscores (_) zijn
+
+
+Alles achter de punt in de titel is de eiland:
+Om een voorbeeld te geven..
+
+* Altis
+* Stratis
+* VR
+* Chernarus
+* Utes
+etc.. etc...
+
+Voor een volledige lijst, zie [https://github.com/Lowlands-Tactical/LT_Template_3G.VR](https://github.com/Lowlands-Tactical/LT_Template_3G.VR). 
+
+Verneuk dit gedeelte en je ziet de scenario niet meer terug in de editor noch op de server.
+
+Het kan er dan uit zien als: 
+![http://lowtac.nl/tutorials/template/template_paste.png](http://lowtac.nl/tutorials/template/template_paste.png)
+
+# Inhoud van de template #
+Met het moeilijkste uit de weg kan je nu aan de slag met de missie maken:
+![http://i.imgur.com/qBDwmu9.jpg](http://i.imgur.com/qBDwmu9.jpg)
+
+Van links naar rechts:
+* Linksonder een set van 4 ALiVE modules nodig voor ALiVE en zodat het stats gaat bijhouden
+* Daarboven vind je twee briefing modules om een missie en de setting op te schrijven. Mag je dit te beperkend vinden, dan kan je briefing.sqf bijwerken naar wens.
+* Daar boven zijn 3 secties/groepen en een command en control group en de daarbij behorende voertuigen
+* Links daarvan is een respawn marker als een Nederlandse vlag, deze zie je pas als je naar de map gaat.
+* Linksboven is een texture helper met de LowTac logo, erin gezet om te testen. Kan je weghalen.
+* Midden in de screenshot zie je 2 modules en een trigger, dit is niet vereist, maar je kan door de trigger vergroten, verkleinen of te draaien het gebied afbakenen waar de missie is.
+* De rechterhelft wordt in gebruik genomen voor ALiVE Combat Support. De middelste spawned artillerie, middelste vertelt wanneer ze respawnen, hoe vaak en welke item je nodig hebt om het te kunnen gebruiken. De bovenste rij van 3 * modules zijn transport (linker 2) en CAS (rechts)
+* Helemaal onderin is de ZEUS module voor de missiemaker/server-admin
+
+Verplaats alles behalve de modules links-onder naar daar waar je ze wil hebben. Zoek een leuke plek om te respawnen, zoek een leuke plek voor een ammobox etc etc. Gooi je vijanden en burgers neer met ALiVE of doe het handmatig en je hebt je missie gemaakt.
+
+Appeltje Eitje 
+
+# Opzet #
+Lowlands Tactical (LT) moet met z'n tijd mee. Waar de voorgaande templates de bedoeling hadden om het werk van de missiemaker lichter te maken en een standaard van LT en consistentie in de missies te krijgen, veranderde alles toen de 3DEN editor werd vrijgegeven. De oude templates en de bijbehorende scripts zijn hiermee overbodig gemaakt en verwarrend voor de paar missie makers die niet doorgewinterd in de esotherische wijsheden van de vele bestanden die ArmA 3 vereist wat leidde tot de nodige frustratie en verhitte discussies. Daarmee zijn er ook andere zaken die beter konden, reden genoeg om een nieuwe template maken.
+
+Deze derde generatie template is met het volgende in het achterhoofd gemaakt:
+* Zoveel mogelijk moet vanuit de 3DEN ingesteld en gemaakt kunnen worden. Bij wijze van uitzondering hoeft de missiemaker in enkele gevallen de bestanden van de template bij te werken.
+* De template moet een LT standaard en structuur bieden waar alle soldaten met een vaste loadout, frequenties en organisatie structuur aanbieden. Aan de andere kant moet het flexibel genoeg zijn dat een missiemaker ervoor kan kiezen de radios aan TFR over te laten en de spelers te laten spelen als Russen of vrijheidsstrijders. Zelfs zover gaan dat de wapens en magazijnen van de standaard loadout aangepast kunnen worden.
+* Om een langzaam evolueerende loadout van de verschillende units retroactief van kracht te laten zijn moet de template "Future Proof" zijn.
+* Aanpassingen aan de template moeten backwards compatible zijn zodat wijzigingen aan de template ook effect hebben op de oude scenarios zonder dat deze aangepast hoeven te worden.
+* Zoveel mogelijk instellingen moeten uit de handen van de missiemaker genomen worden. Deze moet of vanuit de template of vanuit de server geregeld worden.
+
+Het is om deze redenen dat de template is opgesplitst in twee gedeeltes:
+* De mod met daarin alle nodig opstart scripts, instellingen en loadouts van de soldaten.
+* De template voor missiemakers met daarin referenties naar de mod.
+
+Daarom zit er een "lt_template_base.pbo" in de @lt_units modset. ([De broncode hiervan kan je hier vinden](https://github.com/Lowlands-Tactical/LT_Template_Base)) Verder zijn ACE modules niet meer nodig omdat dit vanuit de server is ingesteld en niet het scenario. Een wijziging in het beleid binnen LT ten aanzien van de scenarios kunnen daarmee of alle scenarios die deze template draaien gespeeld worden.
+
+# Concepten #
+Er worden 3 concepten met de 3G template geïntroduceerd:
+* Camo: het mogelijk maken voor alle eenheden van spelers de camo te bepalen
+* TFR: Aanbieden de LT standaard te gebruiken of dit aan TFR over te laten hoe die dit doet
+* Rollen: Er kan per unit voor spelers een rol aangewezen worden met een van te voren bepaalde loadout
+
+**Het wordt geadviseerd om dit te hanteren, maar het hoeft niet.** Als je zelf in 3DEN een loadout maakt en iemand mist een deel van de apparatuur om effectief de klus te klaren of TFR doet niet 100% wat je wil, dit is dan jou.
+
+Deze 3 aspecten zijn in 3DEN te behandelen.
+
+Na het openen en hernoemen van je template kan je de camo en tfr instellingen aanpassen in de "General Attributes" van het scenario
+![http://i.imgur.com/speEgsR.png](http://i.imgur.com/speEgsR.png)
+
+Bij het openen hiervan krijg het volgende te zien:
+![http://i.imgur.com/Bu4aLpT.jpg](http://i.imgur.com/Bu4aLpT.jpg)
+
+Zoals je kan zien is bovenaan een nieuwe sectie erbij gekomen genaamd Lowlands Tactical: Scenario Settings
+
+* Choose Camouflage: Dit stelt de missiemaker in staat alle spelers een bepaalde uniform, vest, helm en rugzak toe te kennen.
+* Mission TFR settings: Hier kan de missiemaker aangeven of deze de settings van de template gebruikt of die van TFR zelf (vanilla).
+
+Verder zijn er de nodige invoervelden die niet meer via description.ext gaan. Alle velden met *** in de inhoud dienen door de missiemaker vervangen te worden met een passende tekst relevant tot de scenario.
+
+
+Voor elke eenheid bestemt voor spelers zijn ook twee nieuwe velden bijgekomen:
+![http://i.imgur.com/1QXhFDP.jpg](http://i.imgur.com/1QXhFDP.jpg)
+
+* Als eerste kan de rol van de betreffende eenheid gekozen worden. Tijdens het starten van de scenario zal de speler de toegekende loadout krijgen.
+* Door de "exclude" aan te vinken geef je aan dat de betrefende eenheid niet valt onder de globale camo selector. Dit is bijv handig voor snipers, crew of andere units waar dit niet direct van toepassing is.
+
+Met deze twee opties gepresenteerd geeft dit de missiemaker wat vrijheid.
+* Zo kan de missiemaker ervoor kiezen om zelf handmatig alle units een loadout te geven, maar wel de camo globaal te laten bepalen. Hiervoor kiest deze dan bij de attributen van de scenario de camo van keuze, maar geeft met EDEN/Arsenal de unit een specifieke loadout. De template respecteerd dit, gooit de items en magazijnen in een nieuw jasje en klaar.
+* De missiemaker wil dat iedereen bad-ass bandana's draagt en korte broeken omdat we NL gesteunde guerilla's zijn in een banane republiek: Camo uit, rollen aan.
+* De missiemaker wil eigenlijk geen van beide en wil alles zelf instellen: Dan zet ie alles uit en harm no foul.
+
+Het framework erom heen is tamelijk flexibel en is in staat om de missiemaker voor allerlei scenarios het 1 en ander te voorzien. De template heeft op dit moment een standaard lichte infanterie peloton zoals we die binnen LT hanteren staan, hier kan inspiratie of voorbeeld uit geput worden. 
+
+
+# PermaDeath (PD) #
+De template staat standaard ingesteld om te respawnen op de Nederlandse-vlag marker die je op de kaart ziet. Deze omzetten naar een PermaDeath/Dood=Dood scenario is kinderlijk eenvoudig geworden dankzij de editor.
+
+Ga naar Attributes -> Multiplayer en ga dan naar de Respawn sectie:
+![http://i.imgur.com/CYTXhZG.png](http://i.imgur.com/CYTXhZG.png)
+
+Ze Respawn op "Switch to Spectator.
+Rulsets op "Mission fail when everyone is dead" en "Spectator" 
+
+
+# Het aanpassen van de standaard gear #
+Goed, je hebt ondertussen alle bovenstaande stappen doorlopen. Echter, je zou graag andere wapens willen gebruiken dan de Dimaco of de Minime. Die mogelijkheid is binnen de template aan je gegeven.
+We hebben de standaardbatterij aan wapens en instellingen van F3 aangehouden, maar hebben er wel voor gezorgd dat als jij zelf een andere wapens wilt  gebruiken, je dat kunt aanpassen. Daarvoor zijn twee opties ter beschikking gesteld. Ik leg ze hieronder uit:
+
+## Optie 1: via 'customGear.sqf' ##
+In het voorbeeld dat ik ga gebruiken verander ik de standaard primary wapen (Dimaco) voor een MX. Daarvoor gebruik ik Arsenal, want met behulp van Arsenal kun je de classnames van wapens snel uit ArmA halen. Indien je dat niet handig vindt kun je altijd [op de wiki van BIS](https://community.bistudio.com/wiki/Arma_3_Assets) kijken of [op de website van CUP](http://friedenhq.org/tmp/CUP_Class%20List/classlist.html) om de classnames van wapens en de daarbij behorende magazijnen te zoeken. Heb je dat laatste gedaan volg dan stap 1 en ga daarna verder vanaf stap 5.
+
+### Stap 1 ###
+Start ArmA 3 op en open de editor. Open je missie.
+
+### Stap 2 ###
+Selecteer een van de soldaten en doe rechtermuisknop. Selecteer dan "Edit loadout".
+![http://i.imgur.com/vs19qZU.png](http://i.imgur.com/vs19qZU.png)
+
+### Stap 3 ###
+Eenmaal in Arsenal aangekomen klik ik op het desbetreffende wapen dat ik wil gebruiken in de missie (De MX). Vervolgens klik ik op "EXPORT". Daarmee wordt de huidige gear van de soldaat naar het klembord geplaatst.
+![http://i.imgur.com/BxHf3fv.png](http://i.imgur.com/BxHf3fv.png)
+
+### Stap 4 ###
+Open je favoriete texteditor en doe CTRL + V (Plakken). Je krijgt nu een loadout script te zien, met daarin de classnames van de loadout van het soldaatje:
+![http://i.imgur.com/awtKhTg.png](http://i.imgur.com/awtKhTg.png)
+
+### Stap 5 ###
+Het wapen dat ik wil veranderen heeft de classname "NLD_MX" en staat vermeld bij regel 34:
+`this addweapon "NLD_MX"`
+
+_**Let op! Omdat ik het wapen ga veranderen moet je ook rekening houden dat de munitie misschien ook moet worden verandert. Zoek deze er dus ook bij! (Ik laat het in dit voorbeeld buiten beschouwing)**_
+
+### Stap 6 ###
+Ga naar de missie-map in ‘Mijn documenten’ (zie eerste post van Sacha van dit topic) en open het volgende bestandje:
+`customGear.sqf`
+
+### Stap 7 ###
+Zoek in het hierna genoemde excel-bestandje naar het primaire wapen (of wat je wilt veranderen). Dat is in dit voorbeeld de volgende variabele lt_template_rifle.
+
+### Stap 8 ###
+ Zet de variabele lt_template_rifle in het bestandje "customGear.sqf", vervolgt door een = -teken en zet dan de classname die je hebt gevonden via Arsenal of via de eerder genoemde websites er achter. Als laatste doe je ; om de regel af te sluiten.
+
+Het moet er dan zo uit komen te zien:
+`Lt_template_rifle = “NLD_MX”;`
+
+
+##  Optie 2: via de module "Lowtac Gear/Items settings" ##
+Met de komende update van de template_base mod komt de mogelijkheid om via een andere weg de gear en items te veranderen. Er is een module gemaakt genaamd "Lowtac Gear/Items settings" welke straks standaard in de Template geplaatst zal zijn, netzoals de ACE3 en ALiVE modules. In de "Lowtac Gear/Items settings"-module staan alle opties met hun standaard waarde. Indien je andere wapens wilt gebruiken kun je dat in de module aanpassen.
+
+Als we naar het voorbeeld van hierboven (optie 1) nemen kun je stappen 1 tot en met 5 alsnog uitvoeren.
+
+### Stap 6 ###
+Zoek de Rifle op, en pas de tekst in het text-boxje aan naar NLD_MX.
+_Let op, je hoeft nu niet de className van het wapen tussen quotes te zetten._
+
+Hieronder een _screenshot_ van het scherm binnen de module:
+![http://i.imgur.com/LqNQbIY.png](http://i.imgur.com/LqNQbIY.png)
+
+
+# UPSMON Module #
+We hebben het [UPSMON script](http://www.armaholic.com/page.php?id=21935) geport naar de @Template_Base mod. Met deze modules kun je patrouilles laten lopen in een gebied zonder dat je waypoints hoeft neer te zetten. De patrouilles zijn volledig dynamisch en verbeteren de standaard AI van ArmA **aanzienlijk**.
+
+De UPSMON modules staan onder 'Modules (F5) > Lowlands Tactical Modules' in de 3DEN editor.
+
+## Stap 1: Plaats UPSMON Main Module ##
+Om met UPSMON te werken moet je als eerste de UPSMON Main Module plaatsen. Deze zorgt dat alle hoofd-settings worden geladen van UPSMON. In de module kun je diverse dingen aanpassen. De omschrijvingen daarvan worden als tooltip weergeven als je je muis erboven houdt. Het is eigenlijk niet nodig om de instellingen van deze module aan te passen aangezien daar al door de mensen van UPSMON goed is over nagedacht.
+Wel is de debug optie zeer handig. Deze zet je aan door de UPSMON Main Module te openen (dubbel klikken met linker muisknop) en vervolgens 'Debug On/Off' op Enabled te zetten. De debug optie zorgt ervoor dat je kunt zien waar de patrouilles lopen en geeft de routes die de groepsleiders lopen.
+ps. Vergeet deze naderhand niet uit te zetten, want anders kan iedereen zien waar je patrouilles lopen!
+
+## Stap 2: Plaats Marker ##
+Daarna plaats je een ellipse- of rectangle-marker op de kaart dat aangeeft in welk gebied jij de patrouilles wilt laten lopen. ArmA geeft die marker een naam en die naam moet je nu even onthouden of kopiëren.
+
+## Stap 3: Plaats UPSMON Patrol Module ##
+Vervolgens plaats je de UPSMON Patrol Module. Open de Patrol module en plak of vul de markernaam in het daartoe bestemde veldje markerName. Binnen de patrol module zijn diverse instellingen die je kunt aanpassen. Ik zal hieronder de meest gebruikte/voorkomende opties bespreken.
+
+**NoFollow:**
+
+De patrouille zal alleen binnen het marker-gebied de vijand volgen.
+
+
+**Random:**
+
+Laat UPSMON de groep willekeurig in het gebied plaatsen. Er zijn 4 opties:
+* Willekeurige posities in het volledige gebied.
+* In willekeurige gebouwen op de hoogst mogelijke plek. (Handig voor snipers)
+* In willekeurige gebouwen op de begane grond. (Als je een CQB missie wilt doen)
+* In willekeurige gebouwen zonder vookeur van hoogte
+Als je een van de laatste drie opties hebt gekozen is het aangeraden om de optie No Waypoints aan te zetten en dan te kiezen voor de laatste optie. 
+
+**No Waypoints:**
+* De groep krijgt geen waypoints totdat de vijand is ontdekt.
+
+**Fortify:**
+* De groep zal het dichtstbijzijnde gebouw ingaan en daar stelling nemen.
+
+**NoSmoke:**
+* De vijand gooit geen smokes
+
+## Stap 4: plaats Infantrie groep(en) en sync deze aan de UPSMON Patrol Module ##
+Plaats een groepje infanterie binnen de marker en synchroniseer de groepsleider van de groepje aan de UPSMON Patrol Module. Synchroniseren doe je door rechtermuisknop op de groepsleider te doen en dan Connect > Sync to... ([voorbeeld](https://community.bistudio.com/wiki/File:3den_entityMenuConnect.jpg)) te doen. Je krijgt dan een blauw lijntje die je vervolgens kunt vast zetten aan de UPSMON Patrol Module. De groepsleider is nu met de UPSMON Patrol Module gesynced.
+
+## Eind resultaat ##
+Het plaatje hieronder geeft aan hoe het er uit zou moeten zien:
+![http://i.imgur.com/5HIMTGx.png](http://i.imgur.com/5HIMTGx.png)
+
+
+# Garrison Module #
+We hebben het [GARRISON script](http://www.armaholic.com/page.php?id=22522) van zorilya geport naar de @Template_base mod. Deze module zorgt ervoor dat de AI meer realistisch is bij CQB gevechten. Het script plaatst eenheden in gebouwen en laat ze ook door gebouwen patrouilleren waardoor je echt het gevoel krijgt dat je elk raampje en deurtje en gebouwtje moet checken.
+
+De Garrison Module kun je vinden onder Modules (F5) > Lowlands Tactical Modules.
+
+Hieronder de stappen:
+## Stap 1: Plaats de Garrison Module ##
+Plaats de GARRISON module op de kaart. 
+
+##  Stap 2: stel Garrison module in ##
+De garrison module is al ingesteld met een aantal standaard waardes. Indien je deze wilt aanpassen staat hieronder een uitleg wat de velden doen:
+* Radius:  Hoe groot het gebied is waarin de groep in gebouwen geplaatst kan worden.
+* Stationary:  Blijven de eenheden op hun plekje of mogen ze rondlopen/van hun plek weggaan.
+* Occupy percentage:  Hoeveel procent kans er is dat een eenheid in een gebouw wordt geplaatst (van 0 - 100).
+* Maximum: Het maximum aantal eenheden dat in een gebouw wordt geplaatst.
+* Warping: Moeten de eenheden naar hun gebouwpositie lopen of worden deze daar direct geplaatst?
+* CQC Ai: Een verbetering op de AI waarbij de AI echt CQC tactieken gaat gebruiken om de tegen de vijand te vechten.
+
+## Stap 3: plaats Groep en sync aan Garrison module ##
+Plaats de groep op de kaart en synchroniseer deze aan de Garrison module. Let op; je kunt meerdere modules gebruiken, maar een groep kan maar aan 1 garrison module gesynchroniseerd zijn.
+
+# Gear toevoegen aan voertuigen #
+Het is nu ook mogelijk om gear toe te voegen aan de inventory van voertuigen en ammoboxen.
+
+Als je een voertuig plaatst in de editor kun je in de attributes van dat voertuig het type rol selecteren:
+![http://i.imgur.com/UpYck0k.png](http://i.imgur.com/UpYck0k.png)
+De gear is gekoppeld aan de gear die in de Lowtac Gear/Items settings module of customGear.sqf is ingevuld. Dus als je wat wijzigd in de gear settings, wordt dit ook meegenomen in de ammobox of voertuig. 
+
+#Referentie #
 + http://forums.lowtac.nl/showthread.php?tid=644
