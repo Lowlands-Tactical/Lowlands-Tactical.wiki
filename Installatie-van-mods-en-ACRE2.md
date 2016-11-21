@@ -27,7 +27,7 @@ Klik op de tab **Launcher Options**:
 Zorg ervoor dat de volgende opties zijn aangevinkt:
 * No Pause
 * exThreads op 7
-* Enable HT voor als je een Intel processor hebt met HyperThreading aan
+* Enable HT voor als je een Intel processor hebt met HyperThreading aan(Core i7 modellen)
 * No Splash Screen
 * Default World Empty
 
