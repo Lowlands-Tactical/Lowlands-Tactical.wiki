@@ -4,6 +4,7 @@ Om mods te downloaden en mee te kunnen spelen heb je het volgende nodig:
 * Download de laatste (64bit) versie van TeamSpeak: http://www.teamspeak.com/downloads
 * Update of download de laatste versie van Java: https://java.com/getjava
 * Download de automatic installer van ArmA3Sync: http://www.sonsofexiled.fr/wiki/index.php/ArmA3Sync_Wiki_English#Installation
+Of Armaholic: http://www.armaholic.com/page.php?id=22199
 
 #  Configuratie ArmA3Sync (A3S) #
  Na installatie van A3S en het opstarten wordt je begroet door een scherm die vraagt om jouw ArmA 3 installatie aan te wijzen.
