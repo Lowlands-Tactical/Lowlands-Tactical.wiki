@@ -18,6 +18,7 @@ Wil je een missie maken voor Lowlands Tactical? Lees dan het volgende!
 * [Gebruik missie template](Gebruik-missie-template)
 * [Scenario voor eisen](Eisen-voor-scenarios)
 * [Ondersteunde eilanden](Ondersteunde-Eilanden)
+* [Camo's en wapens](Camos-en-Wapens)
 
 
 # Overige zaken #
