@@ -10,8 +10,7 @@ Of Armaholic: http://www.armaholic.com/page.php?id=22199
  Na installatie van A3S en het opstarten wordt je begroet door een scherm die vraagt om jouw ArmA 3 installatie aan te wijzen.
 ![Stap 1](http://i.imgur.com/N3U5Iu8.png)
 
-Als het goed is linked deze meteen naar arma3.exe in ArmA 3 map. Dit is echter onjuist. In verband met hoe BattlEye anti-cheat system opgezet is zal je arma3.exe moeten aanwijzen. In het geval dat er niet direct linked naar de ArmA 3 kan je `arma3battleye.exe` vinden in `C:\Program Files (x86)\Steam\steamapps\common\Arma 3`.
-
+Als het goed is linked deze meteen naar arma3.exe in ArmA 3 map.
 
 Met dit eenmaal achter de rug hoort A3S als normaal op te starten en wordt je gegroet door een leeg scherm.
 
