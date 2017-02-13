@@ -177,19 +177,6 @@ Het moet er dan zo uit komen te zien:
 `Lt_template_rifle = “NLD_MX”;`
 
 
-##  Optie 2: via de module "Lowtac Gear/Items settings" ##
-Met de komende update van de template_base mod komt de mogelijkheid om via een andere weg de gear en items te veranderen. Er is een module gemaakt genaamd "Lowtac Gear/Items settings" welke straks standaard in de Template geplaatst zal zijn, netzoals de ACE3 en ALiVE modules. In de "Lowtac Gear/Items settings"-module staan alle opties met hun standaard waarde. Indien je andere wapens wilt gebruiken kun je dat in de module aanpassen.
-
-Als we naar het voorbeeld van hierboven (optie 1) nemen kun je stappen 1 tot en met 5 alsnog uitvoeren.
-
-### Stap 6 ###
-Zoek de Rifle op, en pas de tekst in het text-boxje aan naar NLD_MX.
-_Let op, je hoeft nu niet de className van het wapen tussen quotes te zetten._
-
-Hieronder een _screenshot_ van het scherm binnen de module:
-![http://i.imgur.com/LqNQbIY.png](http://i.imgur.com/LqNQbIY.png)
-
-
 # UPSMON Module #
 We hebben het [UPSMON script](http://www.armaholic.com/page.php?id=21935) geport naar de @Template_Base mod. Met deze modules kun je patrouilles laten lopen in een gebied zonder dat je waypoints hoeft neer te zetten. De patrouilles zijn volledig dynamisch en verbeteren de standaard AI van ArmA **aanzienlijk**.
 
