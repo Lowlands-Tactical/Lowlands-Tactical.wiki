@@ -1,3 +1,5 @@
+[Variabelenlijst](https://gist.github.com/WhistleTDNL/0b400e55c994a35db444d5ddce8dee76)
+
 # Duitsers (Flaktern) #
 * Camo: https://gist.github.com/Ligthert/2978d8d84c9cc88aafa5fdf204c39da4
 * Wapens: https://gist.github.com/Ligthert/be996c5c008074266fa7811ec20aec46
