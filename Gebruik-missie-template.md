@@ -143,8 +143,11 @@ We hebben de standaardbatterij aan wapens en instellingen van F3 aangehouden, ma
 Via het bestandje [customGear.sqf](https://github.com/Lowlands-Tactical/LT_Template_3G.VR/blob/master/customGear.sqf) dat in de missie template te vinden is kun je variabelen aangeven waarmee je de standaard wapens/uitrusting/magazijnen kunt aanpassen naar jouw wens. Je kunt [hier](https://gist.github.com/WhistleTDNL/0b400e55c994a35db444d5ddce8dee76)  zien welke variabelen dat zijn en wat de default waarde is, en de rollen die daarbij horen. Daarnaast kun je in  [setGear.sqf](https://github.com/Lowlands-Tactical/LT_Template_Base/blob/master/gear/setGear.sqf) nog verder inzoomen  welke rollen bij welke variabelen horen.
 
 De template is zo gemaakt dat bij de initialisatie van de missie eerst wordt gechecked of er variabelen zijn ingevuld in 'customGear.sqf'. Indien dat niet zo is dan worden de standaard waardes gepakt die in de template zijn vastgesteld. Om het even in puntjes uit te drukken:
+
 1. 'customGear.sqf'
+
 2. Template defaults
+
 
 In het voorbeeld dat ik ga gebruiken verander ik de standaard primary wapen (Dimaco) voor een MX. Daarvoor gebruik ik Arsenal, want met behulp van Arsenal kun je de classnames van wapens snel uit ArmA halen. Indien je dat niet handig vindt kun je altijd [op de wiki van BIS](https://community.bistudio.com/wiki/Arma_3_Assets) kijken of [op de website van CUP](http://friedenhq.org/tmp/CUP_Class%20List/classlist.html) om de classnames van wapens en de daarbij behorende magazijnen te zoeken. Heb je dat laatste gedaan volg dan stap 1 en ga daarna verder vanaf stap 5.
 
