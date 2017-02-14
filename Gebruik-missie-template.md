@@ -137,9 +137,9 @@ Rulsets op "Mission fail when everyone is dead" en "Spectator"
 
 # Het aanpassen van de standaard gear #
 Goed, je hebt ondertussen alle bovenstaande stappen doorlopen. Echter, je zou graag andere wapens willen gebruiken dan de Dimaco of de Minime. Die mogelijkheid is binnen de template aan je gegeven.
-We hebben de standaardbatterij aan wapens en instellingen van F3 aangehouden, maar hebben er wel voor gezorgd dat als jij zelf een andere wapens wilt  gebruiken, je dat kunt aanpassen. Daarvoor zijn twee opties ter beschikking gesteld. Ik leg ze hieronder uit:
+We hebben de standaardbatterij aan wapens en instellingen van F3 aangehouden, maar hebben er wel voor gezorgd dat als jij zelf een andere wapens wilt  gebruiken, je dat kunt aanpassen. Hieronder wordt dit in stappen uitgelegd.
 
-## Optie 1: via 'customGear.sqf' ##
+## 'customGear.sqf' ##
 In het voorbeeld dat ik ga gebruiken verander ik de standaard primary wapen (Dimaco) voor een MX. Daarvoor gebruik ik Arsenal, want met behulp van Arsenal kun je de classnames van wapens snel uit ArmA halen. Indien je dat niet handig vindt kun je altijd [op de wiki van BIS](https://community.bistudio.com/wiki/Arma_3_Assets) kijken of [op de website van CUP](http://friedenhq.org/tmp/CUP_Class%20List/classlist.html) om de classnames van wapens en de daarbij behorende magazijnen te zoeken. Heb je dat laatste gedaan volg dan stap 1 en ga daarna verder vanaf stap 5.
 
 ### Stap 1 ###
