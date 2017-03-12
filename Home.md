@@ -6,7 +6,7 @@ _Alle informatie over alles in Lowlands Tactical!_
 In deze handleiding vind je alles wat nodig is om mee te kunnen spelen met Lowlands Tactical tijdens de vrijdag avond sessies.
 
 * [Handleiding: Lowlands Tactical](Lowlands-Tactical)
-* [Installeren mods en ACRE2](Installatie-van-mods-en-ACRE2)
+* [Installeren mods en Task Force Radio](Installatie-van-mods-en-ACRE2)
 * [squad.xml: Logo op armpatch, voertuigen etc](squad.xml)
 * [Verbinden met de Server](Verbinden-met-de-server)
 * ["Help! Ik kan niet inloggen op de server!"]("Help!-Ik-kan-niet-inloggen-op-de-server!")
