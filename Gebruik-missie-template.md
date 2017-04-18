@@ -303,22 +303,21 @@ De tijd tussen de golven/waves in. Indien de tijd random moet zijn dan graag de 
 
 *  **Amount of infantry/vehicles/air groups per wave:**
 Voer hier het aantal groepen of voertuigen van het desbetreffende type. Als bij **Amount of waves** -1 is ingegeven is het mogelijk om zelf een compositie te maken van de spawns per wave. Indien er drie waves moeten worden gespawnt moet er bij alle velden (inclusief Amount of rounds per barrage) aantallen gescheiden door komma's ingevuld worden. 
-Voorbeeld:
-Infantry: 			2,2,2
-Cars: 				0,1,0
-Mechanized: 		0,0,1
-Armor: 				0,0,0
-Airvehicles: 		0,0,0
-Artillery rounds: 	3,0,3
-
+`Voorbeeld:`
+`Infantry: 			2,2,2`
+`Cars: 				0,1,0`
+`Mechanized: 		0,0,1`
+`Armor: 				0,0,0`
+`Airvehicles: 		0,0,0`
+`Artillery rounds: 	3,0,3`
 Verder is het nog zo dat als in een wave -1 wordt ingegeven er een random aantal zal worden gespawnt.
-Voorbeeld:
-Infantry: 			-1,-1,4
-Cars: 				0,-1,0
-Mechanized: 		0,0,1
-Armor: 				0,0,0
-Airvehicles: 		0,0,0
-Artillery rounds: 	3,0,3
+`Voorbeeld:`
+`Infantry: 			-1,-1,4`
+`Cars: 				0,-1,0`
+`Mechanized: 		0,0,1`
+`Armor: 				0,0,0`
+`Airvehicles: 		0,0,0`
+`Artillery rounds: 	3,0,3`
 
 Zie ook de [uitleg](https://www.youtube.com/watch?v=suEWERtfPpI) voor meer informatie.
 
