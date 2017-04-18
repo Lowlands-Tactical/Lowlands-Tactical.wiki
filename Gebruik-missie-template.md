@@ -261,5 +261,104 @@ Als je een voertuig plaatst in de editor kun je in de attributes van dat voertui
 ![http://i.imgur.com/UpYck0k.png](http://i.imgur.com/UpYck0k.png)
 De gear is gekoppeld aan de gear die in de Lowtac Gear/Items settings module of customGear.sqf is ingevuld. Dus als je wat wijzigd in de gear settings, wordt dit ook meegenomen in de ammobox of voertuig. 
 
+# Defense Module #
+
+De defense module is een module in de lowlands tactical template waarmee je een verdedigings positie/objective kunt maken.
+Volg de onderstaande stappen of kijk deze [uitleg](https://www.youtube.com/watch?v=suEWERtfPpI).
+
+## Stap 1: Trigger plaatsen ##
+Plaats een trigger en stel deze in zoals jij dat wilt. Houd wel het vinkje "repeatable" uit; we willen niet dat de defense module meerdere malen wordt geactiveert.
+
+## Stap 2: Plaats Defense module ##
+Plaats de defense module.
+
+## Stap 3: Sync defense module met trigger ##
+Sync de defense module met de trigger.
+
+## Stap 4: Stel de defense module in ##
+Stel de module in zoals jij dat wilt. Hieronder is een nadere uitleg van de beschikbare velden te vinden.
+
+*  **MarkerName:**
+Indien een marker is geplaatst welke de verdedigingspositie aangeeft vul je die hier in. De marker kan zowel een gebied zijn (rectangle/ellipse) of een normale "icon". Indien het veld is leeggelaten wordt de positie van de module gebruikt.
+
+*  **Defense area size:**
+Vul de grootte van het verdedigingsgebied in. Het verdedigingsgebied is het gebied waar de vijand naartoe trekt. Dit werkt in combinatie met de marker. Als de marker een "icon" is, of het veld markername is leeggelaten moet bij dit veld een getal worden ingegeven.
+
+*  **Faction:**
+De factie die is geselecteerd wordt door de module gespawnt. Indien er wrodt gekozen voor Custom is het mogelijk om een eigen factiecompositie te maken.
+De array is als volgt opgebouwd:
+LT_Custom_units = [];
+LT_Custom_car = [];
+LT_Custom_ifv = [];
+LT_Custom_tank = [];
+LT_Custom_heli = [];
+LT_Custom = [LT_Custom_units,LT_Custom_car,LT_Custom_ifv,LT_Custom_tank,LT_Custom_heli];
+Deze dan vervolgens in de [init-custom.sqf](https://github.com/Lowlands-Tactical/LT_Template_3G.VR/blob/master/init-custom.sqf) van de missie.
+
+*  **Amount of waves:**
+Hoeveel waves de defense module zal starten/spawnen. Indien per wave een compositie moet worden gespawnt dan -1 invullen.
+
+*  **Time between waves:**
+De tijd tussen de golven/waves in. Indien de tijd random moet zijn dan graag de minimum waarde en de maximum waarde invullen met een komma ertussen zoals dit: 30,60
+
+*  **Amount of infantry/vehicles/air groups per wave:**
+Voer hier het aantal groepen of voertuigen van het desbetreffende type. Als bij **Amount of waves** -1 is ingegeven is het mogelijk om zelf een compositie te maken van de spawns per wave. Indien er drie waves moeten worden gespawnt moet er bij alle velden (inclusief Amount of rounds per barrage) aantallen gescheiden door komma's ingevuld worden. 
+Voorbeeld:
+Infantry: 			2,2,2
+Cars: 				0,1,0
+Mechanized: 		0,0,1
+Armor: 				0,0,0
+Airvehicles: 		0,0,0
+Artillery rounds: 	3,0,3
+
+Verder is het nog zo dat als in een wave -1 wordt ingegeven er een random aantal zal worden gespawnt.
+Voorbeeld:
+Infantry: 			-1,-1,4
+Cars: 				0,-1,0
+Mechanized: 		0,0,1
+Armor: 				0,0,0
+Airvehicles: 		0,0,0
+Artillery rounds: 	3,0,3
+
+Zie ook de [uitleg](https://www.youtube.com/watch?v=suEWERtfPpI) voor meer informatie.
+
+*  **Groupsize of infantry groups:**
+De groep grootte van een infanterie groep.
+
+*  **Fly height of helicopter:**
+De hoogte dat de helicopters zullen vliegen. Minimumwaarde is 100.
+
+*  **Minimum/Maximum spawn distance:**
+De minimum en maximum spawn afstand vanaf de verdedingspositie.
+
+*  **Direction of attack: **
+Hier zijn drie opties voor:
+	* Module direction:	De kant waar de module naartoe wijst is de kant waar de vijand vandaan komt.
+	* Random directions: Simuleert dat de vijand van alle kanten komt (Behalve als tussen de minimum en maximum afstand water is)
+	* Markers: Hiermee kan worden aangegeven per eenheidstype waar deze moeten worden gespawnt.
+
+*  **Infantry/Vehicle/Airvehicles spawn markers:**
+Indien bij direction of attack wordt gekozen voor de optie markers dienen hier de markers ingevuld te worden. Het is mogelijk om meerdere markers in te voeren. Doe dat door de markers te scheiden met een komma. Voorbeeld: infy1,infy2,infy3
+
+
+*  **Group behaviour/speed:**
+Werkt hetzelfde als met waypoints. Zie daarvoor de BIS [Wiki](https://community.bistudio.com/wiki/2D_Editor:_Waypoints) .
+
+
+*  **Artillery enabled:**
+Zet de artillerie aan.
+
+*  **Type of artillery:**
+Het type artillerie dat zal worden gebruiken.
+
+*  **Amount of rounds per barrage:**
+Aantal rounds per golf/wave van de defense module.
+
+*  **Delay between rounds:**
+De tijd tussen de ontploffingen.
+
+*  **Playerdamage:**
+Of de artillerie schade moet doen aan spelers of niet. Dit is geldt dan alleen voor directe schade aan spelers.
+
 #Referentie #
 + http://forums.lowtac.nl/showthread.php?tid=644
