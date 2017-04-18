@@ -288,13 +288,12 @@ Vul de grootte van het verdedigingsgebied in. Het verdedigingsgebied is het gebi
 De factie die is geselecteerd wordt door de module gespawnt. Indien er wrodt gekozen voor Custom is het mogelijk om een eigen factiecompositie te maken.
 De array is als volgt opgebouwd:
 
-	LT_Custom_units = [];
+	```LT_Custom_units = [];
 	LT_Custom_car = [];
 	LT_Custom_ifv = [];
 	LT_Custom_tank = [];
 	LT_Custom_heli = [];
 	LT_Custom = [LT_Custom_units,LT_Custom_car,LT_CUstom_ifv,LT_Custom_tank,LT_Custom_heli];
-
 
 Deze dan vervolgens in de [init-custom.sqf](https://github.com/Lowlands-Tactical/LT_Template_3G.VR/blob/master/init-custom.sqf) van de missie.
 
@@ -307,7 +306,7 @@ De tijd tussen de golven/waves in. Indien de tijd random moet zijn dan graag de 
 *  **Amount of infantry/vehicles/air groups per wave:**
 Voer hier het aantal groepen of voertuigen van het desbetreffende type. Als bij **Amount of waves** -1 is ingegeven is het mogelijk om zelf een compositie te maken van de spawns per wave. Indien er drie waves moeten worden gespawnt moet er bij alle velden (inclusief Amount of rounds per barrage) aantallen gescheiden door komma's ingevuld worden. 
 
-	Voorbeeld:
+	```Voorbeeld:
 	Infantry: 		2,2,2
 	Cars: 			0,1,0
 	Mechanized: 		0,0,1
@@ -315,8 +314,7 @@ Voer hier het aantal groepen of voertuigen van het desbetreffende type. Als bij 
 	Airvehicles: 		0,0,0
 	Artillery rounds: 	3,0,3
 
-
-Verder is het nog zo dat als in een wave -1 wordt ingegeven er een random aantal zal worden gespawnt.
+ Verder is het nog zo dat als in een wave -1 wordt ingegeven er een random aantal zal worden gespawnt.
 
 	Voorbeeld:
 	Infantry: 		-1,-1,4
@@ -326,8 +324,7 @@ Verder is het nog zo dat als in een wave -1 wordt ingegeven er een random aantal
 	Airvehicles: 		 0, 0,0
 	Artillery rounds: 	 3, 0,3
 
-
-Zie ook de [uitleg](https://www.youtube.com/watch?v=suEWERtfPpI) voor meer informatie.
+ Zie ook de [uitleg](https://www.youtube.com/watch?v=suEWERtfPpI) voor meer informatie.
 
 *  **Groupsize of infantry groups:**
 De groep grootte van een infanterie groep.
@@ -338,7 +335,7 @@ De hoogte dat de helicopters zullen vliegen. Minimumwaarde is 100.
 *  **Minimum/Maximum spawn distance:**
 De minimum en maximum spawn afstand vanaf de verdedingspositie.
 
-*  **Direction of attack: **
+*  **Direction of attack:**
 Hier zijn drie opties voor:
 	* Module direction:	De kant waar de module naartoe wijst is de kant waar de vijand vandaan komt.
 	* Random directions: Simuleert dat de vijand van alle kanten komt (Behalve als tussen de minimum en maximum afstand water is)
