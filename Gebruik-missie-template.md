@@ -287,37 +287,45 @@ Vul de grootte van het verdedigingsgebied in. Het verdedigingsgebied is het gebi
 *  **Faction:**
 De factie die is geselecteerd wordt door de module gespawnt. Indien er wrodt gekozen voor Custom is het mogelijk om een eigen factiecompositie te maken.
 De array is als volgt opgebouwd:
-LT_Custom_units = [];
-LT_Custom_car = [];
-LT_Custom_ifv = [];
-LT_Custom_tank = [];
-LT_Custom_heli = [];
-LT_Custom = [LT_Custom_units,LT_Custom_car,LT_Custom_ifv,LT_Custom_tank,LT_Custom_heli];
+
+	LT_Custom_units = [];
+	LT_Custom_car = [];
+	LT_Custom_ifv = [];
+	LT_Custom_tank = [];
+	LT_Custom_heli = [];
+	LT_Custom = [LT_Custom_units,LT_Custom_car,LT_CUstom_ifv,LT_Custom_tank,LT_Custom_heli];
+
+
 Deze dan vervolgens in de [init-custom.sqf](https://github.com/Lowlands-Tactical/LT_Template_3G.VR/blob/master/init-custom.sqf) van de missie.
 
 *  **Amount of waves:**
 Hoeveel waves de defense module zal starten/spawnen. Indien per wave een compositie moet worden gespawnt dan -1 invullen.
 
 *  **Time between waves:**
-De tijd tussen de golven/waves in. Indien de tijd random moet zijn dan graag de minimum waarde en de maximum waarde invullen met een komma ertussen zoals dit: 30,60
+De tijd tussen de golven/waves in. Indien de tijd random moet zijn dan graag de minimum waarde en de maximum waarde invullen met een komma ertussen zoals dit: `30,60`
 
 *  **Amount of infantry/vehicles/air groups per wave:**
 Voer hier het aantal groepen of voertuigen van het desbetreffende type. Als bij **Amount of waves** -1 is ingegeven is het mogelijk om zelf een compositie te maken van de spawns per wave. Indien er drie waves moeten worden gespawnt moet er bij alle velden (inclusief Amount of rounds per barrage) aantallen gescheiden door komma's ingevuld worden. 
-    `Voorbeeld:`
-    `Infantry: 		2,2,2`
-    `Cars: 		0,1,0`
-    `Mechanized: 	0,0,1`
-    `Armor: 		0,0,0`
-    `Airvehicles: 	0,0,0`
-    `Artillery rounds: 	3,0,3`
+
+	Voorbeeld:
+	Infantry: 		2,2,2
+	Cars: 			0,1,0
+	Mechanized: 		0,0,1
+	Armor: 			0,0,0
+	Airvehicles: 		0,0,0
+	Artillery rounds: 	3,0,3
+
+
 Verder is het nog zo dat als in een wave -1 wordt ingegeven er een random aantal zal worden gespawnt.
-    `Voorbeeld:`
-    `Infantry: 		-1,-1,4`
-    `Cars: 		0,-1,0`
-    `Mechanized:        0,0,1`
-    `Armor: 		0,0,0`
-    `Airvehicles:       0,0,0`
-    `Artillery rounds: 	3,0,3`
+
+	Voorbeeld:
+	Infantry: 		-1,-1,4
+	Cars: 			 0,-1,0
+	Mechanized: 		 0, 0,1
+	Armor: 			 0, 0,0
+	Airvehicles: 		 0, 0,0
+	Artillery rounds: 	 3, 0,3
+
 
 Zie ook de [uitleg](https://www.youtube.com/watch?v=suEWERtfPpI) voor meer informatie.
 
@@ -337,7 +345,7 @@ Hier zijn drie opties voor:
 	* Markers: Hiermee kan worden aangegeven per eenheidstype waar deze moeten worden gespawnt.
 
 *  **Infantry/Vehicle/Airvehicles spawn markers:**
-Indien bij direction of attack wordt gekozen voor de optie markers dienen hier de markers ingevuld te worden. Het is mogelijk om meerdere markers in te voeren. Doe dat door de markers te scheiden met een komma. Voorbeeld: infy1,infy2,infy3
+Indien bij direction of attack wordt gekozen voor de optie markers dienen hier de markers ingevuld te worden. Het is mogelijk om meerdere markers in te voeren. Doe dat door de markers te scheiden met een komma. Voorbeeld: `infy1,infy2,infy3`
 
 
 *  **Group behaviour/speed:**
