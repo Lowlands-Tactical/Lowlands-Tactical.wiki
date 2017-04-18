@@ -9,23 +9,24 @@ Voordat je begint, [lees deze zodat je weet waar je over na moet denken bij het 
 
 # Elementen #
 Met de links hieronder kun je snel naar een bepaalde sectie van deze wikipagina toe:
-[Downloaden](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#downloaden-en-plaatsen)
 
-[Inhoud](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#inhoud-van-de-template)
+* [Downloaden](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#downloaden-en-plaatsen)
 
-[Concepten](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#concepten)
+* [Inhoud](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#inhoud-van-de-template)
 
-[Permadeath](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#permadeath-pd)
+* [Concepten](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#concepten)
 
-[Gear](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#het-aanpassen-van-de-standaard-gear)
+* [Permadeath](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#permadeath-pd)
 
-[UPSMON](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#upsmon-module)
+* [Gear](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#het-aanpassen-van-de-standaard-gear)
 
-[Garrison](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#garrison-module)
+* [UPSMON](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#upsmon-module)
 
-[Gear voertuigen](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#gear-toevoegen-aan-voertuigen)
+* [Garrison](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#garrison-module)
 
-[Defense module](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#defense-module)
+* [Gear voertuigen](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#gear-toevoegen-aan-voertuigen)
+
+* [Defense module](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#defense-module)
 
 
 # Downloaden en plaatsen #
