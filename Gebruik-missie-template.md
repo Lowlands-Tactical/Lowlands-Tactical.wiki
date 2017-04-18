@@ -7,6 +7,17 @@ Een missie maken is zwaar, het kost tijd en veel van de handelingen doe je handm
 # Voorbereiding #
 Voordat je begint, [lees deze zodat je weet waar je over na moet denken bij het maken van een scenario.](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Eisen-voor-scenarios).
 
+# Elementen #
+Met de links hieronder kun je snel naar een bepaalde sectie van deze wikipagina toe:
+[Inhoud](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#inhoud-van-de-template)
+[Concepten](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#concepten)
+[Permadeath](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#permadeath-pd)
+[Gear](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#het-aanpassen-van-de-standaard-gear)
+[UPSMON](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#upsmon-module)
+[Garrison](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#garrison-module)
+[Gear voertuigen](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#gear-toevoegen-aan-voertuigen)
+[Defense module](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Gebruik-missie-template#defense-module)
+
 # Downloaden en plaatsen #
 Download de template van onze GitHub: [https://github.com/Lowlands-Tactical/LT_Template_3G.VR](https://github.com/Lowlands-Tactical/LT_Template_3G.VR)
 
