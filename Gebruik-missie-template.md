@@ -400,10 +400,12 @@ Wil je dat bij elke nieuwe wave een functie wordt getriggerd? Gebruik dan een [P
 		_value = _this select 1;
 		_waveno = _value select 0;
 		_logic = _value select 1;
+		_loc = nearestLocation [(getpos _logic), ""]; 
+		hint format ["Golf %1 is onderweg naar %2", _waveno, _loc];
 	};
 	"LT_DefenseWave" addPublicVariableEventHandler {[_this select 0, _this select 1] call _mijnWaveFunctie;};
 
-Hiermee wordt telkens als er een nieuwe wave start de functie `_mijnWaveFunctie` gestart.
+Hiermee wordt telkens als er een nieuwe wave start de functie `_mijnWaveFunctie` gestart. Deze laat vervolgens een hint in het scherm van alle spelers tonen met daarin welke golf is gespawnt en welk gebied zij naartoe gaan.
 
 #Referentie #
 + http://forums.lowtac.nl/showthread.php?tid=644
