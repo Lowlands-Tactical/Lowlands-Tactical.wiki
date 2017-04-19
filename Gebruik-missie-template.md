@@ -398,6 +398,8 @@ Wil je dat bij elke nieuwe wave een functie wordt getriggerd? Gebruik dan een [P
 	_mijnWaveFunctie = {
 		_var = _this select 0;
 		_value = _this select 1;
+		_waveno = _value select 0;
+		_logic = _value select 1;
 	};
 	"LT_DefenseWave" addPublicVariableEventHandler {[_this select 0, _this select 1] call _mijnWaveFunctie;};
 
