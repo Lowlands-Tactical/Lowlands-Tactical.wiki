@@ -310,7 +310,8 @@ Vul de grootte van het verdedigingsgebied in. Het verdedigingsgebied is het gebi
 De factie die is geselecteerd wordt door de module gespawnt. Indien er word gekozen voor Custom is het mogelijk om een eigen factiecompositie te maken.
 De array is als volgt opgebouwd:
 
-	```LT_Custom_units = [];
+	```
+	LT_Custom_units = [];
 	LT_Custom_car = [];
 	LT_Custom_ifv = [];
 	LT_Custom_tank = [];
