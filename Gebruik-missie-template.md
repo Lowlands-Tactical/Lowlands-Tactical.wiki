@@ -412,7 +412,7 @@ Hiermee wordt telkens als er een nieuwe wave start de functie `_mijnWaveFunctie`
 
 Hieronder een plaatje hoe de module eruitziet. Binnenkort meer info.
 
-![](http://imgur.com/2emKVEH)
+![AddActionModule](http://i.imgur.com/2emKVEH.png)
 
 #Referentie #
 + http://forums.lowtac.nl/showthread.php?tid=644
