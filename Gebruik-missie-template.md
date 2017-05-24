@@ -408,5 +408,10 @@ Wil je dat bij elke nieuwe wave een functie wordt getriggerd? Gebruik dan een [P
 
 Hiermee wordt telkens als er een nieuwe wave start de functie `_mijnWaveFunctie` gestart. Deze laat vervolgens een hint in het scherm van alle spelers tonen met daarin welke golf is gespawnt en welk gebied zij naartoe gaan.
 
+# Add Action Module #
+
+Hieronder een plaatje hoe de module eruitziet. Binnenkort meer info.
+![](http://imgur.com/2emKVEH)
+
 #Referentie #
 + http://forums.lowtac.nl/showthread.php?tid=644
