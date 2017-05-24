@@ -411,6 +411,7 @@ Hiermee wordt telkens als er een nieuwe wave start de functie `_mijnWaveFunctie`
 # Add Action Module #
 
 Hieronder een plaatje hoe de module eruitziet. Binnenkort meer info.
+
 ![](http://imgur.com/2emKVEH)
 
 #Referentie #
