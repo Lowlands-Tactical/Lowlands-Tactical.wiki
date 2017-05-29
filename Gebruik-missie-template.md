@@ -430,9 +430,9 @@ De tekst die hier wordt ingevuld is de naam van de action
 
 * **Handle:**
 Hier zijn drie opties mogelijk: Script, File of Function.
-* **Script:** De module voert het scriptje uit wat bij het veldje "script" is ingevuld.
-* **File:** De module voert een bestandje uit welke bij het veldje "script" is ingevuld.
-* **Function:** De module voert een functie uit welke bij het veldje "script" is ingevuld.
+	* **Script:** De module voert het scriptje uit wat bij het veldje "script" is ingevuld.
+	* **File:** De module voert een bestandje uit welke bij het veldje "script" is ingevuld.
+	* **Function:** De module voert een functie uit welke bij het veldje "script" is ingevuld.
 
 * **Script:**
 Vul hier de functie of bestandsnaam in als je bij "Handle" File of Function hebt geselecteerd. Indien je Script hebt geselecteerd vul dan hier het scriptje in dat moet worden uitgevoerd als de AddAction wordt gedaan.
@@ -444,7 +444,8 @@ Eventuele arguments die je nodig hebt bij het uitvoeren van het script/functie/f
 Zorgt er voor dat de het script alleen bij de clients die aan dit criteria voldoen wordt uitgevoerd
 
 * **Visible for:**
-Voor wie is de addaction zichtbaar? Dit kan een side zijn, maar kan ook iedereen zijn. Let op: er is een bijzondere optie toegevoegd; de optie **Player**. Deze zorgt ervoor dat de player als object wordt gezien. In dat geval hoe je dus niet een object te syncen, speler is het object.
+Voor wie is de addaction zichtbaar? Dit kan een side zijn, maar kan ook iedereen zijn. 
+**Let op:** er is een bijzondere optie toegevoegd; de optie **Player**. Deze zorgt ervoor dat de player als object wordt gezien. In dat geval hoe je dus niet een object te syncen, speler is het object.
 
 * **Remove action after use:**
 Als de addaction is uitgevoerd, bij wie moet dan de optie om de addaction nogmaals uit te voeren worden verwijderd?
