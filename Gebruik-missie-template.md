@@ -430,9 +430,9 @@ De tekst die hier wordt ingevuld is de naam van de action
 
 * **Handle:**
 Hier zijn drie opties mogelijk: Script, File of Function.
-**Script:** De module voert het scriptje uit wat bij het veldje "script" is ingevuld.
-**File:** De module voert een bestandje uit welke bij het veldje "script" is ingevuld.
-**Function:** De module voert een functie uit welke bij het veldje "script" is ingevuld.
+* **Script:** De module voert het scriptje uit wat bij het veldje "script" is ingevuld.
+* **File:** De module voert een bestandje uit welke bij het veldje "script" is ingevuld.
+* **Function:** De module voert een functie uit welke bij het veldje "script" is ingevuld.
 
 * **Script:**
 Vul hier de functie of bestandsnaam in als je bij "Handle" File of Function hebt geselecteerd. Indien je Script hebt geselecteerd vul dan hier het scriptje in dat moet worden uitgevoerd als de AddAction wordt gedaan.
