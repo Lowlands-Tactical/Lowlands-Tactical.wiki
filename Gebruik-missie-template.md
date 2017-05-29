@@ -410,9 +410,45 @@ Hiermee wordt telkens als er een nieuwe wave start de functie `_mijnWaveFunctie`
 
 # Add Action Module #
 
-Hieronder een plaatje hoe de module eruitziet. Binnenkort meer info.
+De Module is volledig instelbaar binnen het command [addaction](https://community.bistudio.com/wiki/addAction) wat binnen ArmA 3 beschikbaar is. Het voordeel van de module is dat localities volledig door de missiemaker kunnen worden ingesteld, waardoor er veel scriptwerk kan worden omzeild. Een AddAction maken voor een missie maakt de missie dynamischer en geeft de missiemaker meer invloed op gebeurtenissen. Daarnaast kan een AddAction ook zorgen voor meer diepgang en inleving in het scenario.
+
+
+## Stap 1: ##
+Plaats de module.
+
+## Stap 2: ##
+Sync aan object indien van toepassing
+
+## Stap 3: ##
+Stel module in.
 
 ![AddActionModule](http://i.imgur.com/2emKVEH.png)
+
+## Uitleg van de velden: ## 
+
+* **Title:**
+
+
+* **Handle:**
+
+
+* **Script:**
+
+
+* **Arguments:**
+
+
+* **Execution:**
+
+
+* **Visible for:**
+
+
+* **Remove action after use:**
+
+
+* **Optional parameters:**
+Voor de optional parameters verwijs ik naar de [wiki van BIS](https://community.bistudio.com/wiki/addAction).
 
 #Referentie #
 + http://forums.lowtac.nl/showthread.php?tid=644
