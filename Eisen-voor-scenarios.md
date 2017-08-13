@@ -45,6 +45,7 @@ Vervolgens voeg je toe:
 * OP voor een vrijdagavond cooperatief scenario 
 * PD voor een 'PermaDeath' scenario
 * PC voor een ALiVE 'Persistent Campaign'
+* FUN voor Zeus scenarios of Fun scenarios
 
 Nu heb je LTOP, LTPD, LTPC dit geeft aan wat voor soort scenario het is. Omdat spaties niet mogen in een missienaam gebruiken we een 'underscore' _ en vervolgen we met de naam van de campagne. Daarmee sorteren we de scenarios op de server in een logische volgorde.
 
