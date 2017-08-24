@@ -15,7 +15,6 @@ We stellen redelijk hoge eisen aan onze scenario's. We verwachten dat de scenari
 # Eisen #
 Voordat een missie gespeeld kan worden moet deze door minstens 2 man waaronder een staflid getest worden op de dedicated server. Omdat ArmA bij jou thuis anders werkt dan de dedicated server dient dit getest te worden om te controleren of alles naar wens is en draait zoals het hoort te draaien.
 
-* Geen scenario's op Tanao ( **Tijdelijke! Kan veranderen in de toekomst** )
 * Voor nu ook even genoeg zombie scenarios...
 * [De ORBAT](https://en.wikipedia.org/wiki/Order_of_battle) in de template is de ORBAT, deze mag niet gewijzigd worden;
 * Er mogen geen script errors zijn;
