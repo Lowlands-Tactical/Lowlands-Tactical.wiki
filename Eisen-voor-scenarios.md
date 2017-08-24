@@ -7,7 +7,7 @@ We stellen redelijk hoge eisen aan onze scenario's. We verwachten dat de scenari
 # Hints en Tips #
 * De template is gemaakt om de tijd tussen start van de scenario en het overgaan tot actie minimaal te houden. En dit ook de filosofie wat LT wil uitdragen tijdens de scenario's. Zaken die hiervoor in de wegzitten zijn bijv:
   * Onnodige reistijd
-  * Vooraf kitten (Arsenal FTW)
+  * Vooraf kitten (Template FTW)
 * Verwacht gemiddeld 10 spelers per sessie met een afwijking van 2
 * Geen tijdsgebonden scenarios, het duurt altijd langer om iets gedaan te krijgen dan geanticipeerd.
 * Start ArmA 3 op met de "-showScriptErrors" parameter. Als er iets fout gaat, dan zie je het meteen. Na afloop kan je ook de .RPT-log controlleren (zorg dan wel dat je NIET -noLog aan heb staan)
