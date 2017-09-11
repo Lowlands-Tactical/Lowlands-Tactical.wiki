@@ -28,3 +28,5 @@ De template kan gebruikt worden op verschillende eilanden in onze modset. Dit ga
 | Desert Island | .Desert_Island |
 | Celle2 | .mbg_celle2 |
 | CLafghan | .clafghan |
+| Lingor | .lingor3 |
+| Dingor | .dingor3 |
