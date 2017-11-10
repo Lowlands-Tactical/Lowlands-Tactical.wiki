@@ -66,14 +66,14 @@ Klik op **Select All**
 
 Klik op de knop "Advanced Configuration":
 
-![Stap 10](http://i.imgur.com/S4ODBUD.png)
+![Stap 10](https://i.imgur.com/kex9ztp.png)
 
 En selecteer **Maximum number of connections** en zet deze op 10 voor snelle downloads. Druk op OK.
 
 
 Druk op de play knop om de mods te downloaden:
 
-![Stap 11](http://i.imgur.com/W4YCxOV.png)
+![Stap 11](https://i.imgur.com/Q6duEeZ.png)
 
 
 Dit is het moment om koffie of thee te zetten, want het kan ff duren voordat A3S alle mods gedownload heeft.
@@ -95,7 +95,7 @@ Vink de map "Lowlands Tactical Mods" aan.
 
 Selecteer in "Join Server" de "Lowlands Tactical" server
 
-![Stap 14](http://i.imgur.com/5UnGObP.png)
+![Stap 14](https://i.imgur.com/06RdqtC.png)
 
 
 Druk op "Start Game" om het spel te starten en de server te joinen! 
