@@ -79,8 +79,21 @@ Druk op de play knop om de mods te downloaden:
 Dit is het moment om koffie of thee te zetten, want het kan ff duren voordat A3S alle mods gedownload heeft.
 
 
-Na afloop zal A3S ACRE2 herkennen en aanbieden de plugin voor je te installeren. Doe dit.
-_Dit heeft een eigen screenshot nodig._
+Na afloop dient Task Force Radio nog geinstalleerd te worden. Deze mod wordt gebruik om positie data van mede-spelers door wordt gegeven om een radio binnen ArmA 3 fatsoenlijk te kunnen simuleren.
+
+
+Navigeer naar je ArmA 3 installatie, @task_force_radio en dan de map teamspeak. In het voorbeeld is dit: _C:\Program Files (x86)\Steam\steamapps\common\Arma 3\@task_force_radio\teamspeak_
+
+![Stap 12](https://i.imgur.com/mtFqwyk.png)
+
+In deze map is er 1 bestand. Open deze en klik dan op Install:
+![Stap 13](https://i.imgur.com/z681xsm.png)
+
+Druk dan twee keer op Ja/Yes:
+![Stap 13](https://i.imgur.com/oL51svM.png)
+![Stap 14](https://i.imgur.com/nDop1av.png)
+
+Als alles is goed gegaan heb je nu plugin voor Teamspeak geinstalleerd.
 
 Na afloop klik op de "Addons" tab.
 
