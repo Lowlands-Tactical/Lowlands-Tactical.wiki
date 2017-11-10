@@ -7,7 +7,7 @@ In deze handleiding vind je alles wat nodig is om mee te kunnen spelen met Lowla
 
 * [Handleiding: Lowlands Tactical](Lowlands-Tactical)
 * [Installeren mods en Task Force Radio](Installatie-van-mods-en-TFR)
-* [squad.xml: Logo op armpatch, voertuigen etc](squad.xml)
+* [Logo op armpatches en voertuigen enzo..](logo-en-patches)
 * [Verbinden met de Server](Verbinden-met-de-server)
 * ["Help! Ik kan niet inloggen op de server!"]("Help!-Ik-kan-niet-inloggen-op-de-server!")
 
