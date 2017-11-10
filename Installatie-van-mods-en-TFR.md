@@ -15,7 +15,7 @@ Als het goed is linked deze meteen naar arma3.exe in ArmA 3 map.
 Met dit eenmaal achter de rug hoort A3S als normaal op te starten en wordt je gegroet door een leeg scherm.
 
 
-Klik op de tab **Addons Options** en controlleer dat de hier het pad van je ArmA 3 installatie goed staat:
+Klik op de tab **Addons Options** en controleer of het pad van je ArmA 3 installatie goed staat:
 ![Stap 2](http://i.imgur.com/NYqHzdS.png)
 
 
@@ -33,14 +33,14 @@ Zorg ervoor dat de volgende opties zijn aangevinkt:
 
 De eerste 3 opties zijn voor performance in-game. De laatste twee opties zorgen ervoor dat het spel sneller opstart.
 
-Optioneel kan je in de tab "Online" alvast de LT server met de juiste inlog gegevens opgeven om zo snel na het opstarten in te kunnen loggen.
+Optioneel kan je in de tab "Online" alvast de LT server met de juiste inloggegevens opgeven om zo snel na het opstarten in te kunnen loggen.
 
 ![Stap 4](http://i.imgur.com/7GouJXG.png)
 
 Klik op de tab **Repositories**, deze is als het goed is leeg.
 ![Stap 5](http://i.imgur.com/0lSSYpY.png)
 
-Klik op de blauwe plus rechts boven, in het scherm wat dan verschijnt vul dan deze gegevens in:
+Klik op de blauwe plus rechts boven. In het scherm wat dan verschijnt vul dan deze gegevens in:
 ![Stap 6](http://i.imgur.com/gA2q2LY.png)
 
 Naam | Waarde
@@ -79,7 +79,7 @@ Druk op de play knop om de mods te downloaden:
 Dit is het moment om koffie of thee te zetten, want het kan ff duren voordat A3S alle mods gedownload heeft.
 
 
-Na afloop dient Task Force Radio nog geinstalleerd te worden. Deze mod wordt gebruik om positie data van mede-spelers door wordt gegeven om een radio binnen ArmA 3 fatsoenlijk te kunnen simuleren.
+Na afloop dient Task Force Radio nog geinstalleerd te worden. Deze mod word gebruikt om positie data van mede-spelers door te geven om een radio binnen ArmA 3 fatsoenlijk te kunnen simuleren.
 
 
 Navigeer naar je ArmA 3 installatie, @task_force_radio en dan de map teamspeak. In het voorbeeld is dit: _C:\Program Files (x86)\Steam\steamapps\common\Arma 3\@task_force_radio\teamspeak_
