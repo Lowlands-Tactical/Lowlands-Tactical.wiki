@@ -1,4 +1,4 @@
-Als je niet via ArmA3Sync ArmA 3 opstart, dan kan je handmatig verbinden met de server. Dit doe je door de volgende stappen nemen:
+Als je niet via ArmA3Sync ArmA 3 opstart of via Steam in je Friends connecten met een server, dan kan je handmatig verbinden met de server. Dit doe je door de volgende stappen nemen:
 
 * Start ArmA 3 op
 * Klik op `Multiplayer` boven in het scherm
