@@ -16,10 +16,9 @@ In deze handleiding vind je alles wat nodig is om mee te kunnen spelen met Lowla
 Wil je een missie maken voor Lowlands Tactical? Lees dan het volgende!
 
 * [Gebruik missie template](Gebruik-missie-template)
-* [Scenario voor eisen](Eisen-voor-scenarios)
+* [Eisen voor Scenarios](Eisen-voor-scenarios)
 * [Retrofitting scenario's](retrofitting-scenarios)
 * [Ondersteunde eilanden](Ondersteunde-Eilanden)
-* [Camo's en wapens](Camos-en-Wapens)
 
 
 # Overige zaken #
