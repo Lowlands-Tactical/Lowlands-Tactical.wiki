@@ -14,5 +14,5 @@ In de loop van de week is een merendeel van de clan huiswerk aan het doen, voor 
 
 Multi-clanning is toegestaan, behalve op de vrijdagavond tijdens de sessies.
 
-Je bent vrij de server te gebruiken voor ArmA 3 sessies voor als je wat wil testen of iets wil spelen. We draaien ook KillingFloor, Space Engineers, Minecraft en tal van andere servertjes van tijd tot tijd op de game-server. Als je iets wil spelen, laat het ons weten!
+Je bent vrij de server te gebruiken voor ArmA 3 sessies voor als je wat wil testen of iets wil spelen. We draaien ook KillingFloor, Space Engineers, Minecraft en tal van andere games van tijd tot tijd op de game-server. Als je iets wil spelen, laat het ons weten!
 
