@@ -151,7 +151,7 @@ Het framework erom heen is tamelijk flexibel en is in staat om de missiemaker vo
 De template staat standaard ingesteld om te respawnen op de Nederlandse-vlag marker die je op de kaart ziet. Deze omzetten naar een PermaDeath/Dood=Dood scenario is kinderlijk eenvoudig geworden dankzij de editor.
 
 Ga naar Attributes -> Multiplayer en ga dan naar de Respawn sectie:
-![http://i.imgur.com/6G4rl6I.png](http://i.imgur.com/6G4rl6I.png)
+![https://i.imgur.com/mzculYU.jpg](https://i.imgur.com/mzculYU.jpg)
 
 Ze Respawn op "Switch to Spectator.
 Rulsets op "Mission fail when everyone is dead" en "ace_spectator" 
