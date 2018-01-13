@@ -453,5 +453,11 @@ Als de addaction is uitgevoerd, bij wie moet dan de optie om de addaction nogmaa
 * **Optional parameters:**
 Voor de optional parameters verwijs ik naar de [wiki van BIS](https://community.bistudio.com/wiki/addAction).
 
-#Referentie #
+# Cleanup module #
+De cleanup module is bedoeld om units van een bepaalde factie in een marker op te ruimen wanneer een trigger afvuurt. Deze module is handig voor het opruimen van units die dmv de unit-spawners en autozone's gespawned worden. Deze modules vereist de volgende twee parameters in tekst en gescheiden door comma's: 
+
+* Naam van de marker
+* Sides die verwijderd moeten worden (hint: geaccepteerde sides staan in de hint van de velden).
+
+# Referentie #
 + http://forums.lowtac.nl/showthread.php?tid=644
