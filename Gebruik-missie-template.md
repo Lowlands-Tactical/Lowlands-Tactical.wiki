@@ -120,10 +120,10 @@ Er worden 3 concepten met de 3G template geïntroduceerd:
 Deze 3 aspecten zijn in 3DEN te behandelen.
 
 Na het openen en hernoemen van je template kan je de camo en tfr instellingen aanpassen in de "General Attributes" van het scenario
-![http://i.imgur.com/speEgsR.png](http://i.imgur.com/speEgsR.png)
+![https://i.imgur.com/UpGOjF8.png](https://i.imgur.com/UpGOjF8.png)
 
 Bij het openen hiervan krijg het volgende te zien:
-![http://i.imgur.com/Bu4aLpT.jpg](http://i.imgur.com/Bu4aLpT.jpg)
+![https://i.imgur.com/MMGpeQg.jpg](https://i.imgur.com/MMGpeQg.jpg)
 
 Zoals je kan zien is bovenaan een nieuwe sectie erbij gekomen genaamd Lowlands Tactical: Scenario Settings
 
@@ -134,7 +134,7 @@ Verder zijn er de nodige invoervelden die niet meer via description.ext gaan. Al
 
 
 Voor elke eenheid bestemt voor spelers zijn ook twee nieuwe velden bijgekomen:
-![http://i.imgur.com/1QXhFDP.jpg](http://i.imgur.com/1QXhFDP.jpg)
+![https://i.imgur.com/mzculYU.jpg](https://i.imgur.com/mzculYU.jpg)
 
 * Als eerste kan de rol van de betreffende eenheid gekozen worden. Tijdens het starten van de scenario zal de speler de toegekende loadout krijgen.
 * Door de "exclude" aan te vinken geef je aan dat de betrefende eenheid niet valt onder de globale camo selector. Dit is bijv handig voor snipers, crew of andere units waar dit niet direct van toepassing is.
