@@ -77,7 +77,7 @@ Het kan er dan uit zien als:
 
 # Inhoud van de template #
 Met het moeilijkste uit de weg kan je nu aan de slag met de missie maken:
-![http://i.imgur.com/qBDwmu9.jpg](http://i.imgur.com/qBDwmu9.jpg)
+![https://i.imgur.com/6nmS9TU.jpg](https://i.imgur.com/6nmS9TU.jpg)
 
 Van links naar rechts:
 * Linksonder een set van 4 ALiVE modules nodig voor ALiVE en zodat het stats gaat bijhouden
