@@ -27,7 +27,8 @@ Over het algemeen geldt het volgende voor diegene die een radio bezitten:
 * CO/PC dient bijna uitsluitend gebruik te maken van de LR radio (of de eerste beste beschikbaar) om zo te communiceren met leiders (SQL/PCs, team leaders, piloten etc) van elementen onder zijn bevel. Deze leiders praten over hun eigen (SW) radio of intercom onderling.
 * De SQL/GC voor de infanteriegroepen Alpha, Bravo en Charlie gebruikt de LR-radio om onderling en met de CO/PC te communiceren.
 * Dezelfde SQL/GC gebruikt de SR-radio om te communiceren met de verschillende vuurteams.
-* De vuurteams van de infanteriegroepen horen in gehoorafstand van elkaar te blijven. Vragen over de scenario of de uitvoering hoort de teamlid als eerste aan de vuurteam leider te vragen alvorens deze vraag via de SR-radio of in persoon aan de GC te vragen. 
+* De vuurteams van de infanteriegroepen horen in gehoorafstand van elkaar te blijven. Vragen over de scenario of de uitvoering hoort de teamlid als eerste aan de vuurteam leider te vragen alvorens deze vraag via de SR-radio of in persoon aan de GC te vragen.
+* SQL/GCs gebruiken de SR om commando's door te geven aan hun ondergeschikten. In het geval dat er zicht is of contact is met een vijandelijke eenheid, dan wordt van iederen teamlid verwacht dit over de SR radio door te geven (of de FTL namens hun).
 
 Onder ideale omstandigheden communiceert de CO en de XO met de verschillende elementen onder zijn bevel over de LR-radio en communiceren SQL met zijn vuurteams over de SR-radio. Over de Short-Range geeft de SQL enkel bevelen en roepen de infanterie doelen uit dmv [het RAD model](http://www.tangodown.nl/wiki/index.php?title=Standard_Operating_Procedures#Het_beschrijven_van_een_doel.).
 
