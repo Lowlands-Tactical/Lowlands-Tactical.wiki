@@ -33,3 +33,21 @@ Onder ideale omstandigheden communiceert de CO en de XO met de verschillende ele
 
 # Gebruik Call-signs
 Een call-sign is de naam wat aan een element is toegekend. Deze naam is in de nieuwe template te zien in de lobby en geldt zowel voor de losse elementen als voor de verschillende vuurteams. Gezien de orbat hetzelfde blijft ongeacht wie een scenario maakt of leiding geeft blijven de rollen de groepen wel hetzelfde. Het is daarom ook zaak om de call-signs consistent hetzelfde te houden tussen scenario's zodat hier geen verwarring over kan ontstaan over tijd.
+
+# Toetsen
+Met de volgende toetsen gebruik of maak je aanpassingen aan je communicatie middel. Hiermee vallen zaken zoals volume, speaker of stereo settings per radio in te stellen.
+
+
+## Short-range Radio (SR)
+* Praten over de radio: caps-lock
+* Radio openen: l-ctrl+p
+
+Dit is de radio voor korte afstand en komt ook niet verder dan 300 á 500 meter. Deze radios staan over het algemeen goed aan het begin van de scenario en vereisen geen verdere aanpassingen. Maar kunnen wel naar wens afgesteld worden.
+
+
+## Long-range Radio (LR)
+* Praten over deze radio: l-ctrl+caps-lock
+* Radio openen: l-alt+p
+
+Deze radio kan gebruikt worden op afstanden van 5km tot 10km afhankelijk wat voor radio het is. Radios in voertuigen komen in het algemeen verder dan radios in rugtassen. Het is geadviseerd om dit in de control settings te rebinden naar een muisknop om zo te voorkomen dat je de verkeerde radio gebruikt. Deze radio stelt de gebruiker tevens in staat om handmatig frequenties in te stellen (dit moet nog af en toe gebeuren for some reason :-( ) en om alle verkeer over een speaker of per oor af te stellen.
+
