@@ -16,7 +16,8 @@ In de `Params` sectie van _description.ext_ voeg de volgend twee entries toe aan
     values[] = {"0","1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17"};
     texts[] = {"CSAT","Rebels (CSAT)","AAF","Rebels (AAF)","CSAT (Tanoa)","Tanoa Rebels","Russians (VDV 76)","Russians (VDV 31)","Ukraine (95AF)","Takistani Insergents","Takistani Army","ChDkz","Sahrani Liberation Army","Russia (EMR)","Russia (Flora)","NAPA","Royal Army Corps Sahrani","Takistani Locals","PMC","African Rebels","African Army","African UN Peacekeepers","Asian Army","Asian Insurgents"};
     default = 11;
-  };```
+  };
+```
 
 # init-custom.sqf
 Voeg de volgende regels toe aan _init-custom.sqf_:
