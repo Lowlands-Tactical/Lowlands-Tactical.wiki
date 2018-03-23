@@ -24,3 +24,4 @@ Wil je een missie maken voor Lowlands Tactical? Lees dan het volgende!
 
 # Overige zaken #
 * [Mediabeleid Lowlands Tactical Youtube kanaal](Mediabeleid-Lowlands-Tactical-Youtube-kanaal)
+* [Opruimen replays MySQL server](replays-clean-mysql-server)
