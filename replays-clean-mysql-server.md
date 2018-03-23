@@ -6,10 +6,16 @@ Zorg ervoor dat een .json van de replay netjes gemaakt is en het doet. Deze JSON
 
 # Pruning
 Check if there are any hidden scenarios that might need unhiding:
-	`SELECT id,missionName,map,playerCount FROM replays WHERE hidden=1;`
+* `SELECT id,missionName,map,playerCount FROM replays WHERE hidden=1;`
 
 Unhide it if needed:
-	`UPDATE replays SET hidden=0 WHERE id=XXX;`
+* `UPDATE replays SET hidden=0 WHERE id=XXX;`
 
-Nuke the events, make tea, get coffee:
-	`DELETE FROM events WHERE replayId IN (SELECT id FROM replays WHERE hidden=1);`
+Check hoeveel records er genuked moeten worden:
+* `SELECT COUNT(*) FROM events WHERE replayId in (select id from replays where hidden=1);`
+
+Nuke the events, maak thee of koffie:
+* `DELETE FROM events WHERE replayId IN (SELECT id FROM replays WHERE hidden=1);`
+
+Het kan zijn dat de MySQL server barfed over max-locked-tables oid, je kan dan het aantal records limited:
+* `DELETE FROM events WHERE replayId in (select id from replays where hidden=1) LIMIT 250000;`
