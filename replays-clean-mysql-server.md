@@ -19,3 +19,23 @@ Nuke the events, maak thee of koffie:
 
 Het kan zijn dat de MySQL server barfed over max-locked-tables oid, je kan dan het aantal records limited:
 * `DELETE FROM events WHERE replayId in (select id from replays where hidden=1) LIMIT 250000;`
+
+Drop de table:
+* `DROP TABLE events`
+
+Maak de table opnieuw:
+* `iets`
+
+Maak een MySQLdump voor backup:
+* `$ mysqldump r3 > r3.sql`
+
+Drop de database:
+* `DROP DATABASE r3`
+
+Creëer een nieuwe database:
+* `CREATE DATABASE r3`
+
+Import the database:
+* `$ cat r3.sql | mysql r3`
+
+Check of de website het doet.
