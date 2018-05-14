@@ -90,6 +90,7 @@ Kopieer de twee .dll bestanden. zoals hieronder:
 Navigeer naar de teamspeak map in je appdata/roaming. Dat is ongveeer de volgende link: _C:\Users\*username*\AppData\Roaming\TS3Client\plugins. Plaats hier de twee .DLL bestand. Start nu eventueel je Teamspeak opnieuw op.
 De map hoort er als volgt uit te zien:
 ![Stap12](https://i.imgur.com/KUxGeeF.png)
+Het kan zijn dat je de ACRE al hebt geïnstalleerd. Gooi in dat geval de .dll bestanden eerst weg of overschrijf de oude. De .dll bestanden kunnen ook in "C:\Program Files\TeamSpeak 3 Client\plugins" staan
 
 Als alles is goed gegaan heb je nu plugin voor Teamspeak geinstalleerd.
 
