@@ -100,6 +100,8 @@ Het hoort te staan zoals in deze afbeelding:
 
 ACRE is nu geïnstalleerd.
 
+Vergeet in Arma3sync in het tabblad Addons niet Task Force Radio te verwijderen en ACRE2 toe te voegen en aan te vinken!
+
 Na afloop klik op de "Addons" tab.
 
 Klik op de knop "Modsets".
