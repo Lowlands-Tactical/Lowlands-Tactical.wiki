@@ -112,7 +112,7 @@ Vink de map "Lowlands Tactical Mods" aan.
 
 Selecteer in "Join Server" de "Lowlands Tactical" server
 
-![Stap 14](https://i.imgur.com/06RdqtC.png)
+![Stap 14](https://i.imgur.com/6ZPfr6r.png)
 
 
 Druk op "Start Game" om het spel te starten en de server te joinen! 
