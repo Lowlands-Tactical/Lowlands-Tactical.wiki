@@ -79,10 +79,10 @@ Druk op de play knop om de mods te downloaden:
 Dit is het moment om koffie of thee te zetten, want het kan ff duren voordat A3S alle mods gedownload heeft.
 
 
-Na afloop dient Task Force Radio nog geinstalleerd te worden. Deze mod word gebruikt om positie data van mede-spelers door te geven om een radio binnen ArmA 3 fatsoenlijk te kunnen simuleren.
+Na afloop dient ACRE2 nog geinstalleerd te worden. Deze mod word gebruikt om positie data van mede-spelers door te geven om een radio binnen ArmA 3 fatsoenlijk te kunnen simuleren.
 
 
-Navigeer naar je ArmA 3 installatie, @task_force_radio en dan de map teamspeak. In het voorbeeld is dit: _C:\Program Files (x86)\Steam\steamapps\common\Arma 3\\@ACRE2\plugin\
+Navigeer naar je ArmA 3 installatie, @ACRE en dan de map plugin. In het voorbeeld is dit: _C:\Program Files (x86)\Steam\steamapps\common\Arma 3\\@ACRE2\plugin\
 
 Kopieer de twee .dll bestanden. zoals hieronder:
 ![Stap 12](https://i.imgur.com/H6ZewjC.png)
