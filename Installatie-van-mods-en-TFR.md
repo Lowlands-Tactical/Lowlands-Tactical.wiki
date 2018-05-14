@@ -82,18 +82,20 @@ Dit is het moment om koffie of thee te zetten, want het kan ff duren voordat A3S
 Na afloop dient Task Force Radio nog geinstalleerd te worden. Deze mod word gebruikt om positie data van mede-spelers door te geven om een radio binnen ArmA 3 fatsoenlijk te kunnen simuleren.
 
 
-Navigeer naar je ArmA 3 installatie, @task_force_radio en dan de map teamspeak. In het voorbeeld is dit: _C:\Program Files (x86)\Steam\steamapps\common\Arma 3\@task_force_radio\teamspeak_
+Navigeer naar je ArmA 3 installatie, @task_force_radio en dan de map teamspeak. In het voorbeeld is dit: _C:\Program Files (x86)\Steam\steamapps\common\Arma 3\@ACRE2\plugin\
 
-![Stap 12](https://i.imgur.com/mtFqwyk.png)
+Kopieer de twee .dll bestanden. zoals hieronder:
+![Stap 12](https://i.imgur.com/H6ZewjC.png)
 
-In deze map is er 1 bestand. Open deze en klik dan op Install:
-![Stap 13](https://i.imgur.com/z681xsm.png)
-
-Druk dan twee keer op Ja/Yes:
-![Stap 13](https://i.imgur.com/oL51svM.png)
-![Stap 14](https://i.imgur.com/nDop1av.png)
+Navigeer naar de teamspeak map in je appdata/roaming. Dat is ongveeer de volgende link: _C:\Users\*username*\AppData\Roaming\TS3Client\plugins. Plaats hier de twee .DLL bestand. Start nu eventueel je Teamspeak opnieuw op.
+De map hoort er als volgt uit te zien:
+![Stap12](https://i.imgur.com/KUxGeeF.png)
 
 Als alles is goed gegaan heb je nu plugin voor Teamspeak geinstalleerd.
+
+De plugin moet alleen nog aangezet worden. Open hiervoor Teamspeak en klik rechtsbovenin op tools en dan Options (alt+P). Klik in de linker kolom op "Addons". Zet hier de plugin van ACRE2 op "ENABLED". Mocht je de Task force Radio plugin hebben gebruikt en/of geinstalleerd zet deze dan op "DISABLED"
+Het hoort te staan zoals in deze afbeelding:
+![Stap12](https://i.imgur.com/UBiTxbI.png)
 
 Na afloop klik op de "Addons" tab.
 
