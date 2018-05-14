@@ -95,7 +95,9 @@ Als alles is goed gegaan heb je nu plugin voor Teamspeak geinstalleerd.
 
 De plugin moet alleen nog aangezet worden. Open hiervoor Teamspeak en klik rechtsbovenin op tools en dan Options (alt+P). Klik in de linker kolom op "Addons". Zet hier de plugin van ACRE2 op "ENABLED". Mocht je de Task force Radio plugin hebben gebruikt en/of geinstalleerd zet deze dan op "DISABLED"
 Het hoort te staan zoals in deze afbeelding:
-![Stap12](https://i.imgur.com/UBiTxbI.png)
+![Stap12](https://i.imgur.com/xBUD9SU.png)
+
+ACRE is nu geïnstalleerd.
 
 Na afloop klik op de "Addons" tab.
 
