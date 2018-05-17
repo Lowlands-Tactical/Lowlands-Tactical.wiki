@@ -1,30 +1,18 @@
 # Achtergrond
-Replays nemen ontzettend veel schijfruimte in beslag. Voor platte JSON bestanden is dat niet zo'n ramp, voor Databasesjes wat meer. Dus dit moet af en toe opgeruimd worden.
+Replays nemen ontzettend veel schijfruimte in beslag. Voor platte JSON bestanden is dat niet zo'n ramp, voor Databasesjes wat meer. Dus dit moet af en toe opgeruimd worden. (Edit 20180517: En ik kom er net achter dat de server events blijft wegschrijven naar de database waardoor het automatisch opvult.)
 
 # Voorbereidingen
 Zorg ervoor dat een .json van de replay netjes gemaakt is en het doet. Deze JSON-bestanden zijn niet meer op nieuw te maken wanneer je alle events of referenties naar dat event weggooid.
 
-# Pruning
-Check if there are any hidden scenarios that might need unhiding:
+# Puin ruimen
+Controlleer of er scenarios zijn die niet verbogen hoeven te zijn:
 * `SELECT id,missionName,map,playerCount FROM replays WHERE hidden=1;`
 
-Unhide it if needed:
+Maak een scenario niet meer verborgen (vervang XXX met het id):
 * `UPDATE replays SET hidden=0 WHERE id=XXX;`
 
-Check hoeveel records er genuked moeten worden:
-* `SELECT COUNT(*) FROM events WHERE replayId in (select id from replays where hidden=1);`
-
-Nuke the events, maak thee of koffie:
-* `DELETE FROM events WHERE replayId IN (SELECT id FROM replays WHERE hidden=1);`
-
-Het kan zijn dat de MySQL server barfed over max-locked-tables oid, je kan dan het aantal records limited:
-* `DELETE FROM events WHERE replayId in (select id from replays where hidden=1) LIMIT 250000;`
-
-Drop de table:
-* `DROP TABLE events`
-
-Maak de table opnieuw:
-* `iets`
+Als je eenmaal klaar bent met het maken van platte .json, dan wordt het tijd om de boel op te schonen. Om te beginnen, leeg het tabel:
+* `TRUNCATE TABLE events`
 
 Maak een MySQLdump voor backup:
 * `$ mysqldump r3 > r3.sql`
