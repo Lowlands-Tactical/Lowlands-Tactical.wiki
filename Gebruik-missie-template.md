@@ -469,9 +469,9 @@ Voor missiemakers is er een middel beschikbaar voor spelers zelf hun eigen forti
 
 1) Geef om te beginnen de spelers die het nodig hebben de hamer door het object "ACE_Fortify" toe te voegen. Je kan er iedereen 1 geven door `player addItemToVest "ACE_Fortify";` aan het einde van _init.sqf_ te pasten. Of je kan een item dmv _customgear.sqf_ vervangen of als het echt niet anders kan met Arsenal je units kitten, maar dit is niet aangeraden.
 
-2) *Enkel op de server uitvoeren:* `missionNamespace setVariable ["acex_fortify_fortifyAllowed", true, true];` om Fortify aan te slingeren. Dit kan met een trigger met het vinkje 'Server only' oid of dit tussen een `if (isServer) then {}` zetten.
+2) **Enkel op de server uitvoeren:** `missionNamespace setVariable ["acex_fortify_fortifyAllowed", true, true];` om Fortify aan te slingeren. Dit kan met een trigger met het vinkje 'Server only' oid of dit tussen een `if (isServer) then {}` zetten.
 
-3) *ENKEL DE SERVER* moet iets als de volgende uitvoeren:
+3) **ENKEL DE SERVER** moet iets als de volgende uitvoeren:
 
 `[west, 100, [["Land_BagFence_01_Long_green_F", 5], ["Land_BagBunker_01_Small_green_F", 15], ["Land_BagBunker_01_large_green_F",30], ["CUP_B_ZU23_CDF",60] ]] call acex_fortify_fnc_registerObjects;`
 
@@ -482,7 +482,9 @@ Parameters:
 
 Pas dit naar wens aan.
 
-4) Om ACEX Fortify uit te zetten voer het volgende *op de server uit*: `missionNamespace setVariable ["acex_fortify_fortifyAllowed", false, true];`.
+4) Om ACEX Fortify uit te zetten voer het volgende **op de server uit**: `missionNamespace setVariable ["acex_fortify_fortifyAllowed", false, true];`.
+
+Ter referentie, zie de _init.sqf_ van Prettig Dronken v3: https://github.com/Ligthert/LT_A3_MPMissions/blob/master/LTPD_Prettig_Dronken_v3.Napf/init.sqf#L37
 
 # Referentie #
 + http://forums.lowtac.nl/showthread.php?tid=644
