@@ -459,5 +459,32 @@ De cleanup module is bedoeld om units van een bepaalde factie in een marker op t
 * Naam van de marker
 * Sides die verwijderd moeten worden (hint: geaccepteerde sides staan in de hint van de velden).
 
+# ACEX Fortify #
+Voor missiemakers is er een middel beschikbaar voor spelers zelf hun eigen fortifications neer te zetten dmv van de ACEX Fortify. ACEX Fortify bestaat uit twee delen:
+
+* Het gereedschap voor de spelers ("ACE_Fortify")
+* Enablen op de server
+
+*Belangrijk:* Het is belangrijk om te weten dat dit alles na init plaats vindt. Dit doet het niet goed in unscheduled space. Ergo: gooi het in de _init-custom.sqf_ of erna in _init.sqf_.
+
+1) Geef om te beginnen de spelers die het nodig hebben de hamer door het object "ACE_Fortify" toe te voegen. Je kan er iedereen 1 geven door `player addItemToVest "ACE_Fortify";` aan het einde van _init.sqf_ te pasten. Of je kan een item dmv _customgear.sqf_ vervangen of als het echt niet anders kan met Arsenal je units kitten, maar dit is niet aangeraden.
+
+2) *Enkel op de server uitvoeren:* `missionNamespace setVariable ["acex_fortify_fortifyAllowed", true, true];` om Fortify aan te slingeren. Dit kan met een trigger met het vinkje 'Server only' oid of dit tussen een `if (isServer) then {}` zetten.
+
+3) *ENKEL DE SERVER* moet iets als de volgende uitvoeren:
+
+`[west, 100, [["Land_BagFence_01_Long_green_F", 5], ["Land_BagBunker_01_Small_green_F", 15], ["Land_BagBunker_01_large_green_F",30], ["CUP_B_ZU23_CDF",60] ]] call acex_fortify_fnc_registerObjects;`
+
+Parameters:
+* side
+* budget
+* Array van arrays met 
+** Object
+** prijs
+
+Pas dit naar wens aan.
+
+4) Om ACEX Fortify uit te zetten voer het volgende *op de server uit*: `missionNamespace setVariable ["acex_fortify_fortifyAllowed", false, true];`.
+
 # Referentie #
 + http://forums.lowtac.nl/showthread.php?tid=644
