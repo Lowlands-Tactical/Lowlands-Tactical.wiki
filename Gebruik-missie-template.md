@@ -478,9 +478,7 @@ Voor missiemakers is er een middel beschikbaar voor spelers zelf hun eigen forti
 Parameters:
 * side
 * budget
-* Array van arrays met 
-** Object
-** prijs
+* Array van arrays met van `[Object, prijs]`
 
 Pas dit naar wens aan.
 
