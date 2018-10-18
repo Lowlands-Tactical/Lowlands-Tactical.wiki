@@ -8,7 +8,7 @@ In deze handleiding vind je alles wat nodig is om mee te kunnen spelen met Lowla
 * [Handleiding: Lowlands Tactical](Lowlands-Tactical)
 * [Installeren mods en ACRE2](Installatie-van-mods-en-ACRE2)
 * [Organisatie en structuur](Organisatie-en-Structuur)
-* [Uitleg van de rollen](soldaat/Uitleg-van-de-rollen)
+* [Uitleg van de rollen](Uitleg-van-de-rollen)
 * [Gebruik radios](Gebruik-radios)
 * [Logo op armpatches en voertuigen enzo..](Logo-op-Patches-en-voertuigen)
 * [Verbinden met de Server](Verbinden-met-de-server)
