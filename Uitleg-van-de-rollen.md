@@ -11,4 +11,6 @@ Dit is de second-in-command (2ic) van de CO. Dit betekend dat mag de CO dood gaa
 * Het coördineren van de verschillende elementen in de lucht en/of op het land in samenwerking met de CO;
 
 **Squad Leads (SL)***
-Als Squad Lead van de 
+Een Squad Leader (GC/GPC) van de infanteristen heeft de verantwoordelijkheid om de vuurteams onder zijn gezag veilig en effectief hun taak uit te kunnen laten voeren. Gewapend met verschillende radios en vuurteams onder de SL is het de taak om opdrachten van de CO te vertalen naar resultaten. Dit doet de SL door simpele opdrachten (via de FTLs) aan de vuurteams te geven. Squad Leads doen het volgende:
+* Vertalen van de opdrachten van de CO/XO naar taken voor de group;
+* Communiceren met de CO/XO wanneer de uitvoering van een taak gaat beginnen, onderweg is of uitgevoerd is;
