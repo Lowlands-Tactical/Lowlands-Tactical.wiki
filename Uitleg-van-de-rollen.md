@@ -83,3 +83,8 @@ Verder is de ATer de buddy van de FTL (team blauw) en blijft daarmee in de buurt
 **Team Leader (TL)**
 
 De taak van de TL is hetzelfde als de FTL, behalve dat het op een hoger niveau opereert direct onder de CO (via de LR) of onder de ASL (via de SR) stuurt het een element aan ipv een fireteam van de infanteristen.
+
+
+**MMG, MAT en HAT**
+
+Deze rollen zijn een zwaardere variant van de reguliere AR en AT rollen, maar zijn beter beschikt om over langere afstanden dezelfde maar zwaardere taak uit te voeren met zwaardere wapens. Dergelijke groepen vallen onder een TL (zie boven).
