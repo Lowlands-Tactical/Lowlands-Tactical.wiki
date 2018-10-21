@@ -26,14 +26,16 @@ Een Squad Leader (GC/GPC) van de infanteristen heeft de verantwoordelijkheid om 
 De titel etc etc afgekort ASL/BSL/CSL.
 
 
-**Team Leads ([F]TL)**
+**Fire Team Leader (FTL)**
 
-blabla zie SQL
+Voor Team Leads van de overige elementen, zie de "Team Leader" sectie onderaan de pagina. Deze sectie gaat over FireTeam Leaders van de infanterie groepen.
+
+De FTL zit onder de SQL en heeft als verantwoordelijkheid om zijn vuurteam te leiden in opdracht van de SQL en de 1e (nog levende) FTL is de 2IC mag de SQL komen te vallen.
 
 
 **Automatic Rifleman (AR)**
 
-pew pew
+De AR 
 
 
 **Assistent Automatic Rifleman (AAR)**
@@ -64,3 +66,8 @@ Moderne tanks en MRAPs zijn gemaakt om AT projectielen te weerstaan. Laat deze a
 LET OP: Voordat je schiet schreeuw "Clear backblast!" of vraag "Backblast clear!?" en open vuur totdat je één of meerdere stemmen gehoord hebt die "Clear!" zegt.
 
 Verder is de ATer de buddy van de FTL en blijft daarmee in de buurt van de FTL.
+
+
+**Team Leader (TL)**
+
+hurdur
