@@ -35,7 +35,10 @@ De FTL zit onder de SQL en heeft als verantwoordelijkheid om zijn vuurteam te le
 
 Taken van de FTL zijn:
 * Ervoor zorgen dat de vuurteam bij elkaar blijft en zo effectief hun taken uit kunnen vuren;
-* 
+* Ervoor zorgt dat er een beetje spacing is tussen de andere groepen en de buddy-teams an-sigh.
+* Instructies geven aan de bestuurder van het voertuig waar ze in zitten of de voorste man betreft de looprichting (daar heeft de FTL immers een GPS voor) de koers van corrigeren. Als de FTL zelf vooraan loopt of rijd, dan is dit gewoon heel eenvoudig de lijnen op de kaart volgen;
+* Feedback geven aan de hand van opdrachten van de SQL. Denk hierbij dan aan het doorgeven wanneer iedereen is ingestegen, uitgestegen, rearmed is, bij een waypoint aankomt etc;
+* Wanneer een fireteam een vijand ziet of in contact is, dit efficient doorgeven;
 
 Verder is de ATer de buddy van de FTL (team blauw) en blijft daarmee in de buurt van elkaar.
 
@@ -79,4 +82,4 @@ Verder is de ATer de buddy van de FTL (team blauw) en blijft daarmee in de buurt
 
 **Team Leader (TL)**
 
-hurdur
+De taak van de TL is hetzelfde als de FTL, behalve dat het op een hoger niveau opereert direct onder de CO (via de LR) of onder de ASL (via de SR) stuurt het een element aan ipv een fireteam van de infanteristen.
