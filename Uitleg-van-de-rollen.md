@@ -88,3 +88,17 @@ De taak van de TL is hetzelfde als de FTL, behalve dat het op een hoger niveau o
 **MMG, MAT en HAT**
 
 Deze rollen zijn een zwaardere variant van de reguliere AR en AT rollen, maar zijn beter beschikt om over langere afstanden dezelfde maar zwaardere taak uit te voeren met zwaardere wapens. Dergelijke groepen vallen onder een TL (zie boven).
+
+**Overige rollen**
+
+De overige rollen vallen onder de CO of de XO (indien aanwezig). Communicatie hiermee tussen de CO, XO of ASL zal over de long-range radio gaan.
+
+De overige rollen zijn:
+* SNPR: [De sniper-team](https://www.youtube.com/watch?v=5DYDFhP1XLE) heeft primair als taak om te scouten voor de CO en zo af en toe doelen van lange afstanden uit te schakelen;
+* MTR: Mortar team;
+* TH: Transport helicopter, bedoeld voor het vervoeren van elementen en middelen;
+* AH: Attack Helicopter, aanvals helicopter;
+* ART: Artillery;
+* CAS: Close Air Support ter ondersteuning van de infanterie;
+* IFV: Infantry Fighting Vehicle, light-armoured vehicles met een kannon erop ter ondersteuning van de infanterie;
+* TNK: Tank!
