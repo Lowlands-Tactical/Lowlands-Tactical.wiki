@@ -26,7 +26,7 @@ Een Squad Leader (GC/GPC) van de infanteristen heeft de verantwoordelijkheid om 
 De titel etc etc afgekort ASL/BSL/CSL.
 
 
-**Team Leads** ([F]TL)**
+**Team Leads ([F]TL)**
 
 blabla zie SQL
 
@@ -38,10 +38,29 @@ pew pew
 
 **Assistent Automatic Rifleman (AAR)**
 
-help pew pew
+De AAR is de assistent van de AR en assisteert de AR op twee verschillende manieren:
+# Het dragen van extra dozen munitie voor de AR;
+# Het begeleiden van de AR voor doelen op lange afstand (hier is een verrekijker voor ter beschikking gesteld);
 
+Mogelijk dat de AAR in de toekomst een Trench Tool krijgt voor het graven van kleine verdedigingen.
+
+Omdat de AR en AAR een buddy team vormen zullen zij gezamenlijk opereren en optrekken.
 
 **Anti-Tank (AT)**
 
-heavy single pew
+De taak van de AT'er is niet veel anders dan de gewone soldaat. Waar de AT'er in verschilt is de grote cylinder op de rug of schouder bedoeld om voertuigen of stellingen uit te schakelen. Dit is een wapen op groepsniveau waarin het gebruik hiervan bepaald wordt door het volgende:
 
+# De SQL geeft de opdracht "Maak AT gereed" en geeft toestemming om te vuren;
+# Er rolt een voertuig ongezien en ongemerkt op je positie en staat op het punt of heeft inmiddels al vuur geopend om slachtoffers te claimen. Open op dat moment vuur, red iedereen en wordt held van de dag;
+
+Doelen van voor de AT'er zijn vaak:
+
+* Technicals en andere soft-skin voertuigen (die niet al door een kogelregen tot stilstand worden gebracht, bespaar de AT);
+* APC en IFV's aan de achter of zijkant;
+* Oude tanks (T-34 en T-55) aan de achter of zijkant;
+
+Moderne tanks en MRAPs zijn gemaakt om AT projectielen te weerstaan. Laat deze aan de MAT of HAT teams over. MRAPs gaan stuk, maar met genoeg AT of direct van achteren.
+
+LET OP: Voordat je schiet schreeuw "Clear backblast!" of vraag "Backblast clear!?" en open vuur totdat je één of meerdere stemmen gehoord hebt die "Clear!" zegt.
+
+Verder is de ATer de buddy van de FTL en blijft daarmee in de buurt van de FTL.
