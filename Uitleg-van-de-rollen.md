@@ -22,20 +22,29 @@ Een Squad Leader (GC/GPC) van de infanteristen heeft de verantwoordelijkheid om 
 * Vuurteams organiseren zodat deze effectief hun taken uit kunnen voeren;
 * De vuurteams laten manoeuvreren zodat zij (relatief) veilig hun taak uit kunnen voeren;
 * Mogen de CO en de XO komen te vallen deze taak over namen en leiding van de groep overdragen aan de eerste (originele) FTL;
+* Mogen de CO en de XO afwezig zijn tijdens, dan is het aan de SQL om de plannings en uitvoeringstaken van de CO over te nemen
 
-De titel etc etc afgekort ASL/BSL/CSL.
+Omdat de SQL leiding leiding kan hebben over de infanteriegroepen Alpha, Bravo of Charlie zal de titel respectievelijk Alpha Squadlead (ASL), Bravo Squadlead (BSL) of Charlie SquadLead (CSL), maar over de Long-range radio netwerken zal Alpha, Bravo of Charlie wel volstaan.
 
 
 **Fire Team Leader (FTL)**
 
-Voor Team Leads van de overige elementen, zie de "Team Leader" sectie onderaan de pagina. Deze sectie gaat over FireTeam Leaders van de infanterie groepen.
+_Voor Team Leads van de overige elementen, zie de "Team Leader" sectie onderaan de pagina. Deze sectie gaat over FireTeam Leaders van de infanterie groepen._
 
 De FTL zit onder de SQL en heeft als verantwoordelijkheid om zijn vuurteam te leiden in opdracht van de SQL en de 1e (nog levende) FTL is de 2IC mag de SQL komen te vallen.
+
+Taken van de FTL zijn:
+* Ervoor zorgen dat de vuurteam bij elkaar blijft en zo effectief hun taken uit kunnen vuren;
+* 
+
+Verder is de ATer de buddy van de FTL (team blauw) en blijft daarmee in de buurt van elkaar.
 
 
 **Automatic Rifleman (AR)**
 
-De AR 
+De AR heeft als primaire taak om onderdrukkingsvuur toe te dienen aan de vijand in korte burst van 5 schoten, secundair zijn doelen met hulp van de AAR op langere afstand uit te schakelen en mag de FTL komen te vallen (of tijdelijk niet in staat zijn de taak uit te voeren), dan zal de AR deze taak van de FTL overnemen.
+
+Omdat de AR en AAR een buddy team (team rood) vormen zullen zij gezamenlijk opereren en optrekken.
 
 
 **Assistent Automatic Rifleman (AAR)**
@@ -46,7 +55,7 @@ De AAR is de assistent van de AR en assisteert de AR op twee verschillende manie
 
 Mogelijk dat de AAR in de toekomst een Trench Tool krijgt voor het graven van kleine verdedigingen.
 
-Omdat de AR en AAR een buddy team vormen zullen zij gezamenlijk opereren en optrekken.
+Omdat de AR en AAR een buddy team (team rood) vormen zullen zij gezamenlijk opereren en optrekken.
 
 **Anti-Tank (AT)**
 
@@ -65,7 +74,7 @@ Moderne tanks en MRAPs zijn gemaakt om AT projectielen te weerstaan. Laat deze a
 
 LET OP: Voordat je schiet schreeuw "Clear backblast!" of vraag "Backblast clear!?" en open vuur totdat je één of meerdere stemmen gehoord hebt die "Clear!" zegt.
 
-Verder is de ATer de buddy van de FTL en blijft daarmee in de buurt van de FTL.
+Verder is de ATer de buddy van de FTL (team blauw) en blijft daarmee in de buurt van elkaar.
 
 
 **Team Leader (TL)**
