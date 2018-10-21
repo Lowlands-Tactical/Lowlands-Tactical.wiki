@@ -39,8 +39,8 @@ pew pew
 **Assistent Automatic Rifleman (AAR)**
 
 De AAR is de assistent van de AR en assisteert de AR op twee verschillende manieren:
-# Het dragen van extra dozen munitie voor de AR;
-# Het begeleiden van de AR voor doelen op lange afstand (hier is een verrekijker voor ter beschikking gesteld);
+1. Het dragen van extra dozen munitie voor de AR;
+1. Het begeleiden van de AR voor doelen op lange afstand (hier is een verrekijker voor ter beschikking gesteld);
 
 Mogelijk dat de AAR in de toekomst een Trench Tool krijgt voor het graven van kleine verdedigingen.
 
@@ -50,8 +50,8 @@ Omdat de AR en AAR een buddy team vormen zullen zij gezamenlijk opereren en optr
 
 De taak van de AT'er is niet veel anders dan de gewone soldaat. Waar de AT'er in verschilt is de grote cylinder op de rug of schouder bedoeld om voertuigen of stellingen uit te schakelen. Dit is een wapen op groepsniveau waarin het gebruik hiervan bepaald wordt door het volgende:
 
-# De SQL geeft de opdracht "Maak AT gereed" en geeft toestemming om te vuren;
-# Er rolt een voertuig ongezien en ongemerkt op je positie en staat op het punt of heeft inmiddels al vuur geopend om slachtoffers te claimen. Open op dat moment vuur, red iedereen en wordt held van de dag;
+1. De SQL geeft de opdracht "Maak AT gereed" en geeft toestemming om te vuren;
+1. Er rolt een voertuig ongezien en ongemerkt op je positie en staat op het punt of heeft inmiddels al vuur geopend om slachtoffers te claimen. Open op dat moment vuur, red iedereen en wordt held van de dag;
 
 Doelen van voor de AT'er zijn vaak:
 
