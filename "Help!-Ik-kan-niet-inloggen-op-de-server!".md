@@ -3,7 +3,7 @@ Het komt voor dat het vrijdag avond is, je mods zijn denk je allemaal geupdate, 
 **Belangrijk!: zorg dat je arma niet opstart met de "--noLogs" parameter. Doe je dit wel, dan zal je belangrijke informatie misschien missen wat het mogelijk maakt om dit probleem te debuggen.**
 
 
-Een eenvoudige reden om gekicked te worden is omdat je een mod teveel ingeladen hebt die niet mag van de server. Je krijgt dan een grote melding met onjuist keys over @addon_x/y.pb etc etc. De oplossing hiervoor is of de mod updaten (sommige mod veranderen hun keys met elke update, ACE3, TFR, AiA_TP hebben daar een handje van) of als je een mod teveel hebt uit de opstart halen.
+Een eenvoudige reden om gekicked te worden is omdat je een mod teveel ingeladen hebt die niet mag van de server. Je krijgt dan een grote melding met onjuist keys over @addon_x/y.pb etc etc. De oplossing hiervoor is of de mod updaten (sommige mod veranderen hun keys met elke update, ACE3, ACRE2, CBA hebben daar een handje van) of als je een mod teveel hebt uit de opstart halen.
 
 
 Als je dit niet hebt en je wordt zonder reden van opgaaf weggetrapt, dan moet je in je .RPT-log kijken. Dit is een log-bestand waar ArmA 3 bijhoud wat hij allemaal doet, wat er goed en fout gaat. Deze bestanden verzamelt hij en kan je vaak hierzo vinden:
