@@ -29,4 +29,4 @@ Wil je een missie maken voor Lowlands Tactical? Lees dan het volgende!
 * [Opruimen replays MySQL server](replays-clean-mysql-server)
 
 # Staf stuff #
-* [Handige commands]()
+* [Handige commands](Handige-debug-console-commands)
