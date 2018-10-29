@@ -30,3 +30,4 @@ Wil je een missie maken voor Lowlands Tactical? Lees dan het volgende!
 
 # Staf stuff #
 * [Handige commands](Handige-debug-console-commands)
+* [Vrijdag avond sessies draaien](vrijdag-sessies-draaien)
