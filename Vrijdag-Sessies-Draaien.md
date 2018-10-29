@@ -15,4 +15,4 @@ Om de vrijdag avond sessies zo soepel en voorspelbaar mogelijk te laten lopen do
 * Aankondigingen doen, vragen om screenshots en afsluiten
 * Samenvatting van afsluiten + replays broadcasten in #aankondigingen 
 * Notities maken van de scenarios die er gespeeld zijn, welke waren er stuk, wat kon qua opzet beter, wat miste etc etc en deel deze met de staf en de missiemaker zodat deze de kwaliteit kan verbeteren voor een replay. Delete de gebrekkige versie van de server mag het nodig zijn. In de missie-overzicht plaats de opmerkingen rechts van het commentaar kolom en maak de hele regel licht-licht orange.
-- Zoek leuke plaatjes van de Discord en post deze op Twitter en facebook samen met de replay links (of post het op Twitter en post de twitter link of Facebook).
+* Zoek leuke plaatjes van de Discord en post deze op Twitter en facebook samen met de replay links (of post het op Twitter en post de twitter link of Facebook).
