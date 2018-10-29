@@ -16,3 +16,5 @@ Om de vrijdag avond sessies zo soepel en voorspelbaar mogelijk te laten lopen do
 * Samenvatting van afsluiten + replays broadcasten in #aankondigingen 
 * Notities maken van de scenarios die er gespeeld zijn, welke waren er stuk, wat kon qua opzet beter, wat miste etc etc en deel deze met de staf en de missiemaker zodat deze de kwaliteit kan verbeteren voor een replay. Delete de gebrekkige versie van de server mag het nodig zijn. In de missie-overzicht plaats de opmerkingen rechts van het commentaar kolom en maak de hele regel licht-licht orange.
 * Zoek leuke plaatjes van de Discord en post deze op Twitter en facebook samen met de replay links (of post het op Twitter en post de twitter link of Facebook).
+
+( Deze laatste stap is ter promotie van LT en het moet ook centraal staan daarin. Probeer daarom de tekst optimistisch, leuk, uitnodigend te maken zodat er geen negatieve opvatting kant ontstaan. )
