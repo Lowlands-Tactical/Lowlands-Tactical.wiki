@@ -24,7 +24,9 @@ Wil je een missie maken voor Lowlands Tactical? Lees dan het volgende!
 * [Ondersteunde eilanden](Ondersteunde-Eilanden)
 * [TownSweep scenario maken](townsweep-maken)
 
-# Handleiding voor Digital Combat Simulator spelers #
+# Handleiding voor DCS spelers #
+
+* [Installeren DCS Mods/SKins](Installeren-DCS-ModsSKins)
 
 # Overige zaken #
 * [Mediabeleid Lowlands Tactical Youtube kanaal](Mediabeleid-Lowlands-Tactical-Youtube-kanaal)
