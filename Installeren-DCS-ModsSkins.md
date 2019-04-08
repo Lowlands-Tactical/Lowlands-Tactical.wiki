@@ -1,5 +1,5 @@
 # Voorbereiding #
-Voor DCS zijn er voor de meeste toestellen Lowtac Liveries gemaakt. Iedereen kan zijn eigen liverie gebruiken echter kunnen mensen alleen mekaars liverie zien wanneer die overal is geinstalleerd. Om dit makkelijker te maken hebben we een een REPO gemaakt die ook werkt voor DCS.
+Voor DCS zijn er voor de meeste toestellen Lowtac Liveries gemaakt. Iedereen kan zijn eigen liverie gebruiken echter kunnen mensen alleen mekaars liverie zien wanneer die overal is geinstalleerd. Om dit makkelijker te maken hebben we een een repo gemaakt die werkt voor DCS.
 
 Om de skins te laten synchroniseren moet eerst je DCS folder worden toegevoegd aan Arma 3 sync. Dat doe je onder het mapje **Addon Options** Druk op de Blauw **+** om een extra map toe te voegen.
 Het scheelt per persoon welke map je moet toevoegen. Voor de mensen die via Steam spelen moet de volgende map worden toegevoegd:  C:\Users\%username%\Saved Games\DCS
