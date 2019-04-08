@@ -4,9 +4,9 @@ Voor DCS zijn er voor de meeste toestellen Lowtac Liveries gemaakt. Iedereen kan
 Om de skins te laten synchroniseren moet eerst je DCS folder worden toegevoegd aan Arma3sync. Dat doe je onder het mapje **Addon Options** Druk op de Blauw **+** om een extra map toe te voegen.
 Het scheelt per persoon welke map je moet toevoegen. 
 
-Voor de mensen die via Steam spelen moet de volgende map worden toegevoegd:  C:\Users\%username%\Saved Games\DCS
+Voor de mensen die via Steam spelen moet de volgende map worden toegevoegd:  C:\Users\\%username%\Saved Games\DCS
 
-Voor mensen die met de DCS client werken moet het de volgende map zijn: C:\Users\%username%\Saved Games\DCS.openbeta
+Voor mensen die met de DCS client werken moet het de volgende map zijn: C:\Users\\%username%\Saved Games\DCS.openbeta
 
 Het moet er als volgt uit zien:
 ![](https://imgur.com/lEmTSRs.png)
