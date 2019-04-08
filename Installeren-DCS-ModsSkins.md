@@ -6,7 +6,7 @@ Het scheelt per persoon welke map je moet toevoegen. Voor de mensen die via Stea
 Voor mensen die met de DCS client werken moet het de volgende map zijn: C:\Users\%username%\Saved Games\DCS.openbeta
 
 Het moet er als volgt uit zien:
-![](https://imgur.com/lEmTSRs)
+![](https://imgur.com/lEmTSRs)![https://imgur.com/tmY3CUU](https://imgur.com/tmY3CUU)
 
 Vervolgens kan je naar het tabblad Repositories. Druk op de Blauwe **+** om de DCS repo toe te voegen.
 Vul de volgende gegevens:
