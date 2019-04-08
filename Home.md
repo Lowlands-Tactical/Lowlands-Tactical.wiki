@@ -2,7 +2,7 @@
 
 _Alle informatie over alles in Lowlands Tactical!_
 
-# Handleiding voor spelers #
+# Handleiding voor Arma 3 spelers #
 In deze handleiding vind je alles wat nodig is om mee te kunnen spelen met Lowlands Tactical tijdens de vrijdag avond sessies.
 
 * [Handleiding: Lowlands Tactical](Lowlands-Tactical)
@@ -15,7 +15,7 @@ In deze handleiding vind je alles wat nodig is om mee te kunnen spelen met Lowla
 * ["Help! Ik kan niet inloggen op de server!"]("Help!-Ik-kan-niet-inloggen-op-de-server!")
 
 
-# Informatie voor missiemakers #
+# Informatie voor Arma 3 missiemakers #
 Wil je een missie maken voor Lowlands Tactical? Lees dan het volgende!
 
 * [Gebruik missie template](Gebruik-missie-template)
@@ -23,6 +23,8 @@ Wil je een missie maken voor Lowlands Tactical? Lees dan het volgende!
 * [Retrofitting scenario's](retrofitting-scenarios)
 * [Ondersteunde eilanden](Ondersteunde-Eilanden)
 * [TownSweep scenario maken](townsweep-maken)
+
+# Handleiding voor Digital Combat Simulator spelers #
 
 # Overige zaken #
 * [Mediabeleid Lowlands Tactical Youtube kanaal](Mediabeleid-Lowlands-Tactical-Youtube-kanaal)
