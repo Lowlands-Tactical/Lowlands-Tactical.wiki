@@ -3,6 +3,7 @@ Voor DCS zijn er voor de meeste toestellen Lowtac Liveries gemaakt. Iedereen kan
 
 Om de skins te laten synchroniseren moet eerst je DCS folder worden toegevoegd aan Arma3sync. Dat doe je onder het mapje **Addon Options** Druk op de Blauw **+** om een extra map toe te voegen.
 Het scheelt per persoon welke map je moet toevoegen. 
+
 Voor de mensen die via Steam spelen moet de volgende map worden toegevoegd:  C:\Users\%username%\Saved Games\DCS
 
 Voor mensen die met de DCS client werken moet het de volgende map zijn: C:\Users\%username%\Saved Games\DCS.openbeta
@@ -25,7 +26,7 @@ Password | TacLow
 
 Selecteer hierna de repo en druk op het witte blaadje met het blauwe pijltje.
 
-Hier zal, net als met de Arma 3 modsets Arma3 sync eerst gaan kijken of alles gesynced is. Doordat Arma 3 al ingesteld staat, zal de default folder je Arma folder zijn. Als armma3sync klaar is met zoeken, druk dan op het dropdown lijstje zoals hieronder is aangegeven: 
+Hier zal, net als met de Arma 3 modsets Arma3 sync eerst gaan kijken of alles gesynced is. Doordat Arma 3 al ingesteld staat, zal de default folder je Arma folder zijn. Als arma3sync klaar is met zoeken, druk dan op het dropdown lijstje zoals hieronder is aangegeven: 
 ![](https://imgur.com/tmY3CUU.png)
 
 De repo zal net als met Arma gaan syncen. Vergeet niet dat je DCS niet met Arma3sync kan opstarten ;)
