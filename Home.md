@@ -27,6 +27,7 @@ Wil je een missie maken voor Lowlands Tactical? Lees dan het volgende!
 # Handleiding voor DCS spelers #
 
 * [Installeren DCS Mods/skins](Installeren-DCS-ModsSkins)
+* [Installeren DCS Simple Radio](Installeren-simple-Radio)
 
 # Overige zaken #
 * [Mediabeleid Lowlands Tactical Youtube kanaal](Mediabeleid-Lowlands-Tactical-Youtube-kanaal)
