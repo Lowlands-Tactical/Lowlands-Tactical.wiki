@@ -19,13 +19,17 @@ In plaats van 'je bent gewond' is het systeem uitgebreid met een aantal type ver
 * Puncture: Prik/Steekwond - Voorbeeld: Je bent neergestoken;
 * Velocity: Schotwond - Voorbeeld: 6.5mm in het been.
 
-Zoals je kan zien, zijn dit best wel wat types Elke type verwonding is opgedeeld in 3 klassen; Small, Medium en Large. Binnen het ACE Medical systeem hebben we 5 tools tot onze beschikking om de verschillende verwondingen te behandelen;
+Zoals je kan zien, zijn dit best wel wat soorten verwondingen. Elke type verwonding is opgedeeld in 3 klassen; Small, Medium en Large. Binnen het ACE Medical systeem hebben we 5 tools tot onze beschikking om de verschillende verwondingen te behandelen;
 
-* Field Dressing (Basic bandage)
-* Packing Bandage
-* Elastic Bandage
-* Quickcloth
-* Tourniquet
+![](https://i.imgur.com/tCsu1Qi.png) Field Dressing (Basic bandage)
+
+![](https://i.imgur.com/IJ7wuHh.png) Packing Bandage 
+
+![](https://i.imgur.com/vtPmBL0.png) Elastic Bandage
+
+![](https://i.imgur.com/y1idjDM.png) Quickcloth
+
+![](https://i.imgur.com/Sa8wy9O.png) Tourniquet
 
 Er zijn dus in totaal **28** verschillende mogelijkheden hoe de Medic deze kan behandelen. Om het makkelijk te maken, is er een cheatsheet beschikbaar om snel te bepalen welke verwondingen welk type verband nodig heeft.
 
