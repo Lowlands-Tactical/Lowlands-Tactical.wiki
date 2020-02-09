@@ -1,3 +1,32 @@
 Na dat ACE3 overgegaan is naar een samengesteld ACE Medical systeem in een van hun updates, is het een stuk lastiger geworden om mensen op te lappen. Bij Lowlands Tactical maken we gebruik van dit nieuwe systeem en verwachten wij van spelers dan wel medics dat ze bekend zijn met dit nieuwe medical systeem.
 
 **Dit betekend dat je niet als medic mag/kan spelen totdat je hebt laten zien/bewezen hebt om te kunnen gaan met alle verschillende facetten van het Medical Systeem**
+
+De informatie is opgedeeld in 3 delen: 
+* Algemene informatie
+* Info voor reguliere infanterie
+* Gedetailleerde medische informatie voor Medics
+
+***
+### Algemene informatie
+In plaats van 'je bent gewond' is het systeem uitgebreid met een aantal type verwondingen die elke een ander type verzorging nodig hebben. Verwondingen zijn nu ingedeeld in **7 type verwondingen** met **3 types in ernst (Small, medium en Large)**. Omdat veel in het Engels is, staan hieronder voor de beeldvorming de verwondingen vertaald:
+
+* Abrasion: Schaafwonden. Voorbeeld - Knie schrapen over asfalt;
+* Avulsion: Een grote scheurwond - Voorbeeld: Afgescheurde vinger;
+* Crush: Verpletting/verbrijzeling - Voorbeeld: Auto rijdt over been;
+* Cut: Snijwond - Voorbeeld: Je hand snijden tijdens koken;
+* Laceration: Scheurwond - Voorbeeld: met je been blijven haken aan een scherpe haak;
+* Puncture: Prik/Steekwond - Voorbeeld: Je bent neergestoken;
+* Velocity: Schotwond - Voorbeeld: 6.5mm in het been.
+
+Zoals je kan zien, zijn dit best wel wat types Elke type verwonding is opgedeeld in 3 klassen; Small, Medium en Large. Binnen het ACE Medical systeem hebben we 5 tools tot onze beschikking om de verschillende verwondingen te behandelen;
+
+* Field Dressing (Basic bandage)
+* Packing Bandage
+* Elastic Bandage
+* Quickcloth
+* Tourniquet
+
+Er zijn dus in totaal **28** verschillende mogelijkheden hoe de Medic deze kan behandelen. Om het makkelijk te maken, is er een cheatsheet beschikbaar om snel te bepalen welke verwondingen welk type verband nodig heeft.
+
+[ACE Medical Cheatsheet (Google Drive)](https://docs.google.com/spreadsheets/d/1d9mxveFWy7PROQMaj7GQzjdSeU6GU6xOgRnQdMSf0Zc/edit?usp=sharing)
