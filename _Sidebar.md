@@ -13,7 +13,7 @@
 * [Groep Skills](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Groep-skills)
 * [ACE3 Medical](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/ACE3-Medical)
 * [Communicatie](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Communicatie)
-* [Tactieken](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
+* [Tactieken](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Tactieken)
 * [Voertuigen](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
 
 **Missiemakers**
