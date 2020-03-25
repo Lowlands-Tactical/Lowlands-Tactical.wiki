@@ -1,0 +1,30 @@
+### Handige sidebar!
+[**Home**](https://github.com/PekeNL/LTwikitest/wiki)
+
+**Algemene informatie**
+* [Over Lowlands Tactical](https://github.com/PekeNL/LTwikitest/wiki/Over-Lowlands-Tactical)
+* [Installeren van de modset](https://github.com/PekeNL/LTwikitest/wiki/Installeren-van-de-modset)
+* [Troubleshooting](https://github.com/PekeNL/LTwikitest/wiki/Troubleshooting)
+* [Mediabeleid](https://github.com/PekeNL/LTwikitest/wiki/Mediabeleid)
+
+**Tactische Syllabus**
+* [Organisatie & Structuur](https://github.com/PekeNL/LTwikitest/wiki/Organisatie-en-Structuur)
+* [Individuele skills](https://github.com/PekeNL/LTwikitest/wiki/Individuele-skills)
+* [Groep Skills](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
+* [ACE3 Medical](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
+* [Communicatie](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
+* [Tactieken](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
+* [Voertuigen](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
+
+**Missiemakers**
+* [Eisen voor scenarios](https://github.com/PekeNL/LTwikitest/wiki/Eisen-voor-scenarios)
+* [Missie Template 4G](https://github.com/PekeNL/LTwikitest/wiki/Missie-Template-(4G))
+* [Tips & Tricks](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
+
+**DCS spelers**
+* [Installeren DCS Mods/skins](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
+* [Installeren DCS Simple Radio](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
+
+<p align="center">
+<img src="https://i.imgur.com/5gM8nGq.png">
+</p>
