@@ -3,7 +3,7 @@
 
 **Algemene informatie**
 * [Over Lowlands Tactical](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Over-Lowlands-Tactical)
-* [Installeren van de modset](https://github.com/PekeNL/LTwikitest/wiki/Installeren-van-de-modset)
+* [Installeren van de modset](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Installeren-van-de-modset)
 * [Troubleshooting](https://github.com/PekeNL/LTwikitest/wiki/Troubleshooting)
 * [Mediabeleid](https://github.com/PekeNL/LTwikitest/wiki/Mediabeleid)
 
