@@ -1,5 +1,5 @@
 ### Handige sidebar!
-[**Home**](https://github.com/PekeNL/LTwikitest/wiki)
+[**Home**](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki)
 
 **Algemene informatie**
 * [Over Lowlands Tactical](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Over-Lowlands-Tactical)
