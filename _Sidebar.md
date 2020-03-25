@@ -18,7 +18,7 @@
 
 **Missiemakers**
 * [Eisen voor scenarios](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Eisen-voor-scenarios)
-* [Missie Template](https://github.com/PekeNL/LTwikitest/wiki/Missie-Template-(4G))
+* [Missie Template](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Missie-Template)
 * [Tips & Tricks](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
 
 **DCS spelers**
