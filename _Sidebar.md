@@ -10,7 +10,7 @@
 **Tactische Syllabus**
 * [Organisatie & Structuur](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Organisatie-en-Structuur)
 * [Individuele skills](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Individuele-skills)
-* [Groep Skills](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
+* [Groep Skills](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Groep-skills)
 * [ACE3 Medical](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
 * [Communicatie](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
 * [Tactieken](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
