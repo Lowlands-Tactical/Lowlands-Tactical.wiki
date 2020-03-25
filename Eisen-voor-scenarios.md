@@ -62,7 +62,7 @@ Let op!
 * `Generieke Missie` Titel + eventuele campaign
 * `(v2)` Versie nummer tussen haakjes
 
-Uploaden naar de server
+**Uploaden naar de server**<br>
 Werk met versie-nummers in de titel van je scenario zodat er snel gezien kan worden welke gespeeld dient te worden en (o.a. file-locking van Windows) moet dit ook in de bestandsnaam verwerkt worden (bijv: scenario_v1.Altis.pbo scenario_v2.Altis.pbo etc) alvorens die geupload wordt naar de server. Bestanden zonder versie nummers of oude scenarios worden regelmatig van de server af gehaald.
 
 Je zet de missie op de server doormiddel van een FTP client (zoals filezilla). Je kan inloggen op de server met de volgende login:
