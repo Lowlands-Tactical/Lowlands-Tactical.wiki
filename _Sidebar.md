@@ -22,7 +22,7 @@
 * [Tips & Tricks](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Tips-&-Tricks)
 
 **DCS spelers**
-* [Installeren DCS Mods/skins](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
+* [Installeren DCS Mods/skins](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Installeren-DCS-Mods-en-Skins)
 * [Installeren DCS Simple Radio](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
 
 <p align="center">
