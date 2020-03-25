@@ -14,7 +14,7 @@
 * [ACE3 Medical](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/ACE3-Medical)
 * [Communicatie](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Communicatie)
 * [Tactieken](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Tactieken)
-* [Voertuigen](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
+* [Voertuigen](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Voertuigen)
 
 **Missiemakers**
 * [Eisen voor scenarios](https://github.com/PekeNL/LTwikitest/wiki/Eisen-voor-scenarios)
