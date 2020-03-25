@@ -1,38 +1,35 @@
-**Welkom in de Lowlands Tactical Documentatie Centrum!**
+## Welkom op de Lowlands Tactical Wiki!
 
-_Alle informatie over alles in Lowlands Tactical!_
+Deze wiki is bedoeld als beginpunt voor aspiranten en naslagwerk voor huidige leden. Alle informatie die je nodig hebt om op vrijdag met Lowlands Tactical mee te spelen kan je hier terug vinden.
 
-# Handleiding voor Arma 3 spelers #
-In deze handleiding vind je alles wat nodig is om mee te kunnen spelen met Lowlands Tactical tijdens de vrijdag avond sessies.
+  <b>Algemene informatie</b><br>
+  <i><sup>Belangrijke info voor nieuwe leden, regels en beleidsbepalingen</sup></i><br>
+  <a href="https://github.com/PekeNL/LTwikitest/wiki/Over-Lowlands-Tactical">Over Lowlands Tactical</a> |
+  <a href="https://github.com/PekeNL/LTwikitest/wiki/Installeren-van-de-modset">Installeren van de modset</a> |
+  <a href="https://github.com/PekeNL/LTwikitest/wiki/Troubleshooting">Troubleshooting</a> |
+  <a href="#">Mediabeleid</a>
+  <br><br>
 
-* [Handleiding: Lowlands Tactical](Lowlands-Tactical)
-* [Installeren mods en ACRE2](Installatie-van-mods-en-ACRE2)
-* [Organisatie en structuur](Organisatie-en-Structuur)
-* [Uitleg van de rollen](Uitleg-van-de-rollen)
-* [Gebruik radios](Gebruik-radios)
-* [Logo op armpatches en voertuigen enzo..](Logo-op-Patches-en-voertuigen)
-* [Verbinden met de Server](Verbinden-met-de-server)
-* ["Help! Ik kan niet inloggen op de server!"]("Help!-Ik-kan-niet-inloggen-op-de-server!")
+  <b>Tactische Syllabus</b><br>
+  <i><sup>Niet technische informatie betreffende tactisch optreden tijdens de sessie</sup></i><br>
+  <a href="https://github.com/PekeNL/LTwikitest/wiki/Organisatie-en-Structuur">Organisatie & Structuur</a> |
+  <a href="https://github.com/PekeNL/LTwikitest/wiki/Individuele-skills">Individuele skills</a> |
+  <a href="#">Groep skills</a> |
+  <a href="#">ACE3 Medical</a> |
+  <a href="#">Communicatie</a> |
+  <a href="#">Tactieken</a> |
+  <a href="#">Voertuigen</a>
+  <br><br>
 
+  <b>Informatie voor missiemakers</b><br>
+  <i><sup>Informatie en tools voor (nieuwe) missiemakers voor het maken van scenarios voor de vrijdagsessies</sup></i><br>
+  <a href="https://github.com/PekeNL/LTwikitest/wiki/Eisen-voor-scenarios">Eisen voor scenarios</a> |
+  <a href="https://github.com/PekeNL/LTwikitest/wiki/Missie-Template-(4G)">Missie Template 4G</a> |
+  <a href="#">Tips & Tricks</a> 
+  <br><br>
 
-# Informatie voor Arma 3 missiemakers #
-Wil je een missie maken voor Lowlands Tactical? Lees dan het volgende!
-
-* [Gebruik missie template](Gebruik-missie-template)
-* [Eisen voor Scenarios](Eisen-voor-scenarios)
-* [Retrofitting scenario's](retrofitting-scenarios)
-* [Ondersteunde eilanden](Ondersteunde-Eilanden)
-* [TownSweep scenario maken](townsweep-maken)
-
-# Handleiding voor DCS spelers #
-
-* [Installeren DCS Mods/skins](Installeren-DCS-ModsSkins)
-* [Installeren DCS Simple Radio](Installeren-simple-Radio)
-
-# Overige zaken #
-* [Mediabeleid Lowlands Tactical Youtube kanaal](Mediabeleid-Lowlands-Tactical-Youtube-kanaal)
-* [Opruimen replays MySQL server](replays-clean-mysql-server)
-
-# Staf stuff #
-* [Handige commands](Handige-debug-console-commands)
-* [Vrijdag avond sessies draaien](vrijdag-sessies-draaien)
+  <b>Handleiding voor DCS spelers</b><br>
+  <i><sup>Behalve ArmA 3 wordt er ook vaak DCS gespeeld</sup></i><br>
+  <a href="#">Installeren DCS Mods/skins</a> |
+  <a href="#">Installeren DCS Simple Radio</a>
+  <br><br>
