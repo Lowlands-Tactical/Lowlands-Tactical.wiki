@@ -25,6 +25,8 @@
 * [Installeren DCS Mods/skins](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Installeren-DCS-Mods-en-Skins)
 * [Installeren DCS Simple Radio](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Installeren-DCS-Simple-Radio)
 
+[**Changelogs & Updates**](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Changelogs-en-Updates)
+
 <p align="center">
 <img src="https://i.imgur.com/5gM8nGq.png">
 </p>
