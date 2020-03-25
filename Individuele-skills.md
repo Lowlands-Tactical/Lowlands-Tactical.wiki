@@ -12,12 +12,12 @@ Dat gezegd te hebben, is elke speler zelf verantwoordelijk voor het kennen en ku
 <p align="center">
 <b>Snelkeuze</b><br>
 <i><sup>Klik op een hoofstuk om er direct naar toe te springen</sup></i><br>
-<a href="https://github.com/PekeNL/LTwikitest/wiki/Individuele-skills#De-Basis">De basis</a> |
-<a href="https://github.com/PekeNL/LTwikitest/wiki/Missie-Template-(4G)#Inhoud">Buddyteams</a> |
-<a href="https://github.com/PekeNL/LTwikitest/wiki/Missie-Template-(4G)#Attributes">Situational Awareness</a> |
-<a href="https://github.com/PekeNL/LTwikitest/wiki/Missie-Template-(4G)#Permadeath">Verplaatsing</a> |
-<a href="https://github.com/PekeNL/LTwikitest/wiki/Missie-Template-(4G)#UPSMON">Wapenbekwaamheid </a> |
-<a href="https://github.com/PekeNL/LTwikitest/wiki/Missie-Template-(4G)#Gear">Uitrusting</a>
+<a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Individuele-skills#De-Basis">De basis</a> |
+<a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Individuele-skills#Buddyteams>Buddyteams</a> |
+<a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Individuele-skills#Situational-Awareness">Situational Awareness</a> |
+<a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Individuele-skills#Verplaatsing">Verplaatsing</a> |
+<a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Individuele-skills#Wapenbekwaamheid">Wapenbekwaamheid </a> |
+<a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Individuele-skills#Uitrusting">Uitrusting</a>
 <br><br>
 </p>
 
