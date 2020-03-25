@@ -13,7 +13,7 @@ Deze wiki is bedoeld als beginpunt voor aspiranten en naslagwerk voor huidige le
   <b>Tactische Syllabus</b><br>
   <i><sup>Informatie betreffende tactisch optreden tijdens de sessie</sup></i><br>
   <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Organisatie-en-Structuur">Organisatie & Structuur</a> |
-  <a href="https://github.com/PekeNL/LTwikitest/wiki/Individuele-skills">Individuele skills</a> |
+  <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Individuele-skills">Individuele skills</a> |
   <a href="#">Groep skills</a> |
   <a href="#">ACE3 Medical</a> |
   <a href="#">Communicatie</a> |
