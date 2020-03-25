@@ -1,8 +1,8 @@
 <p align="center">
 <b>Snelkeuze</b><br>
 <i><sup>Klik op een hoofstuk om er direct naar toe te springen</sup></i><br>
-<a href="https://github.com/PekeNL/LTwikitest/wiki/Organisatie-en-Structuur#Chain-of-Command">Chain of Command</a> |
-<a href="https://github.com/PekeNL/LTwikitest/wiki/Organisatie-en-Structuur#Rollen">Rollen</a>
+<a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Organisatie-en-Structuur#Chain-of-Command">Chain of Command</a> |
+<a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Organisatie-en-Structuur#Rollen">Rollen</a>
 <br><br>
 </p>
 
