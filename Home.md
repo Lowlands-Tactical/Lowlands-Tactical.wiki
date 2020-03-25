@@ -31,5 +31,5 @@ Deze wiki is bedoeld als beginpunt voor aspiranten en naslagwerk voor huidige le
   <b>Handleiding voor DCS spelers</b><br>
   <i><sup>Behalve ArmA 3 wordt er ook vaak DCS gespeeld</sup></i><br>
   <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Installeren-DCS-Mods-en-Skins">Installeren DCS Mods/skins</a> |
-  <a href="#">Installeren DCS Simple Radio</a>
+  <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Installeren-DCS-Simple-Radio">Installeren DCS Simple Radio</a>
   <br><br>
