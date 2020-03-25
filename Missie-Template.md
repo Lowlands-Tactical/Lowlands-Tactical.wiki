@@ -6,13 +6,13 @@ Een missie maken is zwaar, het kost tijd en veel van de handelingen doe je handm
 <p align="center">
 <b>Snelkeuze</b><br>
 <i><sup>Klik op een hoofstuk om er direct naar toe te springen</sup></i><br>
-<a href="https://github.com/PekeNL/LTwikitest/wiki/Missie-Template-(4G)#Downloaden-van-het-template">Downloaden</a> |
-<a href="https://github.com/PekeNL/LTwikitest/wiki/Missie-Template-(4G)#Inhoud">Inhoud</a> |
-<a href="https://github.com/PekeNL/LTwikitest/wiki/Missie-Template-(4G)#Attributes">Attributes</a> |
-<a href="https://github.com/PekeNL/LTwikitest/wiki/Missie-Template-(4G)#Permadeath">Permadeath</a> |
-<a href="https://github.com/PekeNL/LTwikitest/wiki/Missie-Template-(4G)#UPSMON">UPSMON</a> |
-<a href="https://github.com/PekeNL/LTwikitest/wiki/Missie-Template-(4G)#Gear">Gear</a> |
-<a href="https://github.com/PekeNL/LTwikitest/wiki/Missie-Template-(4G)#Gear-Voertuigen">Gear Voertuigen</a>
+<a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Missie-Template#Downloaden-van-het-template">Downloaden</a> |
+<a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Missie-Template#Inhoud">Inhoud</a> |
+<a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Missie-Template#Attributes">Attributes</a> |
+<a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Missie-Template#Permadeath">Permadeath</a> |
+<a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Missie-Template#UPSMON">UPSMON</a> |
+<a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Missie-Template#Gear">Gear</a> |
+<a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Missie-Template#Gear-Voertuigen">Gear Voertuigen</a>
 <br><br>
 </p>
 
