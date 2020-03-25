@@ -18,7 +18,7 @@ Deze wiki is bedoeld als beginpunt voor aspiranten en naslagwerk voor huidige le
   <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/ACE3-Medical">ACE3 Medical</a> |
   <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Communicatie">Communicatie</a> |
   <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Tactieken">Tactieken</a> |
-  <a href="#">Voertuigen</a>
+  <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Voertuigen">Voertuigen</a>
   <br><br>
 
   <b>Informatie voor missiemakers</b><br>
