@@ -16,7 +16,7 @@ Deze wiki is bedoeld als beginpunt voor aspiranten en naslagwerk voor huidige le
   <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Individuele-skills">Individuele skills</a> |
   <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Groep-skills">Groep skills</a> |
   <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/ACE3-Medical">ACE3 Medical</a> |
-  <a href="#">Communicatie</a> |
+  <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Communicatie">Communicatie</a> |
   <a href="#">Tactieken</a> |
   <a href="#">Voertuigen</a>
   <br><br>
