@@ -5,7 +5,7 @@
 * [Over Lowlands Tactical](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Over-Lowlands-Tactical)
 * [Installeren van de modset](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Installeren-van-de-modset)
 * [Troubleshooting](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Troubleshooting)
-* [Mediabeleid](https://github.com/PekeNL/LTwikitest/wiki/Mediabeleid)
+* [Mediabeleid](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Mediabeleid)
 
 **Tactische Syllabus**
 * [Organisatie & Structuur](https://github.com/PekeNL/LTwikitest/wiki/Organisatie-en-Structuur)
