@@ -25,7 +25,7 @@ Deze wiki is bedoeld als beginpunt voor aspiranten en naslagwerk voor huidige le
   <i><sup>Informatie en tools voor (nieuwe) missiemakers voor het maken van scenarios voor de vrijdagsessies</sup></i><br>
   <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Eisen-voor-scenarios">Eisen voor scenarios</a> |
   <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Missie-Template">Missie Template</a> |
-  <a href="#">Tips & Tricks</a> 
+  <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Tips-&-Tricks">Tips & Tricks</a> 
   <br><br>
 
   <b>Handleiding voor DCS spelers</b><br>
