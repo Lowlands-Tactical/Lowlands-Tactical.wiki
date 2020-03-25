@@ -5,7 +5,7 @@ Deze wiki is bedoeld als beginpunt voor aspiranten en naslagwerk voor huidige le
   <b>Algemene informatie</b><br>
   <i><sup>Belangrijke info voor nieuwe leden, regels en beleidsbepalingen</sup></i><br>
   <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Installeren-van-de-modset">Over Lowlands Tactical</a> |
-  <a href="https://github.com/PekeNL/LTwikitest/wiki/Installeren-van-de-modset">Installeren van de modset</a> |
+  <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Installeren-van-de-modset">Installeren van de modset</a> |
   <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Troubleshooting">Troubleshooting</a> |
   <a href="https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Mediabeleid">Mediabeleid</a>
   <br><br>
