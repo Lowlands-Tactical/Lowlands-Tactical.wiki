@@ -19,7 +19,7 @@
 **Missiemakers**
 * [Eisen voor scenarios](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Eisen-voor-scenarios)
 * [Missie Template](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Missie-Template)
-* [Tips & Tricks](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
+* [Tips & Tricks](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Tips-&-Tricks)
 
 **DCS spelers**
 * [Installeren DCS Mods/skins](https://github.com/PekeNL/LTwikitest/wiki/2A:-Over-ons)
