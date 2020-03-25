@@ -4,7 +4,7 @@ Week 13 heeft een aantal veranderingen met zich mee gebracht. Zie hieronder een 
 <details>
 <summary>Template</summary>
 
-> **ORBAT**<br>Er zijn wat veranderingen geweest aan het template. De ORBAT is aangepast van TTP2 naar TTP3 en zijn de medical settings geupdate.<br>
+> **ORBAT:** Er zijn wat veranderingen geweest aan het template. De ORBAT is aangepast van TTP2 naar TTP3 en zijn de medical settings geupdate.<br>
 </details>
 
 <details>
