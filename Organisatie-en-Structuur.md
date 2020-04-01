@@ -15,7 +15,7 @@ Binnen LT worden er tijdens sessies met meerdere facties in verschillende unifor
 <br><br>
 <sup> Organigram van onze Chain of Command
 <br><br>
-<img src="https://i.imgur.com/sb2bOPr.png">
+<img src="https://i.imgur.com/hAH4Xnu.png">
 <br><br>
 <sup> Organisatie per groep
 </p>
