@@ -4,7 +4,6 @@ Voordat je begint moet je natuurlijk onze modset downloaden. Deze is ongeveer 42
 * Download de laatste (64bit) versie van TeamSpeak: http://www.teamspeak.com/downloads
 * Update of download de laatste versie van Java: https://java.com/getjava
 * Download de automatic installer van ArmA3Sync: http://www.sonsofexiled.fr/wiki/index.php/ArmA3Sync_Wiki_English#Installation
-Of Armaholic: http://www.armaholic.com/page.php?id=22199
 
 **Let op! Lowlands Tactical maakt gebruik van een eigen modset die we zelf updaten. Dit betekend dat we GEEN gebruik maken van Steam workshop mods. Het is daarom niet mogelijk om met vergelijkbare versies afkomstig van de Steam Workshop de server te joinen!**
 
