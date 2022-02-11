@@ -4,6 +4,7 @@ Voordat je begint moet je natuurlijk onze modset downloaden. Deze is ongeveer 42
 * Download de laatste (64bit) versie van TeamSpeak: http://www.teamspeak.com/downloads
 * Update of download de laatste versie van Java: https://java.com/getjava
 * Download de automatic installer van ArmA3Sync: http://www.sonsofexiled.fr/wiki/index.php/ArmA3Sync_Wiki_English#Installation
+  Of download het bestand rechtstreeks vanaf onze server [Arma 3 Sync 1.7.102](https://lowtac.nl/Wiki/arma3sync-installer-1-7-102.exe)
 
 **Let op! Lowlands Tactical maakt gebruik van een eigen modset die we zelf updaten. Dit betekend dat we GEEN gebruik maken van Steam workshop mods. Het is daarom niet mogelijk om met vergelijkbare versies afkomstig van de Steam Workshop de server te joinen!**
 
@@ -41,7 +42,7 @@ Als de **Addons Options** goed staan, klik je de tab **Launcher Options** en zor
 
 <br><br>
 <p align="center">
-  <img src="https://i.imgur.com/Cq29nfS.png">
+  <img src="https://lowtac.nl/Wiki/Launcher.jpg">
 <br><br>
   <sup>Launcher Options.</sup>
 </p>
@@ -52,7 +53,7 @@ De eerste 3 opties zijn voor performance in-game. De laatste twee opties zorgen 
 Klik op de tab **Repositories**, deze is als het goed is leeg.
 <br><br>
 <p align="center">
-  <img src="https://i.imgur.com/JMFx2qX.png">
+  <img src="https://lowtac.nl/Wiki/Repo.jpg">
 <br><br>
   <sup>Repositories.</sup>
 </p>
@@ -68,7 +69,7 @@ Klik op de blauwe plus rechts boven. In het scherm wat dan verschijnt vul dan de
 | Password        | Dunluds4lyf            |
 <br><br>
 <p align="center">
-  <img src="https://i.imgur.com/xu3IvpC.png">
+  <img src="https://lowtac.nl/Wiki/AddMod.JPG">
 <br><br>
   <sup>In dit scherm vul je de repository gegevens in.</sup>
 </p>
@@ -76,7 +77,7 @@ Klik op de blauwe plus rechts boven. In het scherm wat dan verschijnt vul dan de
 Druk dan op de knop OK om de repository toe te voegen. Terug in de Repositories tab vink dan **Notify** aan. Dit zorgt ervoor dat je een notificatie krijgt in A3S als de modset een update heeft gehad.
 <br><br>
 <p align="center">
-  <img src="https://i.imgur.com/16aztA3.png">
+  <img src="https://lowtac.nl/Wiki/Noty.JPG">
 <br><br>
   <sup>De knop Notify is in dit voorbeeld met rood omringt, mocht je het niet kunnen vinden.</sup>
 </p>
@@ -84,12 +85,12 @@ Druk dan op de knop OK om de repository toe te voegen. Terug in de Repositories 
 Vervolgens klik je op de knop **Connect to Repository**
 <br><br>
 <p align="center">
-  <img src="https://i.imgur.com/lPj6rWc.png">
+  <img src="https://lowtac.nl/Wiki/Connect.JPG">
 <br><br>
   <sup>De knop connect to repository is in dit voorbeeld met rood omringt, mocht je het niet kunnen vinden.</sup>
 </p>
 
-Om te garanderen dat de download zo snel mogelijk binnen in, kan je settings aanpassen om de maximale download snelheid aan te geven. Klik hiervoor op de grote settings knop links in het scherm en zet de **Maximum number of connections** op **10**
+Om te garanderen dat de download zo snel mogelijk binnen is, kan je settings aanpassen om de maximale download snelheid aan te geven. Klik hiervoor op de grote settings knop links in het scherm en zet de **Maximum number of connections** op **10**
 <br><br>
 <p align="center">
   <img src="https://i.imgur.com/Nqls0FL.png">
@@ -100,7 +101,7 @@ Om te garanderen dat de download zo snel mogelijk binnen in, kan je settings aan
 Klik op de groene **V** links boven om de mods die je hebt te verifiëren. Als alles geverifieerd is kan je op **Select All** drukken en de download starten! 
 <br><br>
 <p align="center">
-  <img src="https://i.imgur.com/8GUx3Ch.png">
+  <img src="https://lowtac.nl/Wiki/Verify.JPG">
 <br><br>
   <sup>De omcirkelde knoppen: Verify (Groene V), Select all en Start Download</sup>
 </p>
