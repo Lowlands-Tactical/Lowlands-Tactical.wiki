@@ -26,7 +26,7 @@ _Als het goed is, dan detecteert hij automatisch de juiste .exe. Dit kan `arma3`
 Als het goed is start A3S nu normaal op en kan je aan de slag. Klik op de tab **Addons Options** en controleer of het pad van je ArmA 3 installatie goed staat. Dit dien goed te staan zodat A3S de mods die je met deze tool gaat downloaden ook terug kan vinden in je ArmA 3 folder. Als hij bijvoorbeeld een andere map leest in plaats van je Arma 3 Root folder ziet hij de mods niet en moet je handmatig de juiste folder aangeven.
 <br><br>
 <p align="center">
-  <img src="https://i.imgur.com/HFTXtRO.png">
+  <img src="https://lowtac.nl/Wiki/Addonoptions.JPG">
 <br><br>
   <sup>Addon Options Tabblad.</sup>
 </p>
