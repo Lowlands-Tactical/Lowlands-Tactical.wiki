@@ -16,7 +16,7 @@ We hebben hiervoor gekozen om te waarborgen dat mods niet zomaar breken, of een 
 Na installatie zal Arma3Synch (Hierna afgekort naar A3S) op je bureaublad staan. Na het opstarten wordt je begroet met een scherm die vraagt om je Arma 3 instalatie folder, en daarin de .exe aan te wijzen.
 <br><br>
 <p align="center">
-  <img src="https://i.imgur.com/Lx7ZXG0.png">
+  <img src="https://lowtac.nl/Wiki/Greetings.JPG">
 <br><br>
   <sup>Het scherm waar je waarschijnlijk mee begroet gaat worden.</sup>
 </p>
