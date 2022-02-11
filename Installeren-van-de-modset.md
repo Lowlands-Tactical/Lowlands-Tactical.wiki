@@ -93,7 +93,7 @@ Vervolgens klik je op de knop **Connect to Repository**
 Om te garanderen dat de download zo snel mogelijk binnen is, kan je settings aanpassen om de maximale download snelheid aan te geven. Klik hiervoor op de grote settings knop links in het scherm en zet de **Maximum number of connections** op **10**
 <br><br>
 <p align="center">
-  <img src="https://i.imgur.com/Nqls0FL.png">
+  <img src="https://lowtac.nl/Wiki/Setings.JPG">
 <br><br>
   <sup>Maximum number of connections in het settings venster</sup>
 </p>
@@ -114,22 +114,22 @@ Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de s
 1. je begint door naar het eerste tabblad te gaan (**Addons**). In dit scherm zie je rechtsbovenin een blauwe **+** staan.
 <br><br>
 <p align="center">
-  <img src="https://i.imgur.com/Rg4afAE.png">
+  <img src="https://lowtac.nl/Wiki/Modset.JPG">
 <br><br>
   <sup>Voor als je het niet kan vinden.</sup>
 </p>
 
-Op het moment dat je op de blauwe **+** knop drukt, doet hij de kersverse gedownloade mods syncen. Vervolgens komt er een scherm in beeld waar je de modset kan aanvinken. Vind de Lowlands Tactical Modset aan en druk op ok.
+Op het moment dat je op de blauwe **+** knop drukt, doet hij de kersverse gedownloade mods syncen. Vervolgens komt er een scherm in beeld waar je de modset kan aanvinken. Vink de Lowlands Tactical Modset aan en druk op ok.
 <br><br>
 <p align="center">
-  <img src="https://i.imgur.com/0tJgYxy.png">
+  <img src="https://lowtac.nl/Wiki/Addons-modset.JPG">
 <br><br>
   <sup>Get Addon group from repositories maakt een folder aan in het addons tab zodat je de mods in een keer aan- of uit kan zetten..</sup>
 
 2. De Modset is nu gesynced en kunnen we deze toewijzen aan een server. Hiervoor gaan we naar het **Online** tab. Als het goed is, is deze leeg. We gaan een nieuwe server toevoegen door wederom op de blauwe **+** te drukken.
 <br><br>
 <p align="center">
-  <img src="https://i.imgur.com/KBUM8Bd.png">
+  <img src="https://lowtac.nl/Wiki/Addserver.JPG">
 <br><br>
   <sup>Voor als je het niet kan vinden.</sup>
 </p>
@@ -147,7 +147,7 @@ Op het moment dat je op de blauwe **+** knop drukt, doet hij de kersverse gedown
 4. Zodra je dit gedaan hebt, kan je weer terug naar de Addons tab en selecteer je onderaan de Lowlands Tactical - Lowlands Tactical Modset. Zo kan je met een druk op de knop de juiste mods inladen en gelijk op de server komen zonder steeds het IP en wachtwoord in te vullen.
 <br><br>
 <p align="center">
-  <img src="https://i.imgur.com/hVp3NQJ.png">
+  <img src="https://lowtac.nl/Wiki/Serverselect.JPG">
 <br><br>
   <sup>Join Server onderin de addons tab</sup>
 </p>
