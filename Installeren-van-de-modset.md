@@ -148,7 +148,7 @@ Op het moment dat je op de blauwe **+** knop drukt, doet hij de kersverse gedown
 4. Zodra je dit gedaan hebt, kan je weer terug naar de Addons tab en selecteer je onderaan de Lowlands Tactical - Lowlands Tactical Modset. Zo kan je met een druk op de knop de juiste mods inladen en gelijk op de server komen zonder steeds het IP en wachtwoord in te vullen.
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Serverselect.JPG">
+  <img src="https://lowtac.nl/Wiki/Serverselectnew.JPG">
 <br><br>
   <sup>Join Server onderin de addons tab</sup>
 </p>
