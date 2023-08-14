@@ -69,7 +69,7 @@ Klik op de blauwe plus rechts boven. In het scherm wat dan verschijnt vul dan de
   <sup>In dit scherm vul je de repository gegevens in.</sup>
 </p>
 
-Druk dan op de knop OK om de repository toe te voegen. Terug in de Repositories tab klik je op de knop **Connect to Repository**
+Druk dan op de knop OK om de repository toe te voegen. Terug in de Repositories tab klik je op de knop **Connect to Repository**:
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/06-Repositories2.jpg">
@@ -77,7 +77,7 @@ Druk dan op de knop OK om de repository toe te voegen. Terug in de Repositories 
   <sup>De knop connect to repository is in dit voorbeeld met rood omringt, mocht je het niet kunnen vinden.</sup>
 </p>
 
-Om te garanderen dat de download zo snel mogelijk binnen is, kan je settings aanpassen om de maximale download snelheid aan te geven. Klik hiervoor op de grote settings knop links in het scherm en zet de **Maximum number of connections** op **10**
+Om te garanderen dat de download zo snel mogelijk binnen is, kan je settings aanpassen om de maximale download snelheid aan te geven. Klik hiervoor op de grote settings knop links in het scherm en zet de **Maximum number of connections** op **10**:
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/07-Settings.jpg">
@@ -92,13 +92,13 @@ Klik op de groene **V** links boven om de mods die je hebt te verifiëren. Als a
 <br><br>
   <sup>De omcirkelde knoppen: Verify (Groene V), Select all en Start Download</sup>
 </p>
-Dit is het moment om koffie of thee te zetten, want het kan ff duren voordat A3S alle mods gedownload heeft.
+Dit is het moment om koffie of thee te zetten, want het kan even duren voordat A3S alle mods gedownload heeft.
 
 ### Na een periode van geduld is de modset klaar met downloaden en ben je gereed!
 
 Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de servergegevens toe te voegen zodat je in twee klikken de server kan joinen zonder dat je de mods telkens aan of uit hoeft te zetten. Hiervoor doe je het volgende:
 
-1. je begint door naar het eerste tabblad te gaan (**Addons**). Op het moment dat je op de blauwe **+** knop drukt, doet hij de kersverse gedownloade mods syncen. Vervolgens komt er een scherm in beeld waar je de modset kan aanvinken. Vink de Lowlands Tactical Modset aan en druk op ok.
+1. Je begint door naar het eerste tabblad **Addons** te gaan . Op het moment dat je op de blauwe **+** knop drukt, doet hij de kersverse gedownloade mods syncen. Vervolgens komt er een scherm in beeld waar je de modset kan aanvinken. Vink de Lowlands Tactical Modset aan en druk op ok.
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/09-Modsets.jpg">
