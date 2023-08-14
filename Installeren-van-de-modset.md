@@ -1,5 +1,5 @@
 ### Voordat je begint!
-Voordat je begint moet je natuurlijk onze modset downloaden. Deze is ongeveer 58GB en neemt wat tijd in beslag om te downloaden. Raadzaam is om downloaden als je gaat vissen, werken of andere activiteiten gepland hebt. Om mods te downloaden en mee te kunnen spelen heb je het volgende nodig:
+Voordat je begint moet je natuurlijk onze standaard modset downloaden. Deze is ongeveer 58GB en neemt wat tijd in beslag om te downloaden. Raadzaam is om downloaden als je gaat vissen, werken of andere activiteiten gepland hebt. Om mods te downloaden en mee te kunnen spelen heb je het volgende nodig:
 
 * Download de laatste (64bit) versie van TeamSpeak: http://www.teamspeak.com/downloads
 * Update of download de laatste versie van Java: https://java.com/getjava
