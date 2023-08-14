@@ -66,7 +66,7 @@ Klik op de blauwe plus rechts boven. In het scherm wat dan verschijnt vul dan de
 | Password        | Huidig                 |
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/05-AddRepo.jpg">
+  <img src="https://lowtac.nl/Wiki/05-AddRepos.jpg">
 <br><br>
   <sup>In dit scherm vul je de repository gegevens in.</sup>
 </p>
