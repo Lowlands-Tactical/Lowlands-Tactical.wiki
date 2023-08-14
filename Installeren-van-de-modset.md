@@ -156,15 +156,16 @@ Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de s
 Met enige regelmaat wordt er gebruik gemaakt van extra thema repositories. Deze zijn op dezelfde manier te downloaden zoals hierboven beschreven, maar maken gebruik van andere inlog- en opstartgegevens.
 
 **Vietnam modset:**
-
+Repositorie settings:
 |       Naam      |          Waarde        |
 |   ------------- |      -------------     |
-| Repository Name | Lowlands Tactical Mods |
+| Repository Name | Lowlands Tactical Vietnam |
 | Host or URL     | ftp://games.lowtac.nl  |
 | Port            | 65535                  |
 | Login           | lt_vietnam             |
 | Password        | PrairieFire            |
 
+Opstarten met de volgende vinkjes:
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/20-RepoVietnam.jpg">
