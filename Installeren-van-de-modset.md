@@ -15,7 +15,7 @@ We hebben hiervoor gekozen om te waarborgen dat mods niet zomaar breken, of een 
 Na installatie zal Arma3Synch (Hierna afgekort naar A3S) op je bureaublad staan. Na het opstarten wordt je begroet met een scherm die vraagt om je Arma 3 instalatie folder, en daarin de .exe aan te wijzen.
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Greetings.JPG">
+  <img src="https://lowtac.nl/Wiki/01-Greetings.jpg">
 <br><br>
   <sup>Het scherm waar je waarschijnlijk mee begroet gaat worden.</sup>
 </p>
@@ -25,7 +25,7 @@ _Als het goed is, dan detecteert hij automatisch de juiste .exe. Dit kan `arma3`
 Als het goed is start A3S nu normaal op en kan je aan de slag. Klik op de tab **Addons Options** en controleer of het pad van je ArmA 3 installatie goed staat. Dit dien goed te staan zodat A3S de mods die je met deze tool gaat downloaden ook terug kan vinden in je ArmA 3 folder. Als hij bijvoorbeeld een andere map leest in plaats van je Arma 3 Root folder ziet hij de mods niet en moet je handmatig de juiste folder aangeven.
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Addonoptions.JPG">
+  <img src="https://lowtac.nl/Wiki/02-AddonOptions.jpg">
 <br><br>
   <sup>Addon Options Tabblad.</sup>
 </p>
@@ -39,7 +39,7 @@ Als de **Addons Options** goed staan, klik je de tab **Launcher Options** en zor
 
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Launcher.jpg">
+  <img src="https://lowtac.nl/Wiki/03-LauncherOptions.jpg">
 <br><br>
   <sup>Launcher Options.</sup>
 </p>
@@ -50,7 +50,7 @@ De eerste 3 opties zijn voor performance in-game. De laatste twee opties zorgen 
 Klik op de tab **Repositories**, deze is als het goed is leeg.
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Repo.jpg">
+  <img src="https://lowtac.nl/Wiki/04-Repositiories.jpg">
 <br><br>
   <sup>Repositories.</sup>
 </p>
@@ -66,23 +66,15 @@ Klik op de blauwe plus rechts boven. In het scherm wat dan verschijnt vul dan de
 | Password        | Huidig                 |
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/addMod1.JPG">
+  <img src="https://lowtac.nl/Wiki/05-AddRepo.jpg">
 <br><br>
   <sup>In dit scherm vul je de repository gegevens in.</sup>
 </p>
 
-Druk dan op de knop OK om de repository toe te voegen. Terug in de Repositories tab vink dan **Notify** aan. Dit zorgt ervoor dat je een notificatie krijgt in A3S als de modset een update heeft gehad.
+Druk dan op de knop OK om de repository toe te voegen. Terug in de Repositories tab klik je op de knop **Connect to Repository**
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Noty.JPG">
-<br><br>
-  <sup>De knop Notify is in dit voorbeeld met rood omringt, mocht je het niet kunnen vinden.</sup>
-</p>
-
-Vervolgens klik je op de knop **Connect to Repository**
-<br><br>
-<p align="center">
-  <img src="https://lowtac.nl/Wiki/Connect.JPG">
+  <img src="https://lowtac.nl/Wiki/06-Repositories2.jpg">
 <br><br>
   <sup>De knop connect to repository is in dit voorbeeld met rood omringt, mocht je het niet kunnen vinden.</sup>
 </p>
@@ -90,7 +82,7 @@ Vervolgens klik je op de knop **Connect to Repository**
 Om te garanderen dat de download zo snel mogelijk binnen is, kan je settings aanpassen om de maximale download snelheid aan te geven. Klik hiervoor op de grote settings knop links in het scherm en zet de **Maximum number of connections** op **10**
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Settings.JPG">
+  <img src="https://lowtac.nl/Wiki/07-Settings.jpg">
 <br><br>
   <sup>Maximum number of connections in het settings venster</sup>
 </p>
@@ -98,7 +90,7 @@ Om te garanderen dat de download zo snel mogelijk binnen is, kan je settings aan
 Klik op de groene **V** links boven om de mods die je hebt te verifiëren. Als alles geverifieerd is kan je op **Select All** drukken en de download starten! 
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Verify.JPG">
+  <img src="https://lowtac.nl/Wiki/08-ConnectRepo.jpg">
 <br><br>
   <sup>De omcirkelde knoppen: Verify (Groene V), Select all en Start Download</sup>
 </p>
@@ -108,25 +100,17 @@ Dit is het moment om koffie of thee te zetten, want het kan ff duren voordat A3S
 
 Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de servergegevens toe te voegen zodat je in twee klikken de server kan joinen zonder dat je de mods telkens aan of uit hoeft te zetten. Hiervoor doe je het volgende:
 
-1. je begint door naar het eerste tabblad te gaan (**Addons**). In dit scherm zie je rechtsbovenin een blauwe **+** staan.
+1. je begint door naar het eerste tabblad te gaan (**Addons**). Op het moment dat je op de blauwe **+** knop drukt, doet hij de kersverse gedownloade mods syncen. Vervolgens komt er een scherm in beeld waar je de modset kan aanvinken. Vink de Lowlands Tactical Modset aan en druk op ok.
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Modset.JPG">
-<br><br>
-  <sup>Voor als je het niet kan vinden.</sup>
-</p>
-
-Op het moment dat je op de blauwe **+** knop drukt, doet hij de kersverse gedownloade mods syncen. Vervolgens komt er een scherm in beeld waar je de modset kan aanvinken. Vink de Lowlands Tactical Modset aan en druk op ok.
-<br><br>
-<p align="center">
-  <img src="https://lowtac.nl/Wiki/Addons-modset.JPG">
+  <img src="https://lowtac.nl/Wiki/09-Modsets.jpg">
 <br><br>
   <sup>Get Addon group from repositories maakt een folder aan in het addons tab zodat je de mods in een keer aan- of uit kan zetten..</sup>
 
-2. De Modset is nu gesynced en kunnen we deze toewijzen aan een server. Hiervoor gaan we naar het **Online** tab. Als het goed is, is deze leeg. We gaan een nieuwe server toevoegen door wederom op de blauwe **+** te drukken.
+2. Om te kunnen opstarten met de C-DLC's moeten er een losse map aangemaakt worden. In het veld **Addon Groups** rechtermuis klik en selecteerd **Add Group** Geef hem de naam **DLC** en druk op OK.
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Addserver.JPG">
+  <img src="https://lowtac.nl/Wiki/10-Server.jpg">
 <br><br>
   <sup>Voor als je het niet kan vinden.</sup>
 </p>
@@ -141,10 +125,28 @@ Op het moment dat je op de blauwe **+** knop drukt, doet hij de kersverse gedown
 | Password        | TacLow                 |
 | Join with Modset| Dropdown: Selecteer Lowlands Tactical Modset            |
 
-4. Zodra je dit gedaan hebt, kan je weer terug naar de Addons tab en selecteer je onderaan de Lowlands Tactical - Lowlands Tactical Modset. Zo kan je met een druk op de knop de juiste mods inladen en gelijk op de server komen zonder steeds het IP en wachtwoord in te vullen.
+4. Naast het tabblad **Available Addons** heb je de map **DLC**. Open deze lijst en sleep **GM/VN/WS DLC's** naar de map DLC onder Addon Groups.
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Serverselectnew.JPG">
+  <img src="https://lowtac.nl/Wiki/11-AddGroup.jpg">
+<br><br>
+  <sup>Voor als je het niet kan vinden.</sup>
+</p>
+
+5. De Modset is nu gesynced en kunnen we deze toewijzen aan een server. Hiervoor gaan we naar het **Online** tab. Als het goed is, is deze leeg. We gaan een nieuwe server toevoegen door wederom op de blauwe **+** te drukken.
+<br><br>
+<p align="center">
+  <img src="https://lowtac.nl/Wiki/12-AddDLCs.jpg">
+<br><br>
+  <sup>Voor als je het niet kan vinden.</sup>
+</p>
+
+6. Bij het opstarten met de DLC's is het mogelijk dat het hoofd menu in de **DLC style** wordt weergegeven. Deze kun je terug zetten naar standaard door te klikken op **Options** en vervolgens **Standaard Main Menu** en **Standaard Multiplayer Menu**. Na opnieuw opstarten van Arma is de standaard style weer terug.
+
+7. Zodra je dit gedaan hebt, kan je weer terug naar de Addons tab en selecteer je onderaan de Lowlands Tactical - Lowlands Tactical Modset. Zo kan je met een druk op de knop de juiste mods inladen en gelijk op de server komen zonder steeds het IP en wachtwoord in te vullen.
+<br><br>
+<p align="center">
+  <img src="https://lowtac.nl/Wiki/13-ReadyToLaunch.jpg">
 <br><br>
   <sup>Join Server onderin de addons tab</sup>
 </p>
