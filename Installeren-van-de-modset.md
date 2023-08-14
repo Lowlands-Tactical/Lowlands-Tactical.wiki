@@ -44,7 +44,7 @@ Als de **Addons Options** goed staan, klik je de tab **Launcher Options** en zor
   <sup>Launcher Options.</sup>
 </p>
 
-### De opties staan goed. Ik wil downloaden!
+### De opties staan goed. Tijd om de modset te downloaden!
 Klik op de tab **Repositories**, deze is als het goed is leeg.
 <br><br>
 <p align="center">
@@ -94,18 +94,37 @@ Klik op de groene **V** links boven om de mods die je hebt te verifiëren. Als a
 </p>
 Dit is het moment om koffie of thee te zetten, want het kan even duren voordat A3S alle mods gedownload heeft.
 
-### Na een periode van geduld is de modset klaar met downloaden en ben je gereed!
+### Na een periode van geduld is de modset klaar met downloaden. Nu nog de DLC's klaar zetten..
+1. Om te kunnen opstarten met de Content-DLC's (C-DLC's) moeten er een losse map aangemaakt worden. In het veld **Addon Groups** rechtermuis klik en selecteerd **Add Group** Geef hem de naam **DLC** en druk op OK.
+<br><br>
+<p align="center">
+  <img src="https://lowtac.nl/Wiki/11-AddGroup.jpg">
+<br><br>
+  <sup>Voor als je het niet kan vinden.</sup>
+</p>
+
+2. Naast het tabblad **Available Addons** heb je de map **DLC**. Open deze lijst en sleep **GM/VN/WS DLC's** naar de map DLC onder Addon Groups.
+<br><br>
+<p align="center">
+  <img src="https://lowtac.nl/Wiki/12-AddDLCs.jpg">
+<br><br>
+  <sup>Voor als je het niet kan vinden.</sup>
+</p>
+
+3. Bij het opstarten met de DLC's is het mogelijk dat het hoofd menu in de **DLC style** wordt weergegeven. Deze kun je terug zetten naar standaard door te klikken op **Options** en vervolgens **Standaard Main Menu** en **Standaard Multiplayer Menu**. Na opnieuw opstarten van Arma is de standaard style weer terug.
+
+### Alles staat gereed! Optioneel kun je nog het volgende doen..
 
 Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de servergegevens toe te voegen zodat je in twee klikken de server kan joinen zonder dat je de mods telkens aan of uit hoeft te zetten. Hiervoor doe je het volgende:
 
-1. Je begint door naar het eerste tabblad **Addons** te gaan . Op het moment dat je op de blauwe **+** knop drukt, synct hij de vers gedownloade mods. Vervolgens komt er een scherm in beeld waar je de modset kan aanvinken. Vink de Lowlands Tactical Moderne modset aan en druk op ok.
+1. Je begint door naar het eerste tabblad **Addons** te gaan. Op het moment dat je op de blauwe **+** knop drukt, synct hij de vers gedownloade mods. Vervolgens komt er een scherm in beeld waar je de modset kan aanvinken. Vink de Lowlands Tactical Moderne modset aan en druk op ok.
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/09-Modsets.jpg">
 <br><br>
   <sup>Get Addon group from repositories maakt een folder aan in het addons tab zodat je de mods in een keer aan- of uit kan zetten..</sup>
 
-2. De Modset is nu gesynced en kunnen we deze toewijzen aan een server. Hiervoor gaan we naar het **Online** tab. Als het goed is, is deze leeg. We gaan een nieuwe server toevoegen door wederom op de blauwe **+** te drukken.
+2. De Modset is nu gesynced en deze kunnen we toewijzen aan een server. Hiervoor gaan we naar het **Online** tab. Als het goed is, is deze leeg. We gaan een nieuwe server toevoegen door wederom op de blauwe **+** te drukken.
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/10-Server.jpg">
@@ -123,25 +142,7 @@ Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de s
 | Password        | TacLow                 |
 | Join with Modset| Dropdown: Selecteer Lowlands Tactical Modset            |
 
-4. Om te kunnen opstarten met de Content-DLC's (C-DLC's) moeten er een losse map aangemaakt worden. In het veld **Addon Groups** rechtermuis klik en selecteerd **Add Group** Geef hem de naam **DLC** en druk op OK.
-<br><br>
-<p align="center">
-  <img src="https://lowtac.nl/Wiki/11-AddGroup.jpg">
-<br><br>
-  <sup>Voor als je het niet kan vinden.</sup>
-</p>
-
-5. Naast het tabblad **Available Addons** heb je de map **DLC**. Open deze lijst en sleep **GM/VN/WS DLC's** naar de map DLC onder Addon Groups.
-<br><br>
-<p align="center">
-  <img src="https://lowtac.nl/Wiki/12-AddDLCs.jpg">
-<br><br>
-  <sup>Voor als je het niet kan vinden.</sup>
-</p>
-
-6. Bij het opstarten met de DLC's is het mogelijk dat het hoofd menu in de **DLC style** wordt weergegeven. Deze kun je terug zetten naar standaard door te klikken op **Options** en vervolgens **Standaard Main Menu** en **Standaard Multiplayer Menu**. Na opnieuw opstarten van Arma is de standaard style weer terug.
-
-7. Zodra je dit gedaan hebt, kan je weer terug naar de Addons tab en selecteer je onderaan de Lowlands Tactical - Lowlands Tactical Modset. Zo kan je met een druk op de knop de juiste mods inladen en gelijk op de server komen zonder steeds het IP en wachtwoord in te vullen.
+4. Zodra je dit gedaan hebt, kan je weer terug naar de Addons tab en selecteer je onderaan de Lowlands Tactical - Lowlands Tactical Modset. Zo kan je met een druk op de knop de juiste mods inladen en gelijk op de server komen zonder steeds het IP en wachtwoord in te vullen.
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/13-ReadyToLaunch.jpg">
