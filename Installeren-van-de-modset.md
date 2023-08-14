@@ -113,8 +113,6 @@ Dit is het moment om koffie of thee te zetten, want het kan even duren voordat A
 
 3. Bij het opstarten met de DLC's is het mogelijk dat het hoofd menu in de **DLC style** wordt weergegeven. Deze kun je terug zetten naar standaard door te klikken op **Options** en vervolgens **Standaard Main Menu** en **Standaard Multiplayer Menu**. Na opnieuw opstarten van Arma is de standaard style weer terug.
 
-4. Vink naast de Lowlands Tactical Moderne Modset ook altijd GM en WS aan uit je DLC folder.
-
 ### Alles staat gereed! Optioneel kun je nog het volgende doen..
 
 Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de servergegevens toe te voegen zodat je in twee klikken de server kan joinen zonder dat je de mods telkens aan of uit hoeft te zetten. Hiervoor doe je het volgende:
@@ -145,6 +143,8 @@ Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de s
 | Join with Modset| Dropdown: Selecteer Lowlands Tactical Modset            |
 
 4. Zodra je dit gedaan hebt, kan je weer terug naar de Addons tab en selecteer je onderaan de Lowlands Tactical - Lowlands Tactical Modset. Zo kan je met een druk op de knop de juiste mods inladen en gelijk op de server komen zonder steeds het IP en wachtwoord in te vullen.
+
+### Ten slotte! Arma 3 start je op met de onderstaande vinkjes aan:
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/13-ReadyToLaunch.jpg">
