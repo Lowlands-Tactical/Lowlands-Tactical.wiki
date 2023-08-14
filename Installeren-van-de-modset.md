@@ -50,7 +50,7 @@ De eerste 3 opties zijn voor performance in-game. De laatste twee opties zorgen 
 Klik op de tab **Repositories**, deze is als het goed is leeg.
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/04-Repositiories.jpg">
+  <img src="https://lowtac.nl/Wiki/04-Repositories.jpg">
 <br><br>
   <sup>Repositories.</sup>
 </p>
