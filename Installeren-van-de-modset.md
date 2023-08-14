@@ -1,5 +1,5 @@
 ### Voordat je begint!
-Voordat je begint moet je natuurlijk onze modset downloaden. Deze is ongeveer 58GB en neemt wat tijd in beslag om te downloaden. Het beste is om hem te downloaden als je gaat vissen, werken of andere activiteiten geplanned hebt. Om mods te downloaden en mee te kunnen spelen heb je het volgende nodig:
+Voordat je begint moet je natuurlijk onze modset downloaden. Deze is ongeveer 58GB en neemt wat tijd in beslag om te downloaden. Raadzaam is om downloaden als je gaat vissen, werken of andere activiteiten gepland hebt. Om mods te downloaden en mee te kunnen spelen heb je het volgende nodig:
 
 * Download de laatste (64bit) versie van TeamSpeak: http://www.teamspeak.com/downloads
 * Update of download de laatste versie van Java: https://java.com/getjava
@@ -7,12 +7,12 @@ Voordat je begint moet je natuurlijk onze modset downloaden. Deze is ongeveer 58
 
 **Let op! Lowlands Tactical maakt gebruik van een eigen modset die we zelf updaten. Dit betekend dat we GEEN gebruik maken van Steam workshop mods. Het is daarom niet mogelijk om met vergelijkbare versies afkomstig van de Steam Workshop de server te joinen!**
 
-We hebben hiervoor gekozen om te waarborgen dat mods niet zomaar breken, of een dergelijk (grote) update ineens een scenario of zelfs de hele server in de war gooit. In het verleden is dit al een paar keer gebeurd.
+We hebben hiervoor gekozen om te waarborgen dat mods niet zomaar breken, of een dergelijk (grote) update ineens een scenario of zelfs de hele server in de war gooit.
 
 ***
 
 ### Alles is geïnstalleerd.. en nu?
-Na installatie zal Arma3Synch (Hierna afgekort naar A3S) op je bureaublad staan. Na het opstarten wordt je begroet met een scherm die vraagt om je Arma 3 instalatie folder, en daarin de .exe aan te wijzen.
+Na installatie zal Arma3Synch (hierna afgekort naar A3S) op je bureaublad staan. Na het opstarten word je begroet met een scherm dat vraagt om je Arma 3 installatie folder, en daarin de .exe aan te wijzen.
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/01-Greetings.jpg">
@@ -22,7 +22,7 @@ Na installatie zal Arma3Synch (Hierna afgekort naar A3S) op je bureaublad staan.
 
 _Als het goed is, dan detecteert hij automatisch de juiste .exe. Dit kan `arma3` of `arma3_x64` zijn (voorkeur gaat uit naar de x64 versie) Mocht bij bijvoorbeeld `arma3battleye`, `arma3launcher`, `arma3server` of `arma3server_x64` per ongeluk pakken, is het zaak om deze te veranderen naar `arma3` of `arma3_x64`._
 
-Als het goed is start A3S nu normaal op en kan je aan de slag. Klik op de tab **Addons Options** en controleer of het pad van je ArmA 3 installatie goed staat. Dit dien goed te staan zodat A3S de mods die je met deze tool gaat downloaden ook terug kan vinden in je ArmA 3 folder. Als hij bijvoorbeeld een andere map leest in plaats van je Arma 3 Root folder ziet hij de mods niet en moet je handmatig de juiste folder aangeven.
+Als het goed is start A3S nu normaal op en kan je aan de slag. Klik op de tab **Addons Options** en controleer of het pad van je ArmA 3 installatie goed staat. Dit dient goed te staan zodat A3S de mods die je met deze tool gaat downloaden ook terug kan vinden in je ArmA 3 folder. Als hij bijvoorbeeld een andere map leest in plaats van je Arma 3 Root folder ziet hij de mods niet en moet je handmatig de juiste folder aangeven.
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/02-AddonOptions.jpg">
@@ -43,8 +43,6 @@ Als de **Addons Options** goed staan, klik je de tab **Launcher Options** en zor
 <br><br>
   <sup>Launcher Options.</sup>
 </p>
-
-De eerste 3 opties zijn voor performance in-game. De laatste twee opties zorgen ervoor dat het spel sneller opstart.
 
 ### De opties staan goed. Ik wil downloaden!
 Klik op de tab **Repositories**, deze is als het goed is leeg.
