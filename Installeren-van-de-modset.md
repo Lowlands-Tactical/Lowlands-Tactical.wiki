@@ -155,8 +155,8 @@ Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de s
 ### Toevoegen van extra (thema)repositories:
 Met enige regelmaat wordt er gebruik gemaakt van extra thema repositories. Deze zijn op dezelfde manier te downloaden zoals hierboven beschreven, maar maken gebruik van andere inlog- en opstartgegevens.
 
-**Vietnam modset:**
-Repositorie settings:
+**Repositorie settings Vietnam modset:**
+
 |       Naam      |          Waarde        |
 |   ------------- |      -------------     |
 | Repository Name | Lowlands Tactical Vietnam |
