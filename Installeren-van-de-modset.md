@@ -105,7 +105,7 @@ Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de s
 <br><br>
   <sup>Get Addon group from repositories maakt een folder aan in het addons tab zodat je de mods in een keer aan- of uit kan zetten..</sup>
 
-2. Om te kunnen opstarten met de Content-DLC's (C-DLC's) moeten er een losse map aangemaakt worden. In het veld **Addon Groups** rechtermuis klik en selecteerd **Add Group** Geef hem de naam **DLC** en druk op OK.
+2. De Modset is nu gesynced en kunnen we deze toewijzen aan een server. Hiervoor gaan we naar het **Online** tab. Als het goed is, is deze leeg. We gaan een nieuwe server toevoegen door wederom op de blauwe **+** te drukken.
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/10-Server.jpg">
@@ -123,7 +123,7 @@ Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de s
 | Password        | TacLow                 |
 | Join with Modset| Dropdown: Selecteer Lowlands Tactical Modset            |
 
-4. Naast het tabblad **Available Addons** heb je de map **DLC**. Open deze lijst en sleep **GM/VN/WS DLC's** naar de map DLC onder Addon Groups.
+4. Om te kunnen opstarten met de Content-DLC's (C-DLC's) moeten er een losse map aangemaakt worden. In het veld **Addon Groups** rechtermuis klik en selecteerd **Add Group** Geef hem de naam **DLC** en druk op OK.
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/11-AddGroup.jpg">
@@ -131,7 +131,7 @@ Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de s
   <sup>Voor als je het niet kan vinden.</sup>
 </p>
 
-5. De Modset is nu gesynced en kunnen we deze toewijzen aan een server. Hiervoor gaan we naar het **Online** tab. Als het goed is, is deze leeg. We gaan een nieuwe server toevoegen door wederom op de blauwe **+** te drukken.
+5. Naast het tabblad **Available Addons** heb je de map **DLC**. Open deze lijst en sleep **GM/VN/WS DLC's** naar de map DLC onder Addon Groups.
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/12-AddDLCs.jpg">
