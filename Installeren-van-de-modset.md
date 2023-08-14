@@ -56,7 +56,7 @@ Klik op de tab **Repositories**, deze is als het goed is leeg.
 Klik op de blauwe plus rechts boven. In het scherm wat dan verschijnt vul dan deze gegevens in: 
 |       Naam      |          Waarde        |
 |   ------------- |      -------------     |
-| Repository Name | Lowlands Tactical Mods |
+| Repository Name | Lowlands Tactical Moderne |
 | Host or URL     | ftp://games.lowtac.nl  |
 | Port            | 65535                  |
 | Login           | lt_moderne             |
