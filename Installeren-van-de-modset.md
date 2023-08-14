@@ -56,7 +56,6 @@ Klik op de tab **Repositories**, deze is als het goed is leeg.
 </p>
 
 Klik op de blauwe plus rechts boven. In het scherm wat dan verschijnt vul dan deze gegevens in: 
-
 |       Naam      |          Waarde        |
 |   ------------- |      -------------     |
 | Repository Name | Lowlands Tactical Mods |
