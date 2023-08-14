@@ -98,14 +98,14 @@ Dit is het moment om koffie of thee te zetten, want het kan even duren voordat A
 
 Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de servergegevens toe te voegen zodat je in twee klikken de server kan joinen zonder dat je de mods telkens aan of uit hoeft te zetten. Hiervoor doe je het volgende:
 
-1. Je begint door naar het eerste tabblad **Addons** te gaan . Op het moment dat je op de blauwe **+** knop drukt, doet hij de kersverse gedownloade mods syncen. Vervolgens komt er een scherm in beeld waar je de modset kan aanvinken. Vink de Lowlands Tactical Modset aan en druk op ok.
+1. Je begint door naar het eerste tabblad **Addons** te gaan . Op het moment dat je op de blauwe **+** knop drukt, synct hij de vers gedownloade mods. Vervolgens komt er een scherm in beeld waar je de modset kan aanvinken. Vink de Lowlands Tactical Moderne modset aan en druk op ok.
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/09-Modsets.jpg">
 <br><br>
   <sup>Get Addon group from repositories maakt een folder aan in het addons tab zodat je de mods in een keer aan- of uit kan zetten..</sup>
 
-2. Om te kunnen opstarten met de C-DLC's moeten er een losse map aangemaakt worden. In het veld **Addon Groups** rechtermuis klik en selecteerd **Add Group** Geef hem de naam **DLC** en druk op OK.
+2. Om te kunnen opstarten met de Content-DLC's (C-DLC's) moeten er een losse map aangemaakt worden. In het veld **Addon Groups** rechtermuis klik en selecteerd **Add Group** Geef hem de naam **DLC** en druk op OK.
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/10-Server.jpg">
