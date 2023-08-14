@@ -151,3 +151,23 @@ Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de s
 <br><br>
   <sup>Join Server onderin de addons tab</sup>
 </p>
+
+### Toevoegen van extra (thema)repositories:
+Met enige regelmaat wordt er gebruik gemaakt van extra thema repositories. Deze zijn op dezelfde manier te downloaden zoals hierboven beschreven, maar maken gebruik van andere inlog- en opstartgegevens.
+
+**Vietnam modset:**
+
+|       Naam      |          Waarde        |
+|   ------------- |      -------------     |
+| Repository Name | Lowlands Tactical Mods |
+| Host or URL     | ftp://games.lowtac.nl  |
+| Port            | 65535                  |
+| Login           | lt_vietnam             |
+| Password        | PrairieFire            |
+
+<br><br>
+<p align="center">
+  <img src="https://lowtac.nl/Wiki/20-RepoVietnam.jpg">
+<br><br>
+  <sup>Join Server onderin de addons tab</sup>
+</p>
