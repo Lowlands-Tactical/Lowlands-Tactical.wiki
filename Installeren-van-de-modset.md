@@ -64,6 +64,7 @@ Klik op de blauwe plus rechts boven. In het scherm wat dan verschijnt vul dan de
 | Port            | 65535                  |
 | Login           | lt_moderne             |
 | Password        | Huidig                 |
+
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/05-AddRepos.jpg">
