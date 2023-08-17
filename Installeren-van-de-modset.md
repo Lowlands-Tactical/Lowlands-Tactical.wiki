@@ -140,7 +140,7 @@ Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de s
 | IP Adress       | games.lowtac.nl        |
 | Port            | 2302                   |
 | Password        | TacLow                 |
-| Join with Modset| Dropdown: Selecteer Lowlands Tactical Modset            |
+| Join with Modset| Volg onderstaande afbeelding voor de juiste vinkjes            |
 
 4. Zodra je dit gedaan hebt, kan je weer terug naar de Addons tab en selecteer je onderaan de Lowlands Tactical - Lowlands Tactical Modset. Zo kan je met een druk op de knop de juiste mods inladen en gelijk op de server komen zonder steeds het IP en wachtwoord in te vullen.
 
