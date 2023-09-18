@@ -5,8 +5,8 @@ Je wilt videos maken van LT of uploaden naar het youtube kanaal? Perfect! We hou
 
 2. Laat de video beginnen met een van de volgende intros: http://lowtac.nl/Videos/LT_Intro_v1.mp4 of http://lowtac.nl/Videos/Comp%201.mp4
 3. Geen footage van de lobby, planning stadia of afsluiting tenzij het een belangrijke onderdeel is voor de context van de video.
-4. Geen onbewerkte en raw footage.
-5. Geen racisme / beledigend materiaal etc etc. Er is genoeg donkere of foute humor tijdens onze sessies, maar zonder context is het compleet anders.
+4. Geen onbewerkte en/of raw footage.
+5. Geen racisme / beledigend materiaal etc. Er is genoeg donkere of foute humor tijdens onze sessies, maar zonder context is het compleet anders.
 6. Als je iets wil laten zien van iets stoms of iets kleins voor intern gebruik, plaats die dat dan op je eigen kanaal en link hiernaar op Discord.
 
 ### Censuur
