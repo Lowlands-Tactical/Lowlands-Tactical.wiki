@@ -1,7 +1,7 @@
 Je wilt videos maken van LT of uploaden naar het youtube kanaal? Perfect! We houden ervan dat je genoten hebt van een sessie en dit wil delen met de rest van de wereld. Je bent vrij om content van LT te plaatsen op het youtube kanaal, maar voor je iets op de LT youtube kanaal zet dan moet de media aan een bepaalde standaard voldoen. Als die niet het geval is dan zal dit weggehaald worden.
 
 ### Regels
-1. Content gepost moet over het algemeen de kwaliteiten van een sessie representeren en de groep als geheel, dit betekend niet hi-lights van fuckups in een korte video bijvoorbeeld. Alle media op youtube in zekere zin promotie en denk hieraan bij het maken van je video. Als je alleen de slechte gedeeltes laat zien lijkt het alsof dat consistent onze speelstijl is.
+1. Content gepost moet over het algemeen de kwaliteiten van een sessie representeren en de groep als geheel, dit betekent niet hi-lights van fuckups in een korte video bijvoorbeeld. Alle media op youtube in zekere zin promotie en denk hieraan bij het maken van je video. Als je alleen de slechte gedeeltes laat zien lijkt het alsof dat consistent onze speelstijl is.
 
 2. Laat de video beginnen met een van de volgende intros: http://lowtac.nl/Videos/LT_Intro_v1.mp4 of http://lowtac.nl/Videos/Comp%201.mp4
 3. Geen footage van de lobby, planning stadia of afsluiting tenzij het een belangrijke onderdeel is voor de context van de video.
