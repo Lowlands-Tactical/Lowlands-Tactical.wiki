@@ -5,8 +5,8 @@ Welkom bij Lowlands Tactical! Hier een beknopte overzicht van alle zaken om en r
 * Sessies zijn elke vrijdag van 20:00 tot 22:30-23:00 uur, dit is afhankelijk van hoe lang de scenarios duren;
 * Aanwezigheid tijdens de vrijdagavond sessie telt mee in je 50% aanwezigheid;
 * Zorg ervoor dat je mods in orde zijn voor de sessie;
-* We starten altijd met een kleine PermaDeath/Dood=Dood/YOLO scenario zonder respawn, soms is dit COOP, soms is dit PvP;
-* De hoofdmissie is altijd een Player-Versus-Enviroment (AI) missie waar we als groep doelstelling proberen te halen.
+* Soms wordt er gestart met een PermaDeath/Dood=Dood/YOLO scenario zonder respawn, soms is dit COOP, soms is dit PvP;
+* De hoofdmissie is altijd een Player-Versus-Enviroment (AI) missie waar we als groep een doelstelling proberen te halen.
 * Als je niet mee kan doen, niet erg. Laat het wel z.s.m weten in het #absentie kanaal op Discord. Dit omdat we dan eventueel missies kunnen afschalen in intensiteit.
 
 ### Overige activiteiten
