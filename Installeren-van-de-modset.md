@@ -54,8 +54,11 @@ Klik op de tab **Repositories**, deze is als het goed is leeg.
 </p>
 
 Klik op de blauwe plus rechts boven. In het scherm wat dan verschijnt vul dan deze gegevens in: 
+Optie 1: Voer de Public URL in en klik op import.
+Optie 2: Voer de andere gegevens handmatig in.
 |       Naam      |          Waarde        |
 |   ------------- |      -------------     |
+| Public URL      | https://lowtac.nl/a3s-Repos/Moderne/autoconfig |
 | Repository Name | Lowlands Tactical Moderne |
 | Host or URL     | ftp://games.lowtac.nl  |
 | Port            | 65535                  |
@@ -67,6 +70,13 @@ Klik op de blauwe plus rechts boven. In het scherm wat dan verschijnt vul dan de
   <img src="https://lowtac.nl/Wiki/05-AddRepos.jpg">
 <br><br>
   <sup>In dit scherm vul je de repository gegevens in.</sup>
+</p>
+
+<br><br>
+<p align="center">
+  <img src="https://lowtac.nl/Wiki/05-AddReposSync.jpg">
+<br><br>
+  <sup>Voor als je het niet kan vinden.</sup>
 </p>
 
 Druk dan op de knop OK om de repository toe te voegen. Terug in de Repositories tab klik je op de knop **Connect to Repository**:
@@ -94,8 +104,9 @@ Klik op de groene **V** links boven om de mods die je hebt te verifiëren. Als a
 </p>
 Dit is het moment om koffie of thee te zetten, want het kan even duren voordat A3S alle mods gedownload heeft.
 
-### Na een periode van geduld is de modset klaar met downloaden. Nu nog de DLC's klaar zetten..
-1. Om te kunnen opstarten met de Content-DLC's (C-DLC's) moeten er een losse map aangemaakt worden. In het veld **Addon Groups** rechtermuis klik en selecteerd **Add Group** Geef hem de naam **DLC** en druk op OK.
+### Na een periode van geduld is de modset klaar met downloaden. 
+1. Nu kan je de repo toevoegen in de **Addons** klik op de blauwe plus **Modsets** onder **Get addon group from Events** selecteer **Lowlands Tactical - Moderne** en vervolgens op **OK**
+Nu nog de DLC's klaar zetten..
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/11-AddGroup.jpg">
@@ -103,15 +114,7 @@ Dit is het moment om koffie of thee te zetten, want het kan even duren voordat A
   <sup>Voor als je het niet kan vinden.</sup>
 </p>
 
-2. Naast het tabblad **Available Addons** heb je de map **DLC**. Open deze lijst en sleep **GM/VN/WS DLC's** naar de map DLC onder Addon Groups.
-<br><br>
-<p align="center">
-  <img src="https://lowtac.nl/Wiki/12-AddDLCs.jpg">
-<br><br>
-  <sup>Voor als je het niet kan vinden.</sup>
-</p>
-
-3. Bij het opstarten met de DLC's is het mogelijk dat het hoofd menu in de **DLC style** wordt weergegeven. Deze kun je terug zetten naar standaard door te klikken op **Options** en vervolgens **Standaard Main Menu** en **Standaard Multiplayer Menu**. Na opnieuw opstarten van Arma is de standaard style weer terug.
+2. Bij het opstarten met de DLC's is het mogelijk dat het hoofd menu in de **DLC style** wordt weergegeven. Deze kun je terug zetten naar standaard door te klikken op **Options** en vervolgens **Standaard Main Menu** en **Standaard Multiplayer Menu**. Na opnieuw opstarten van Arma is de standaard style weer terug.
 
 ### Alles staat gereed! Optioneel kun je nog het volgende doen..
 
@@ -159,6 +162,7 @@ Met enige regelmaat wordt er gebruik gemaakt van extra thema repositories. Deze 
 
 |       Naam      |          Waarde        |
 |   ------------- |      -------------     |
+| Public URL      | https://lowtac.nl/a3s-Repos/Vietnam/autoconfig |
 | Repository Name | Lowlands Tactical Vietnam |
 | Host or URL     | ftp://games.lowtac.nl  |
 | Port            | 65535                  |
