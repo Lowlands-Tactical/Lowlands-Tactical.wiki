@@ -53,13 +53,11 @@ Klik op de tab **Repositories**, deze is als het goed is leeg.
   <sup>Repositories.</sup>
 </p>
 
-Klik op de blauwe plus rechts boven. In het scherm wat dan verschijnt vul dan deze gegevens in: 
-Optie 1: Voer de Public URL in en klik op import.
+Klik op de blauwe plus rechts boven. In het scherm wat dan verschijnt vul dan deze gegevens in: <br>
+Optie 1: Voer de Public URL in en klik op import. <br>
 Optie 2: Voer de andere gegevens handmatig in.
-|       Naam      |          Waarde        |
-|   ------------- |      -------------     |
-| Public URL      | ```https://lowtac.nl/a3s-Repos/Moderne/autoconfig``` |
 
+## Kopieer onderstaande link en doe x,y,z
 ```
 https://lowtac.nl/a3s-Repos/Moderne/autoconfig
 ```
