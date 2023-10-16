@@ -58,7 +58,7 @@ Optie 1: Voer de Public URL in en klik op import.
 Optie 2: Voer de andere gegevens handmatig in.
 |       Naam      |          Waarde        |
 |   ------------- |      -------------     |
-| Public URL      | <dif>https://lowtac.nl/a3s-Repos/Moderne/autoconfig</dif> |
+| Public URL      | <div>https://lowtac.nl/a3s-Repos/Moderne/autoconfig</div> |
 
 <br><br>
 <p align="center">
