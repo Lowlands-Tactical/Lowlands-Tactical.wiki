@@ -61,9 +61,7 @@ Optie 2: Voer de andere gegevens handmatig in.
 | Public URL      | ```https://lowtac.nl/a3s-Repos/Moderne/autoconfig``` |
 
 ```
-function test() {
-  console.log("notice the blank line before this function?");
-}
+https://lowtac.nl/a3s-Repos/Moderne/autoconfig
 ```
 
 <br><br>
