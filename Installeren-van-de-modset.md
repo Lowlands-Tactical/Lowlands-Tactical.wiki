@@ -102,7 +102,7 @@ Klik op de groene **V** links boven om de mods die je hebt te verifiëren. Als a
 Dit is het moment om koffie of thee te zetten, want het kan even duren voordat A3S alle mods gedownload heeft.
 
 ### Na een periode van geduld is de modset klaar met downloaden. 
-1. Nu kan je de repo toevoegen in de **Addons** klik op de blauwe plus **Modsets** onder **Get addon group from Events** selecteer **Lowlands Tactical - Moderne** en vervolgens op **OK**
+1. Nu kan je de repo toevoegen in de **Addons**. Klik op de blauwe plus **Modsets** onder **Get addon group from Events**, selecteer **Lowlands Tactical - Moderne** en vervolgens op **OK**
 Nu nog de DLC's klaar zetten..
 <br><br>
 <p align="center">
