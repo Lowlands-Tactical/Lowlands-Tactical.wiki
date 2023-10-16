@@ -60,6 +60,12 @@ Optie 2: Voer de andere gegevens handmatig in.
 |   ------------- |      -------------     |
 | Public URL      | ```https://lowtac.nl/a3s-Repos/Moderne/autoconfig``` |
 
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
+
 <br><br>
 <p align="center">
   <img src="https://lowtac.nl/Wiki/Modsets/05-AddRepos.jpg">
