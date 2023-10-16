@@ -57,7 +57,7 @@ Klik op de blauwe plus rechts boven. In het scherm wat dan verschijnt vul dan de
 Optie 1: Voer de Public URL in en klik op import. <br>
 Optie 2: Voer de andere gegevens handmatig in.
 
-## Kopieer onderstaande link en doe x,y,z
+## Kopieer onderstaande link en plak deze in de *Public auto-config url*
 ```
 https://lowtac.nl/a3s-Repos/Moderne/autoconfig
 ```
@@ -150,9 +150,10 @@ Met enige regelmaat wordt er gebruik gemaakt van extra thema repositories. Deze 
 
 **Repositorie settings Vietnam modset:**
 
-|       Naam      |          Waarde        |
-|   ------------- |      -------------     |
-| Public URL      | https://lowtac.nl/a3s-Repos/Vietnam/autoconfig |
+## Kopieer onderstaande link en plak deze in de *Public auto-config url*
+```
+https://lowtac.nl/a3s-Repos/Vietnam/autoconfig
+```
 
 Opstarten met de volgende vinkjes:
 <br><br>
