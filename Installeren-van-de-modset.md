@@ -125,7 +125,7 @@ Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de s
   <sup>Voor als je het niet kan vinden.</sup>
 </p>
 
-3. In het scherm staat nu een nieuwe server. Als je dubbelklikt op de Description ect. kan je zelf informatie invullen. Vul de Servergegevens in:
+2. In het scherm staat nu een nieuwe server. Als je dubbelklikt op de Description ect. kan je zelf informatie invullen. Vul de Servergegevens in:
 
 |       Naam      |          Waarde        |
 |   ------------- |      -------------     |
@@ -135,7 +135,7 @@ Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de s
 | Password        | TacLow                 |
 | Join with Modset| Laat deze leeg, volg onderstaande afbeelding voor de juiste vinkjes            |
 
-4. Zodra je dit gedaan hebt, kan je weer terug naar de Addons tab en selecteer je onderaan de Lowlands Tactical - Lowlands Tactical Modset. Zo kan je met een druk op de knop de juiste mods inladen en gelijk op de server komen zonder steeds het IP en wachtwoord in te vullen.
+3. Zodra je dit gedaan hebt, kan je weer terug naar de Addons tab en selecteer je onderaan de Lowlands Tactical - Lowlands Tactical Modset. Zo kan je met een druk op de knop de juiste mods inladen en gelijk op de server komen zonder steeds het IP en wachtwoord in te vullen.
 
 ### Ten slotte! Arma 3 start je op met de onderstaande vinkjes aan:
 <br><br>
