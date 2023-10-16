@@ -1,17 +1,21 @@
-**Groepscommandant**
+### Groepscommandant (GC)
 
 Vanuit deze gids leer je de basisbeginselen van de Groepscommandant rol.  
 Oftewel de hoogst leidinggevende rol aan een spelersgroep binnen LowTac. 
 We leggen je uit wat het betekent om deze rol aan te nemen, maar ook wat je verantwoordelijkheden zijn en wat er van je verwacht word. 
 
-**Wat doet een Groepscommandant (GC)**
+***
+
+### Wat doet een Groepscommandant
  
 De GC is de hoogst speelbare rol binnen LowTac. 
 Hij leidt daarmee eigenlijk de gehele missie, dicteert welke plannen er worden gemaakt gedurende een missie, zet de plannen uit bij de Vuurteamleiders (VTLs) en houdt het tactische overzicht.  
 
 Hij is niet zozeer de frontsoldaat zelf, maar zit ook niet kilometers ver achter het front. Hij is wel degelijk capabel en uitgerust om te kunnen vechten, maar is niet degene die de grootste risico’s moet nemen. Als hij sneuvelt, kan dit een grote impact hebben op de missie. Mocht dit gebeuren, neemt een VTL, die aangewezen is als tweede in commando (2IC), het takenpakket over. Wijs de 2IC aan bij het maken van het plan. 
 
-**Wat zijn je verantwoordelijkheden als GC**
+***
+
+### Verantwoordelijkheden van de Groepscommandant
 
 Je verantwoordelijkheden beginnen feitelijk al buiten het spel. 
 Hieronder een opsomming van de verantwoordelijkheden tijdens een missie. 
@@ -60,9 +64,10 @@ _Reservisten:_
 1. Misschien een vreemde eend in de bijt, maar mensen die te laat komen of mensen die gesneuveld zijn en opnieuw gespawnd zijn, wil je niet als kip zonder kop over de map laten rennen. Dit is ongeorganiseerd, ze lopen kans (opnieuw) gedood te worden, hebben geen steun of laten mogelijk triggers af gaan. 
 Het is daarom belangrijk dat zij zich melden bij spawn, zodat de GC een route kan uitstippelen. Het kan zijn dat ze via de bewezen route met een voertuig moeten komen, maar als de situatie het toelaat, kan de GC ook regelen dat ze een lift krijgen met een helicopter.  
 
+**In het kort:**
+
 <html>
 <body>
-<!--StartFragment--><div class="OutlineElement Ltr SCXW24066410 BCX8" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; overflow: visible; cursor: text; clear: both; position: relative; direction: ltr; color: rgb(0, 0, 0); font-family: &quot;Segoe UI&quot;, &quot;Segoe UI Web&quot;, Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><p class="Paragraph SCXW24066410 BCX8" paraid="1734040520" paraeid="{d1dcab9c-948b-4300-ba38-87835c9cd6fc}{169}" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; overflow-wrap: break-word; white-space: pre-wrap; font-weight: normal; font-style: normal; vertical-align: baseline; font-kerning: none; background-color: transparent; color: windowtext; text-align: left; text-indent: 0px;"><span data-contrast="auto" xml:lang="NL" lang="NL" class="TextRun SCXW24066410 BCX8" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-variant-ligatures: none !important; font-size: 11pt; line-height: 18.4px; font-family: Arial, Arial_EmbeddedFont, Arial_MSFontService, sans-serif;"><span class="NormalTextRun SCXW24066410 BCX8" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent;">In het kort:</span></span><span class="EOP SCXW24066410 BCX8" data-ccp-props="{&quot;201341983&quot;:0,&quot;335559740&quot;:276}" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-size: 11pt; line-height: 18.4px; font-family: Arial, Arial_EmbeddedFont, Arial_MSFontService, sans-serif;"> </span></p></div><div class="OutlineElement Ltr SCXW24066410 BCX8" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; overflow: visible; cursor: text; clear: both; position: relative; direction: ltr; color: rgb(0, 0, 0); font-family: &quot;Segoe UI&quot;, &quot;Segoe UI Web&quot;, Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><p class="Paragraph SCXW24066410 BCX8" paraid="1860093068" paraeid="{d1dcab9c-948b-4300-ba38-87835c9cd6fc}{175}" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; overflow-wrap: break-word; white-space: pre-wrap; font-weight: normal; font-style: normal; vertical-align: baseline; font-kerning: none; background-color: transparent; color: windowtext; text-align: left; text-indent: 0px;"><span data-contrast="auto" xml:lang="NL" lang="NL" class="TextRun SCXW24066410 BCX8" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-variant-ligatures: none !important; font-size: 12pt; line-height: 21.85px; font-family: Arial, Arial_EmbeddedFont, Arial_MSFontService, sans-serif;"><span class="NormalTextRun SCXW24066410 BCX8" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent;"></span></span><span class="EOP SCXW24066410 BCX8" data-ccp-props="{&quot;201341983&quot;:0,&quot;335559740&quot;:276}" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-size: 12pt; line-height: 21.85px; font-family: Arial, Arial_EmbeddedFont, Arial_MSFontService, sans-serif;"> </span></p></div><div class="OutlineElement Ltr SCXW24066410 BCX8" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; overflow: visible; cursor: text; clear: both; position: relative; direction: ltr; color: rgb(0, 0, 0); font-family: &quot;Segoe UI&quot;, &quot;Segoe UI Web&quot;, Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div class="TableContainer Ltr SCXW24066410 BCX8" style="margin: 2px 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; overflow: visible; position: relative; display: flex; justify-content: flex-start;"><div id="{5eca1e07-5577-464b-8fa1-3e9c4cfebb00}{206}" class="WACAltTextDescribedBy SCXW24066410 BCX8" aria-hidden="true" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; position: absolute; visibility: hidden; z-index: -100;"></div>
 
 Fase |  
 -- | --
@@ -78,7 +83,10 @@ Reservisten | Reservisten of replacements terug het spel in dirigeren(1)
 </body>
 </html>
 
-**Extra verantwoordelijkheden:**
+***
+
+### Extra verantwoordelijkheden van de Groepscommandant
+
 1. Allereerst is de GC verantwoordelijk voor het speelplezier van de gehele groep. Dit houdt in dat de GC geen onrealistische of onhaalbare doelen moet stellen voor de overige spelers. Een frontale aanval op een goed uitgeruste, ingegraven vijand met hoog moraal is zelden tot nooit succesvol en dit zal leiden tot zware verliezen, wat het speelplezier van anderen geen goed doet.  
 2. De GC maakt het plan en zet deze uit bij zijn Vuurteamleiders. Dit gebeurt eigenlijk altijd aan het begin van de missie, maar hij kan ook de VTL’s tussendoor bijeen roepen voor een nieuw plan. Hierbij is het belangrijk om dit kort en bondig te doen, zodat de algemene wachttijd van de individuele spelers niet onnodig verlengt word.  
 3. De GC vraagt met regelmaat naar updates van de Vuurteamleiders. Op basis van duidelijke, korte updates, verandert de GC dit plan.  
@@ -94,7 +102,10 @@ Is een Vuurteam in contact? Laat dan het tweede bijschakelen.
 Is een Vuurteam niet meer effectief in het gevecht? Laat dan het tweede bijschakelen. 
 Heeft het Vuurteam onvoldoende munitie. Regel een her distributie van munitie of roep een herbevoorrading in. 
 
-**Wat wordt er van je verwacht:** 
+***
+
+### Wat wordt er van de Groepscommandant verwacht
+ 
 1. Een goede zin! Jouw stemming straalt uit naar de rest van de groep. Ben je die avond niet jezelf? Laat het dan aan een ander gekwalificeerd lid over.  
 Hier tellen ego’s of schaamte niet. Het spelplezier van 15 spelers gaan voor op die van jou. 
 2. Afgetekende competentie. Dat wil zeggen dat je de training gevolgd moet hebben.  
@@ -105,7 +116,9 @@ Dit is het bewijs en de geruststelling naar anderen dat je niet alleen competent
 6. Bereid te zijn om onconventionele, maar tactische besluiten te maken. Wees daarin een autoriteit. In zulke situaties is er geen tijd en ruimte voor overleg en discussie. Maar sta wel open voor nieuwe informatie gepresenteerd door de VTL’s. 
 7. Last but not least. Maak geen misbruik van je rol. Vergeet niet dat dit een spel is waar mensen eenmaal per week voor gaan zitten. Ondanks dat realisme een belangrijke factor is, zitten we niet echt in militaire dienst. Wees een leider, maar behandel mensen met respect.  
 
-**Het plan van aanval:** 
+***
+
+### Het plan van aanval 
 
 Je belangrijkste tool is een duidelijk, kort en overzichtelijk plan maken.  
 Die maak je nadat je jezelf goed hebt ingelezen en je ervan overtuigd bent dat je alles weet dat je moet weten over de missie en de vijand.  
