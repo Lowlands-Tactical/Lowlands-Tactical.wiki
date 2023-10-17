@@ -29,4 +29,3 @@
 
 
 <img src="https://lowtac.nl/Wiki/LogosLinks/Logo_LowTac.png" width="100" height="100">
-</p>
