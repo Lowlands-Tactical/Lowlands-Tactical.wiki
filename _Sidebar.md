@@ -28,5 +28,5 @@
 [**Changelogs & Updates**](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Changelogs-en-Updates)
 
 <p align="center">
-<img src="https://lowtac.nl/Wiki/LogosLinks/Logo_LowTac.png">
+<img src="https://lowtac.nl/Wiki/LogosLinks/Logo_LowTac.png" width="100" height="100">
 </p>
