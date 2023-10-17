@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.youtube.com/channel/UCptY-I7KVhC1eyxGAswhFNg"><img src="https://lowtac.nl/Wiki/LogosLinks/Logo_Youtube.png" width="256" height="256" title="Youtube" /></a> 
-  <a href="https://twitter.com/lowtacnl"><img src="https://lowtac.nl/Wiki/LogosLinks/Logo_X.png {width="256" height="256"} title="Twitter" /></a>
+  <a href="https://twitter.com/lowtacnl"><img src="https://lowtac.nl/Wiki/LogosLinks/Logo_X.png" width="256" height="256" title="Twitter" /></a>
   <a href="https://discordapp.com/invite/4DTF42G"><img src="https://lowtac.nl/Wiki/LogosLinks/Logo_Discord.png" width="256" height="256" title="Discord" /></a>
   <a href="https://nl-nl.facebook.com/Lowtac/"><img src="https://lowtac.nl/Wiki/LogosLinks/Logo_Facebook.png" width="256" height="256" title="Facebook" /></a> 
   <a href="https://units.arma3.com/unit/lowlands-tactical"><img src="https://lowtac.nl/Wiki/LogosLinks/Logo_Arma3Units.png" width="256" height="256" title="ARMA3 Units" /></
