@@ -8,5 +8,5 @@
   <br><br>
   <sup>Wij zijn een groep ArmA 3 spelers die in clan-verband het meeste uit ArmA 3 willen halen. Ons doel is om ordelijke maar vooral vermakelijke spelsessies te spelen. Hiervoor verwachten wij van onze leden een positieve insteek.</sup>
 <br><br>
-  <a href="http://www.lowtac.nl/"><img src="https://lowtac.nl/Wiki/LogosLinks/Logo_LowTac.png" width="256" height="256" title="http://www.lowtac.nl/" /></a>
+  <a href="http://www.lowtac.nl/"><img src="https://lowtac.nl/Wiki/LogosLinks/Logo_LowTac.png" width="100" height="100" title="http://www.lowtac.nl/" /></a>
 </p>
