@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.youtube.com/channel/UCptY-I7KVhC1eyxGAswhFNg"><img src="https://i.imgur.com/EWQ985p.png" title="Youtube" /></a> 
+  <a href="https://www.youtube.com/channel/UCptY-I7KVhC1eyxGAswhFNg"><img src="https://lowtac.nl/Wiki/LogoLinks/Logo_Youtube.png" title="Youtube" /></a> 
   <a href="https://twitter.com/lowtacnl"><img src="https://i.imgur.com/6JxFx3U.png" title="Twitter" /></a>
   <a href="https://discordapp.com/invite/4DTF42G"><img src="https://i.imgur.com/4jXAnCw.png" title="Discord" /></a>
   <a href="https://nl-nl.facebook.com/Lowtac/"><img src="https://i.imgur.com/GWhFt65.png" title="Facebook" /></a> 
