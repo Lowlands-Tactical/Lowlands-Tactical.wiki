@@ -28,4 +28,6 @@
   <a href="http://www.teamspeak.com/invite/ts.lowtac.nl/?password=LowTac">
     <img src="https://lowtac.nl/Wiki/LogosLinks/Logo_Teamspeak3.png" width="70" height="70" title="Teamspeak" />
   </a> 
+<br/>
+<a href="https://ts3index.com/?page=server&id=270452" target="_blank"><img src="https://ts3index.com/banner/s312_270452.png" alt="TS3index.com" style="border-style: none;" /></a>
 </p>
