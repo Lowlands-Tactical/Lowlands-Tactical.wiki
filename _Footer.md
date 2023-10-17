@@ -3,7 +3,7 @@
   <a href="https://twitter.com/lowtacnl"><img src="https://lowtac.nl/Wiki/LogosLinks/Logo_X.png" title="Twitter" /></a>
   <a href="https://discordapp.com/invite/4DTF42G"><img src="https://lowtac.nl/Wiki/LogosLinks/Logo_Discord.png" title="Discord" /></a>
   <a href="https://nl-nl.facebook.com/Lowtac/"><img src="https://lowtac.nl/Wiki/LogosLinks/Logo_Facebook.png" title="Facebook" /></a> 
-  <a href="https://units.arma3.com/unit/lowlands-tactical"><img src="https://lowtac.nl/Wiki/LogoLinks/Logo_Arma3Units.png" title="ARMA3 Units" /></
+  <a href="https://units.arma3.com/unit/lowlands-tactical"><img src="https://lowtac.nl/Wiki/LogosLinks/Logo_Arma3Units.png" title="ARMA3 Units" /></
   <a href="http://www.teamspeak.com/invite/ts.lowtac.nl/?password=LowTac"><img src="https://lowtac.nl/Wiki/LogosLinks/Logo_Teamspeak3.png" title="Teamspeak" /></a>    
   <br><br>
   <sup>Wij zijn een groep ArmA 3 spelers die in clan-verband het meeste uit ArmA 3 willen halen. Ons doel is om ordelijke maar vooral vermakelijke spelsessies te spelen. Hiervoor verwachten wij van onze leden een positieve insteek.</sup>
