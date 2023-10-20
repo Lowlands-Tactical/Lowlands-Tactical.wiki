@@ -127,7 +127,9 @@ In onderstaande voorbeeld vallen we als infanteriegroep (gemarkeerd in het blauw
  
 Teken het algemene plan zonder te micromanagen. Laat de VTL's zelf de eigen route kiezen. Zij hebben tenslotte direct zicht op de situatie. Voorkom verwarrende lijnen of het kanaliseren van teams via een specifieke route. 
 
-[FOTO]
+<p align="center">
+  <img src="https://lowtac.nl/Wiki/Training/01-GC_map_foto.png">
+</p>
  
 We maken hierbij gebruik van het terrein.  
 Zoals te zien is maken we gebruik van het lage terrein. We stellen daarbij één of meer RV-punten (rendezvous) in. Deze bepalen min of meer de route. Op die RV punten doen we even een headcount om te zorgen dat iedereen er is, ook kunnen we dat moment gebruiken om even op adem te komen. Zowel ingame als mentaal voor jou als GC of VTL. 
