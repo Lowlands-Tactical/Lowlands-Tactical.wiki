@@ -98,6 +98,7 @@ Het is mogelijk om beide radios op andere oren in te stellen. Dat wil zeggen dat
 - De VTL geeft direct door zodra hij in contact geraakt, door kort en bondig “GC, contact. Wacht uit” te zeggen. 
 - Nadat de VTL even een seconde de tijd vrij heeft gemaakt om te verwerken wat er allemaal gebeurt, geeft hij door op het net wat hij aan het contact gaat doen. Aanvallen of terugtrekken. 
 - Na het contact moet de VTL dan doorgeven aan de GC wat het resultaat is. Of de vijand is uitgeschakeld of niet. De VTL geeft daarna ook de AMCAS state door, zodat de GC direct weet of het team door kan of ondersteuning nodig heeft.  
+
 Dit doe je in enkele kleurcodes:
 
 - Groen = compleet bevoorraad, geen gewonden 
