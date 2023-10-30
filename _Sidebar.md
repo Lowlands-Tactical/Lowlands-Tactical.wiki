@@ -15,6 +15,8 @@
 * [Communicatie](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Communicatie)
 * [Tactieken](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Tactieken)
 * [Voertuigen](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Voertuigen)
+* [Groepscommandant](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Groepscommandant)
+* [Vuurteamleider](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Vuurteamleider)
 
 **Missiemakers**
 * [Eisen voor scenarios](https://github.com/Lowlands-Tactical/Lowlands-Tactical/wiki/Eisen-voor-scenarios)
