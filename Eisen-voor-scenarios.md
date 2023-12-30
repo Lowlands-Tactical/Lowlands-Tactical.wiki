@@ -72,6 +72,6 @@ Je zet de missie op de server doormiddel van een FTP client (zoals filezilla). J
 | Server          | ftp://games.lowtac.nl  |
 | Port            | 65535                  |
 | Login           | arma3scenarios         |
-| Password        | Wekelijks              |
+| Password        | aan te vragen bij staf |
 
 Mocht dit niet lukken, vraag een staflid om hulp.
