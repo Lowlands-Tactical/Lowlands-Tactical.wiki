@@ -1,7 +1,7 @@
 ### Voordat je begint!
 Voordat je begint moet je natuurlijk onze standaard modset downloaden. Deze is ongeveer 58GB en neemt wat tijd in beslag om te downloaden. Raadzaam is om downloaden als je gaat vissen, werken of andere activiteiten gepland hebt. Om mods te downloaden en mee te kunnen spelen heb je het volgende nodig:
 
-* Download de laatste (64bit) versie van TeamSpeak: http://www.teamspeak.com/downloads
+* Download de laatste (64bit) versie van TeamSpeak: https://www.teamspeak.com/en/downloads/#ts3client
 * Update of download de laatste versie van Java: https://java.com/getjava
 * Download het bestand rechtstreeks vanaf onze server [Arma 3 Sync 1.7.102](https://lowtac.nl/Wiki/arma3sync-installer-1-7-102.exe)
 
