@@ -59,7 +59,7 @@ Optie 2: Voer de andere gegevens handmatig in.
 
 ## Kopieer onderstaande link en plak deze in de *Public auto-config url*
 ```
-https://lowtac.nl/a3s-Repos/Moderne/autoconfig
+https://www.lowtac.nl/a3s-Repos/Moderne/autoconfig
 ```
 
 <br><br>
@@ -152,7 +152,7 @@ Met enige regelmaat wordt er gebruik gemaakt van extra thema repositories. Deze 
 
 ## Kopieer onderstaande link en plak deze in de *Public auto-config url*
 ```
-https://lowtac.nl/a3s-Repos/Vietnam/autoconfig
+https://www.lowtac.nl/a3s-Repos/Vietnam/autoconfig
 ```
 
 Opstarten met de volgende vinkjes:
