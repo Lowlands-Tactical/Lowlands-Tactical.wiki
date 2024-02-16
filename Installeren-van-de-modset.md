@@ -15,7 +15,7 @@ We hebben hiervoor gekozen om te waarborgen dat mods niet zomaar breken, of een 
 Na installatie zal Arma3Synch (hierna afgekort naar A3S) op je bureaublad staan. Na het opstarten word je begroet met een scherm dat vraagt om je Arma 3 installatie folder, en daarin de .exe aan te wijzen.
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Modsets/01-Greetings.jpg">
+  <img src="https://www.lowtac.nl/Wiki/Modsets/01-Greetings.jpg">
 <br><br>
   <sup>Het scherm waar je waarschijnlijk mee begroet gaat worden.</sup>
 </p>
@@ -25,7 +25,7 @@ _Als het goed is, dan detecteert hij automatisch de juiste .exe. Dit kan `arma3`
 Als het goed is start A3S nu normaal op en kan je aan de slag. Klik op de tab **Addons Options** en controleer of het pad van je ArmA 3 installatie goed staat. Dit dient goed te staan zodat A3S de mods die je met deze tool gaat downloaden ook terug kan vinden in je ArmA 3 folder. Als hij bijvoorbeeld een andere map leest in plaats van je Arma 3 Root folder ziet hij de mods niet en moet je handmatig de juiste folder aangeven.
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Modsets/02-AddonOptions.jpg">
+  <img src="https://www.lowtac.nl/Wiki/Modsets/02-AddonOptions.jpg">
 <br><br>
   <sup>Addon Options Tabblad.</sup>
 </p>
@@ -39,7 +39,7 @@ Als de **Addons Options** goed staan, klik je de tab **Launcher Options** en zor
 
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Modsets/03-LauncherOptions.jpg">
+  <img src="https://www.lowtac.nl/Wiki/Modsets/03-LauncherOptions.jpg">
 <br><br>
   <sup>Launcher Options.</sup>
 </p>
@@ -48,7 +48,7 @@ Als de **Addons Options** goed staan, klik je de tab **Launcher Options** en zor
 Klik op de tab **Repositories**, deze is als het goed is leeg.
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Modsets/04-Repositories.jpg">
+  <img src="https://www.lowtac.nl/Wiki/Modsets/04-Repositories.jpg">
 <br><br>
   <sup>Repositories.</sup>
 </p>
@@ -64,14 +64,14 @@ https://www.lowtac.nl/a3s-Repos/Moderne/autoconfig
 
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Modsets/05-AddRepos.jpg">
+  <img src="https://www.lowtac.nl/Wiki/Modsets/05-AddRepos.jpg">
 <br><br>
   <sup>In dit scherm vul je de repository gegevens in.</sup>
 </p>
 
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Modsets/06-AddReposSync.jpg">
+  <img src="https://www.lowtac.nl/Wiki/Modsets/06-AddReposSync.jpg">
 <br><br>
   <sup>Voor als je het niet kan vinden.</sup>
 </p>
@@ -79,7 +79,7 @@ https://www.lowtac.nl/a3s-Repos/Moderne/autoconfig
 Druk dan op de knop OK om de repository toe te voegen. Terug in de Repositories tab klik je op de knop **Connect to Repository**:
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Modsets/07-Repositories2.jpg">
+  <img src="https://www.lowtac.nl/Wiki/Modsets/07-Repositories2.jpg">
 <br><br>
   <sup>De knop connect to repository is in dit voorbeeld met rood omringt, mocht je het niet kunnen vinden.</sup>
 </p>
@@ -87,7 +87,7 @@ Druk dan op de knop OK om de repository toe te voegen. Terug in de Repositories 
 Om te garanderen dat de download zo snel mogelijk binnen is, kan je settings aanpassen om de maximale download snelheid aan te geven. Klik hiervoor op de grote settings knop links in het scherm en zet de **Maximum number of connections** op **10**:
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Modsets/08-Settings.jpg">
+  <img src="https://www.lowtac.nl/Wiki/Modsets/08-Settings.jpg">
 <br><br>
   <sup>Maximum number of connections in het settings venster</sup>
 </p>
@@ -95,7 +95,7 @@ Om te garanderen dat de download zo snel mogelijk binnen is, kan je settings aan
 Klik op de groene **V** links boven om de mods die je hebt te verifiëren. Als alles geverifieerd is kan je op **Select All** drukken en de download starten! 
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Modsets/09-ConnectRepo.jpg">
+  <img src="https://www.lowtac.nl/Wiki/Modsets/09-ConnectRepo.jpg">
 <br><br>
   <sup>De omcirkelde knoppen: Verify (Groene V), Select all en Start Download</sup>
 </p>
@@ -106,7 +106,7 @@ Dit is het moment om koffie of thee te zetten, want het kan even duren voordat A
 Nu nog de DLC's klaar zetten..
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Modsets/10-AddGroup.jpg">
+  <img src="https://www.lowtac.nl/Wiki/Modsets/10-AddGroup.jpg">
 <br><br>
   <sup>Voor als je het niet kan vinden.</sup>
 </p>
@@ -120,7 +120,7 @@ Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de s
 1. De Modset is nu gesynced en deze kunnen we toewijzen aan een server. Hiervoor gaan we naar het **Online** tab. Als het goed is, is deze leeg. We gaan een nieuwe server toevoegen door wederom op de blauwe **+** te drukken.
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Modsets/11-Server.jpg">
+  <img src="https://www.lowtac.nl/Wiki/Modsets/11-Server.jpg">
 <br><br>
   <sup>Voor als je het niet kan vinden.</sup>
 </p>
@@ -140,7 +140,7 @@ Zodra hij klaar is met downloaden, kan je ervoor kiezen om in de tab online de s
 ### Ten slotte! Arma 3 start je op met de onderstaande vinkjes aan:
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Modsets/12-ReadyToLaunch.jpg">
+  <img src="https://www.lowtac.nl/Wiki/Modsets/12-ReadyToLaunch.jpg">
 <br><br>
   <sup>Join Server onderin de addons tab</sup>
 </p>
@@ -158,7 +158,7 @@ https://www.lowtac.nl/a3s-Repos/Vietnam/autoconfig
 Opstarten met de volgende vinkjes:
 <br><br>
 <p align="center">
-  <img src="https://lowtac.nl/Wiki/Modsets/20-RepoVietnam.jpg">
+  <img src="https://www.lowtac.nl/Wiki/Modsets/20-RepoVietnam.jpg">
 <br><br>
   <sup>Join Server onderin de addons tab</sup>
 </p>
